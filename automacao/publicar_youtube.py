@@ -24,6 +24,9 @@ API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3/videos"
 
 
+INSCREVA = "https://youtube.com/@PercepcaoI.A?sub_confirmation=1"
+
+
 def access_token():
     faltam = [v for v in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(v)]
     if faltam:
@@ -72,6 +75,9 @@ def main():
     if "#shorts" not in titulo.lower() and len(titulo) <= 91:
         titulo += " #Shorts"
     desc = open(a.descricao, encoding="utf-8").read().strip() if a.descricao else ""
+    # Pedido do Lipe: link de inscrição sempre no topo da descrição.
+    if INSCREVA not in desc:
+        desc = f"🔔 Inscreva-se: {INSCREVA}\n\n{desc}".strip()
     meta = {
         "snippet": {"title": titulo, "description": desc[:5000],
                     "tags": [t.strip() for t in a.tags.split(",") if t.strip()],
