@@ -2,15 +2,19 @@
 // usada para conectar a conta do TikTok da Percepção e publicar vídeos.
 // Segredos (Cloudflare › Workers › site › Settings › Variables and Secrets):
 //   TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET
+//   RESEND_API_KEY (formulário Fale Conosco; envia para CONTATO_PARA)
 
 const API = "https://open.tiktokapis.com/v2";
 const SCOPES = "user.info.basic,video.publish,video.upload";
 const VIDEO_TESTE = "/tiktok/video-teste.mp4";
+const CONTATO_PARA = "contato@percepcaoia.com";
+const CONTATO_DE = "Site Percepção I.A <site@percepcaoia.com>";
 
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const p = url.pathname.replace(/\/+$/, "") || "/";
+    if (p === "/contato/enviar" && req.method === "POST") return contato(req, env, url);
     try {
       if (p === "/tiktok") return inicio(req, env, url);
       if (p === "/tiktok/entrar") return entrar(env, url);
@@ -205,4 +209,30 @@ label{display:block;margin:12px 0;font-weight:600;font-size:14px}textarea,select
 textarea{min-height:80px}.checks label{font-weight:400;margin:6px 0}
 </style></head><body><main><header><img src="/tiktok/logo.jpg" alt="Percepção I.A"><h1>${esc(titulo)}</h1></header>${corpo}</main></body></html>`,
     { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+}
+
+// Fale Conosco: recebe o formulário e manda por e-mail (Resend).
+async function contato(req, env, url) {
+  const volta = (q) => new Response(null, { status: 303, headers: { Location: `/contato/?${q}` } });
+  try {
+    const f = await req.formData();
+    if (f.get("_honey")) return volta("enviado=1"); // robô
+    const nome = String(f.get("Nome") || "").trim().slice(0, 200);
+    const email = String(f.get("email") || "").trim().slice(0, 200);
+    const zap = String(f.get("WhatsApp") || "").trim().slice(0, 50);
+    const msg = String(f.get("Mensagem") || "").trim().slice(0, 5000);
+    if (!nome || !msg || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return volta("erro=1");
+    if (!env.RESEND_API_KEY) return volta("erro=1");
+    const html = `<h2>Nova mensagem pelo site</h2><p><b>Nome:</b> ${esc(nome)}<br><b>E-mail:</b> ${esc(email)}<br><b>WhatsApp:</b> ${esc(zap) || "—"}</p><p>${esc(msg).replace(/\n/g, "<br>")}</p>`;
+    const r = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: env.CONTATO_DE || CONTATO_DE, to: [env.CONTATO_PARA || CONTATO_PARA], reply_to: email, subject: `Fale Conosco: ${nome}`, html }),
+    });
+    if (!r.ok) { console.log("resend", r.status, await r.text()); return volta("erro=1"); }
+    return volta("enviado=1");
+  } catch (e) {
+    console.log("contato", e.message);
+    return volta("erro=1");
+  }
 }

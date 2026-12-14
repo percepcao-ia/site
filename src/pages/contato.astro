@@ -1,31 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
-// Envio pelo FormSubmit: entrega no e-mail contato@percepcaoia.com.
-// Na 1ª mensagem o FormSubmit manda um e-mail de ativação para esse endereço.
-const DESTINO = 'https://formsubmit.co/contato@percepcaoia.com';
+// O formulário vai para o worker (src/worker/index.js), que envia por e-mail via Resend.
 ---
 <Base title="Fale Conosco">
 <article class="wrap contato-pg">
   <h1>Fale Conosco</h1>
   <p class="intro">Conte pra nós o que deseja que em breve retornaremos 🙂</p>
   <div class="ok" id="ok" hidden>✅ Mensagem enviada! Em breve retornaremos.</div>
-  <form action={DESTINO} method="POST">
-    <input type="hidden" name="_subject" value="Fale Conosco | site Percepção I.A" />
-    <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_captcha" value="false" />
-    <input type="hidden" name="_next" value="https://site.percepcaoia.workers.dev/contato/?enviado=1" id="next" />
+  <div class="falha" id="falha" hidden>Não foi possível enviar agora. Tente de novo ou escreva para <a href="mailto:contato@percepcaoia.com">contato@percepcaoia.com</a>.</div>
+  <form action="/contato/enviar" method="POST">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-    <label>Nome<input type="text" name="Nome" placeholder="Digite seu nome" required /></label>
-    <label>E-mail<input type="email" name="email" placeholder="Digite seu e-mail" required /></label>
-    <label>WhatsApp<input type="tel" name="WhatsApp" placeholder="Digite um contato de WhatsApp" /></label>
+    <label>Nome<input type="text" name="Nome" autocomplete="name" placeholder="Digite seu nome" required /></label>
+    <label>E-mail<input type="email" name="email" autocomplete="email" placeholder="Digite seu e-mail" required /></label>
+    <label>WhatsApp<input type="tel" name="WhatsApp" autocomplete="tel" placeholder="Digite um contato de WhatsApp" /></label>
     <label>Mensagem<textarea name="Mensagem" rows="6" placeholder="Conte o que deseja :)" required></textarea></label>
     <button type="submit">Enviar</button>
     <p class="mini">Ao enviar, você concorda com a nossa <a href="/privacidade/">Política de Privacidade</a>. Se preferir, escreva para <a href="mailto:contato@percepcaoia.com">contato@percepcaoia.com</a>.</p>
   </form>
 </article>
 <script is:inline>
-  document.getElementById('next').value = location.origin + '/contato/?enviado=1';
-  if (new URLSearchParams(location.search).has('enviado')) {
+  const q = new URLSearchParams(location.search);
+  if (q.has('erro')) document.getElementById('falha').hidden = false;
+  if (q.has('enviado')) {
     document.getElementById('ok').hidden = false;
     document.querySelector('.contato-pg form').hidden = true;
   }
@@ -41,5 +37,6 @@ const DESTINO = 'https://formsubmit.co/contato@percepcaoia.com';
   .contato-pg button{font:inherit;font-weight:600;font-size:16px;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:14px;cursor:pointer}
   .contato-pg .mini{font-size:13px;color:var(--mut)}
   .contato-pg a{color:var(--blue)}
+  .contato-pg .falha{background:#3a1f1f;color:#ffd6d6;padding:16px;border-radius:8px}
   .contato-pg .ok{background:#1f3a24;color:#d6ffd9;padding:16px;border-radius:8px}
 </style>
