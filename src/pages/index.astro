@@ -6,7 +6,7 @@ const eds = (await getCollection('edicoes')).sort((a, b) => +b.data.date - +a.da
 ---
 <Base>
   <section class="wrap hero">
-    <img src="/marca/icon.svg" alt="Percepção I.A" width="96" height="96" class="hlogo" />
+    <img src="/marca/logo-percepcao.png" alt="Percepção IA" width="150" height="150" class="hlogo" />
     <p class="tagline">Entretenimento – Notícias – Tecnologia – Games</p>
     <a class="sub" href={SOCIAL.instagram}>inscreva-se</a>
     <div class="socbig">
@@ -61,14 +61,14 @@ const eds = (await getCollection('edicoes')).sort((a, b) => +b.data.date - +a.da
   .tl{max-width:760px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;row-gap:40px;position:relative;padding-top:20px}
   .tl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line2)}
   .ed{display:flex;flex-direction:column;gap:12px;position:relative}
-  .ed.r{margin-top:120px}
+  .ed.r{margin-top:90px}
   .ed.l .frame::after,.ed.r .frame::after{content:"";position:absolute;top:24px;width:0;height:0;border:10px solid transparent}
   .ed.l .frame::after{right:-20px;border-left-color:#f5f5f5}
   .ed.r .frame::after{left:-20px;border-right-color:#f5f5f5}
   .ed::before{content:"";position:absolute;top:30px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid var(--bg);box-shadow:0 0 0 1px #fff}
   .ed.l::before{right:-34px}.ed.r::before{left:-34px}
   .frame{position:relative;display:flex;flex-direction:column;border:6px solid #f5f5f5;background:#f5f5f5}
-  .frame img,.noimg{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;background:#3a3a3a}
+  .frame img,.noimg{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top;display:block;background:#3a3a3a}
   .frame img{filter:brightness(.82)}
   .ed:hover .frame img{filter:brightness(1)}
   .date{display:block;text-align:center;font-weight:700;font-size:14px;letter-spacing:.08em;color:#272727;padding:8px 0 2px}

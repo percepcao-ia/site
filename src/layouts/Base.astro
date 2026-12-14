@@ -1,7 +1,7 @@
 ---
 import { SOCIAL } from '../lib';
 interface Props { title?: string; description?: string; image?: string }
-const { title, description = 'Panorama de notícias: os assuntos do dia resumidos.', image = '/marca/avatar.png' } = Astro.props;
+const { title, description = 'Panorama de notícias: os assuntos do dia resumidos.', image = '/marca/logo-percepcao.png' } = Astro.props;
 const full = title ? `${title} - Percepção I.A - Panorama de Notícias` : 'Percepção I.A - Um zoom do dia';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -14,7 +14,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta name="description" content={description} />
   <meta name="theme-color" content="#272727" />
   <link rel="canonical" href={canonical} />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.png" type="image/png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="alternate" type="application/rss+xml" title="Percepção I.A" href="/rss.xml" />
   <meta property="og:title" content={full} />
   <meta property="og:description" content={description} />
@@ -25,14 +25,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 </head>
 <body>
   <header class="wrap hd">
-    <a class="brand" href="/"><img src="/marca/icon.svg" alt="" width="40" height="40" /><span>Percepção I.A – Panorama de Notícias</span></a>
+    <a class="brand" href="/"><img src="/marca/logo-96.png" alt="" width="44" height="44" /><span>Percepção I.A – Panorama de Notícias</span></a>
     <a href="/contato/">Contato</a>
   </header>
   <main><slot /></main>
   <footer class="ft">
     <div class="wrap fgrid">
       <div>
-        <a class="brand" href="/"><img src="/marca/icon.svg" alt="" width="32" height="32" /><span>Percepção I.A – Panorama de Notícias</span></a>
+        <a class="brand" href="/"><img src="/marca/logo-96.png" alt="" width="36" height="36" /><span>Percepção I.A – Panorama de Notícias</span></a>
         <p class="handle">@percepcaoia</p>
       </div>
       <nav class="flinks"><a href="/">Início</a><a href="/contato/">Fale conosco</a></nav>

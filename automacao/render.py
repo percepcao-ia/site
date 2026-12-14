@@ -102,6 +102,31 @@ p .y{{font-weight:800}}
 <div class="c">{inner}</div><div class="site">PERCEPCAOIA.COM</div><div class="bar"></div>
 </body></html>'''
 
+
+def blog(spec):
+    """Imagem do blog: 1536x1024 (3:2, mesmo padrão das imagens do blog antigo), nas cores do site."""
+    big = spec.get("hero_text") or spec["title"]
+    return f'''<!doctype html><html><head><meta charset="utf-8"><style>
+*{{box-sizing:border-box;margin:0;padding:0}}
+body{{width:1536px;height:1024px;overflow:hidden;font-family:Inter;color:#F9F9F9;background:radial-gradient(90% 90% at 75% 30%,#3a3a3a,#272727 60%,#1c1c1c)}}
+.b{{color:#0083FD}}
+.ic{{position:absolute;right:-40px;top:40px;opacity:.10}}
+.wrap{{position:absolute;inset:0;padding:96px 110px;display:flex;flex-direction:column;justify-content:center}}
+.cat{{font-weight:800;font-size:34px;letter-spacing:6px;color:#0083FD;text-transform:uppercase}}
+.big{{font-weight:900;font-size:180px;line-height:1;letter-spacing:-6px;margin-top:28px}}
+.big .y{{color:#0083FD}}
+.t{{font-weight:700;font-size:58px;line-height:1.12;margin-top:34px;max-width:1150px;letter-spacing:-1px}}
+.t .y{{color:#0083FD}}
+.line{{width:160px;height:8px;background:#0083FD;border-radius:4px;margin-top:48px}}
+.ft{{position:absolute;left:110px;bottom:64px;font-weight:600;font-size:26px;color:#A8A8A8;letter-spacing:3px}}
+</style></head><body>
+<div class="ic">{svg(spec.get("hero_icon","chart"), 640, "#FFFFFF", 1)}</div>
+<div class="wrap"><div class="cat">{E(spec["tag"])}</div>
+{f'<div class="big">{hl(spec["hero_text"])}</div>' if spec.get("hero_text") else ''}
+<div class="t">{hl(spec["title"])}</div><div class="line"></div></div>
+<div class="ft">PERCEPCAOIA.COM</div>
+</body></html>'''
+
 def shot(htmlstr, out, w, h):
     p = pathlib.Path(out).resolve().with_suffix(".html"); p.write_text(htmlstr)
     subprocess.run(["google-chrome","--headless=new","--no-sandbox","--disable-gpu","--hide-scrollbars",
@@ -112,6 +137,7 @@ def shot(htmlstr, out, w, h):
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     shot(story(spec), f"{out}/story.png", 1080, 1920)
+    shot(blog(spec), f"{out}/blog.png", 1536, 1024)
     slides = [{}] + spec["carousel"]
     for i, s in enumerate(slides):
         shot(slide(spec, i, s, len(slides)), f"{out}/carrossel_{i+1:02d}.png", 1080, 1350)
