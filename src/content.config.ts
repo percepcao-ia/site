@@ -1,19 +1,25 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-const posts = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
+// Uma edição = um post do dia com várias matérias (como no blog antigo).
+const edicoes = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/edicoes' }),
   schema: z.object({
-    title: z.string(),
-    description: z.string(),
+    title: z.string(),          // "17/04/2025"
     date: z.coerce.date(),
-    category: z.string(),
-    tags: z.array(z.string()).default([]),
-    image: z.string().optional(),   // /midia/... story 9:16 ou capa
-    audio: z.string().optional(),   // /midia/... mp3 com a voz
+    slug: z.string(),           // "17-04-2025" → URL /17-04-2025/
+    cover: z.string().optional(),
+    audio: z.string().optional(),
     video: z.string().optional(),
-    sources: z.array(z.object({ name: z.string(), url: z.string() })).default([]),
-    legacy: z.boolean().default(false), // post migrado do WordPress
+    quote: z.string().optional(),
+    ticker: z.string().optional(),
+    stories: z.array(z.object({
+      category: z.string(),
+      title: z.string(),
+      image: z.string().optional(),
+      text: z.string(),
+      sources: z.array(z.object({ name: z.string(), url: z.string() })).default([]),
+    })),
   }),
 });
-export const collections = { posts };
+export const collections = { edicoes };

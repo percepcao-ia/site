@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { paras } from '../lib';
+export async function getStaticPaths() {
+  const eds = (await getCollection('edicoes')).sort((a, b) => +a.data.date - +b.data.date);
+  return eds.map((e, i) => ({ params: { slug: e.data.slug }, props: { e, prev: eds[i - 1], next: eds[i + 1] } }));
+}
+const { e, prev, next } = Astro.props;
+const d = e.data;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const share = encodeURIComponent(`${d.title} – Percepção I.A ${url}`);
+const longDate = d.date.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', day: 'numeric', month: 'short', year: 'numeric' }).replace('.', '');
+const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: d.stories.map((s) => s.title).join(' | ').slice(0, 110), datePublished: d.date.toISOString(), image: d.cover ? [new URL(d.cover, Astro.site).href] : undefined, publisher: { '@type': 'Organization', name: 'Percepção I.A' } };
+---
+<Base title={d.title} description={d.stories.map((s) => s.title).join(' · ').slice(0, 160)} image={d.cover}>
+  <article class="wrap post">
+    <h1>{d.title}</h1>
+    <p class="meta">{longDate} — {d.stories.length} {d.stories.length === 1 ? 'matéria' : 'matérias'}</p>
+    <div class="share">
+      <a href={`https://wa.me/?text=${share}`} aria-label="Compartilhar no WhatsApp" class="wa">WhatsApp</a>
+      <a href={`https://twitter.com/intent/tweet?text=${share}`} aria-label="Compartilhar no X">X</a>
+      <a href={`https://t.me/share/url?url=${encodeURIComponent(url)}`} aria-label="Compartilhar no Telegram">Telegram</a>
+      <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} aria-label="Compartilhar no Facebook">Facebook</a>
+    </div>
+    {d.quote && <blockquote>{d.quote}</blockquote>}
+    {d.audio && (
+      <div class="audio"><span>Se preferir, escute o conteúdo</span><audio controls preload="none" src={d.audio}></audio></div>
+    )}
+    {d.ticker && <p class="ticker">{d.ticker}</p>}
+    {d.stories.length > 1 && (
+      <nav class="toc" aria-label="Matérias desta edição">
+        <span>Nesta edição</span>
+        <ol>{d.stories.map((s, i) => <li><a href={`#m${i + 1}`}>{s.title}</a></li>)}</ol>
+      </nav>
+    )}
+    {d.stories.map((s, i) => (
+      <section class="story" id={`m${i + 1}`}>
+        <hr />
+        <p class="cat">{s.category.toUpperCase()}</p>
+        {s.image && <img src={s.image} alt="" loading={i ? 'lazy' : 'eager'} />}
+        <h2>{s.title}</h2>
+        {paras(s.text).map((p) => <p set:html={p.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')} />)}
+        {s.sources.length > 0 && <p class="src">Fontes: {s.sources.map((x, j) => <>{j ? ', ' : ''}<a href={x.url} rel="nofollow noopener">{x.name}</a></>)}</p>}
+      </section>
+    ))}
+    <nav class="pn">
+      {prev ? <a href={`/${prev.data.slug}/`}>← {prev.data.title}</a> : <span />}
+      {next ? <a href={`/${next.data.slug}/`}>{next.data.title} →</a> : <span />}
+    </nav>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+<style>
+  .post{max-width:640px;padding-top:40px}
+  h1{font-family:Cardo,serif;font-weight:400;font-size:40px;margin:0}
+  .meta{font-size:12px;color:var(--mut);margin:10px 0 24px}
+  .share{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:28px}
+  .share a{font-size:12px;font-weight:600;padding:7px 10px;border-radius:4px;background:#3a3a3a}
+  .share a:hover{background:var(--blue)}
+  .share .wa{background:#25D366;color:#0b2b17}
+  blockquote{margin:0 0 24px;text-align:center;font-weight:500}
+  .audio{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 0 24px;font-size:14px;font-weight:600}
+  .audio audio{width:100%}
+  .ticker{text-align:center;font-size:13px;line-height:1.7;margin:0 0 24px}
+  .toc{background:var(--card);border-radius:6px;padding:16px 20px;margin-bottom:8px;font-family:Roboto,sans-serif;font-size:14px}
+  .toc span{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+  .toc ol{margin:8px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px;color:var(--p)}
+  .toc a:hover{color:#fff;text-decoration:underline}
+  .story hr{border:0;border-top:1px solid var(--line);margin:36px 0 28px}
+  .cat{color:var(--blue);font-family:Roboto,sans-serif;font-weight:700;font-size:13px;margin:0 0 16px}
+  .story img{width:100%;border-radius:2px}
+  .story h2{font-family:Roboto,sans-serif;font-weight:600;font-size:24px;line-height:1.25;text-align:center;margin:18px 0 20px}
+  .story p:not(.cat):not(.src){font-family:Roboto,sans-serif;color:var(--p);line-height:1.65;text-align:justify;margin:0 0 14px;overflow-wrap:anywhere}
+  .src{font-size:13px;color:var(--mut)}.src a{text-decoration:underline}
+  .pn{display:flex;justify-content:space-between;gap:16px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line2);font-size:14px;font-weight:600}
+  .pn a:hover{color:var(--blue)}
+  @media (max-width:640px){h1{font-size:32px}.story h2{font-size:21px}.story p:not(.cat):not(.src){text-align:left}}
+</style>
