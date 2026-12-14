@@ -38,7 +38,12 @@ const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline:
       <section class="story" id={`m${i + 1}`}>
         <hr />
         <p class="cat">{s.category.toUpperCase()}</p>
-        {s.image && <img src={s.image} alt="" loading={i ? 'lazy' : 'eager'} />}
+        {s.image && (
+          <figure>
+            <img src={s.image} alt="" loading={i ? 'lazy' : 'eager'} />
+            {s.credit && <figcaption>{s.credit}</figcaption>}
+          </figure>
+        )}
         <h2>{s.title}</h2>
         {paras(s.text).map((p) => <p set:html={p.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')} />)}
         {s.sources.length > 0 && <p class="src">Fontes: {s.sources.map((x, j) => <>{j ? ', ' : ''}<a href={x.url} rel="nofollow noopener">{x.name}</a></>)}</p>}
@@ -69,7 +74,9 @@ const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline:
   .toc a:hover{color:#fff;text-decoration:underline}
   .story hr{border:0;border-top:1px solid var(--line);margin:36px 0 28px}
   .cat{color:var(--blue);font-family:Roboto,sans-serif;font-weight:700;font-size:13px;margin:0 0 16px}
-  .story img{width:100%;border-radius:2px}
+  .story figure{margin:0}
+  .story img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+  .story figcaption{font-size:12px;color:var(--mut);text-align:right;margin-top:6px;font-family:Roboto,sans-serif}
   .story h2{font-family:Roboto,sans-serif;font-weight:600;font-size:24px;line-height:1.25;text-align:center;margin:18px 0 20px}
   .story p:not(.cat):not(.src){font-family:Roboto,sans-serif;color:var(--p);line-height:1.65;text-align:justify;margin:0 0 14px;overflow-wrap:anywhere}
   .src{font-size:13px;color:var(--mut)}.src a{text-decoration:underline}

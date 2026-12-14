@@ -17,6 +17,7 @@ const edicoes = defineCollection({
       category: z.string(),
       title: z.string(),
       image: z.string().optional(),
+      credit: z.string().optional(),      // ex.: "Foto: Marcelo Camargo/Agência Brasil"
       text: z.string(),
       sources: z.array(z.object({ name: z.string(), url: z.string() })).default([]),
     })),

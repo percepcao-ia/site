@@ -1,11 +1,14 @@
-# Rotina diária (9h, America/Sao_Paulo)
+# Rotina diária (9h, America/Sao_Paulo) — 1 edição por dia
 
-1. **Trends:** ler https://trends.google.com/trending/rss?geo=BR e escolher 5 assuntos diversificados (no máximo 1 de cada categoria; evitar crimes contra vulneráveis e boatos).
-2. **Pesquisa:** ler as matérias do feed + ao menos mais uma fonte confiável por assunto.
-3. **Texto** (seguir PROMPT_LIPE.md): matéria ≤1400 caracteres, título, hashtags, `description` ≤180, e roteiro de voz ~900 caracteres (números por extenso, sem fontes).
-4. **Arte:** gerar `spec.json` e rodar `python3 automacao/render.py spec.json public/midia/AAAA-MM-DD/<slug>` → story.png + carrossel_NN.png.
-5. **Áudio:** ElevenLabs, voz TAKuKj9mZMza3cA9jgXT, modelo eleven_multilingual_v2, salvar `audio.mp3` na mesma pasta.
-6. **Vídeo:** `automacao/video.sh story.png audio.mp3 video.mp4` (≤60s).
-7. **Post:** criar `src/content/posts/AAAA-MM-DD-<slug>.md` com image/audio/video/sources.
-8. **Aprovação:** abrir PR "Panorama AAAA-MM-DD" e avisar o Lipe. Ao aprovar: merge → site publica sozinho.
-9. **Redes (Metricool):** agendar Reels/TikTok/Shorts (vídeo), carrossel e Story, com horários variando alguns minutos entre si e o selo de conteúdo de IA ligado quando houver imagem realista de pessoa.
+1. **Temas (Google Trends):** ler https://trends.google.com/trending/rss?geo=BR e escolher **5 assuntos, um de cada**: Política, Economia, Entretenimento, Games, Tecnologia. Se o Trends não tiver um tema da categoria, pegar o assunto mais buscado dela no dia em portais confiáveis. Evitar crimes contra vulneráveis e boatos.
+2. **Pesquisa:** ler as matérias do feed e pelo menos mais uma fonte confiável por assunto.
+3. **Texto** (PROMPT_LIPE.md): resumo autoral e humanizado ≤1400 caracteres, iniciando com CTA sem clichês, título chamativo, hashtags; roteiro de voz (~900 caracteres, números por extenso, sem fontes).
+4. **Imagem de referência (blog, 3:2):** uma por matéria, sempre com crédito.
+   - Preferir fontes com licença de reuso: Agência Brasil (CC BY, crédito "Foto: Nome/Agência Brasil"), Wikimedia Commons (licença livre, crédito do autor + licença), kits de imprensa oficiais (games/tecnologia), Agência Senado/Câmara/gov.br.
+   - Não usar fotos de agências pagas (Reuters, AP, AFP, Getty, Folhapress) só com crédito: crédito não dá direito de uso.
+   - `python3 automacao/imagem_blog.py ref.jpg public/midia/AAAA-MM-DD/<n>.jpg "Foto: …"` e preencher `credit` na matéria.
+5. **Áudio:** ElevenLabs, voz TAKuKj9mZMza3cA9jgXT, eleven_multilingual_v2 → `public/midia/AAAA-MM-DD/audio.mp3` (≤60s; `video.sh` acelera se passar).
+6. **Redes:** arte 9:16 (render.py → story.png, carrossel) + vídeo (video.sh) por matéria.
+7. **Edição:** `src/content/edicoes/AAAA-MM-DD.md` (title dd/mm/aaaa, slug dd-mm-aaaa, cover, audio, stories[categoria, título, imagem, crédito, texto, fontes]).
+8. **Aprovação:** PR "Edição dd/mm/aaaa" + aviso ao Lipe com prévia. Merge = publica.
+9. **Metricool:** agendar Reels/TikTok/Shorts, carrossel e Story, horários variando alguns minutos, selo de IA ligado em imagem realista de pessoa.
