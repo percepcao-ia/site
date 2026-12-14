@@ -3,79 +3,121 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { fmt, postUrl } from '../lib';
 const posts = (await getCollection('posts')).sort((a, b) => +b.data.date - +a.data.date);
-const latest = posts[0];
-const dayKey = (d: Date) => d.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
-const today = latest ? posts.filter((p) => dayKey(p.data.date) === dayKey(latest.data.date)) : [];
+const dayKey = (d: Date) => d.toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
+const byDay = new Map<string, typeof posts>();
+for (const p of posts) { const k = dayKey(p.data.date); byDay.set(k, [...(byDay.get(k) ?? []), p]); }
+const days = [...byDay.entries()];
+const [todayKey, todayDesc = []] = days[0] ?? [];
+const today = [...todayDesc].sort((a, b) => +a.data.date - +b.data.date);
 const [lead, ...rest] = today;
-const older = posts.filter((p) => !today.includes(p)).slice(0, 12);
+const archive = days.slice(1, 7);
 const trending = today.map((p) => p.data.tags[0] ?? p.data.category);
+const n = today.length;
 ---
 <Base trending={trending}>
   {lead ? (
-    <>
-      <div class="head">
-        <h1>Panorama de hoje</h1>
-        <span>{fmt(lead.data.date, { weekday: 'long', day: 'numeric', month: 'long' })} · {today.length} {today.length === 1 ? "assunto" : "assuntos"} que o Brasil está buscando</span>
+    <section class="today">
+      <div class="intro">
+        <p class="kick">{fmt(lead.data.date, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+        <h1>O panorama de hoje</h1>
+        <p class="sub">{n} {n === 1 ? 'assunto' : 'assuntos'} que o Brasil está buscando, explicados em 1 minuto.</p>
       </div>
-      <div class="grid">
+      <div class="bento">
         <article class="lead">
-          {lead.data.image && <img src={lead.data.image} alt="" class="art" />}
+          <a href={postUrl(lead.id)} class="lart" aria-hidden="true" tabindex="-1">{lead.data.image && <img src={lead.data.image} alt="" />}</a>
           <div class="lbody">
-            <span class="tag">{lead.data.category}</span>
+            <span class="chip">{lead.data.category}</span>
             <h2><a href={postUrl(lead.id)}>{lead.data.title}</a></h2>
             <p>{lead.data.description}</p>
             <div class="acts">
               <a class="btn" href={postUrl(lead.id)}>Ler a matéria</a>
-              {lead.data.audio && <a class="btn ghost" href={postUrl(lead.id) + '#ouvir'}>▶ Ouvir em 1 minuto</a>}
+              {lead.data.audio && <a class="btn ghost" href={postUrl(lead.id) + '#ouvir'}>▶ Ouvir em 1 min</a>}
             </div>
           </div>
         </article>
-        <aside class="side">
-          <h3 class="kick">Também hoje</h3>
-          {rest.map((p, i) => (
-            <a class="item" href={postUrl(p.id)}><b>{i + 2}</b><span><span class="kick">{p.data.category}</span><span class="t">{p.data.title}</span></span></a>
-          ))}
-        </aside>
-      </div>
-    </>
-  ) : <h1>Em breve</h1>}
-  {older.length > 0 && (
-    <section class="old">
-      <h3>Edições anteriores</h3>
-      <div class="cards">
-        {older.map((p) => (
-          <a class="card" href={postUrl(p.id)}>
-            {p.data.image ? <img src={p.data.image} alt="" /> : <div class="ph" />}
-            <div class="cb"><span class="kick">{fmt(p.data.date)} · {p.data.category}</span><p>{p.data.title}</p></div>
+        {rest.map((p, i) => (
+          <a class="mini" href={postUrl(p.id)}>
+            <span class="num">{i + 2}</span>
+            <span class="mtext"><span class="kick">{p.data.category}</span><b>{p.data.title}</b></span>
+            {p.data.image && <img src={p.data.image} alt="" class="mthumb" />}
           </a>
         ))}
       </div>
     </section>
+  ) : <h1>Em breve</h1>}
+
+  {archive.length > 0 && (
+    <section class="arch">
+      <h2 class="sh">Edições anteriores</h2>
+      {archive.map(([k, ps]) => (
+        <div class="day">
+          <h3>{fmt(ps[0].data.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</h3>
+          <div class="rail">
+            {ps.map((p) => (
+              <a class="card" href={postUrl(p.id)}>
+                <div class="cimg">{p.data.image ? <img src={p.data.image} alt="" loading="lazy" /> : null}</div>
+                <div class="cb"><span class="kick">{p.data.category}</span><b>{p.data.title}</b></div>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </section>
   )}
-  <section class="news">
-    <div><h3>Receba o panorama do dia</h3><p>Os assuntos mais buscados, resumidos em 1 minuto, todo dia às 9h.</p></div>
-    <a class="btn" href="https://www.instagram.com/percepcaoia">Seguir no Instagram</a>
+
+  <section class="cta">
+    <div>
+      <h2>Todo dia às 9h, no seu feed</h2>
+      <p>Os mesmos 5 assuntos viram vídeo de 1 minuto no Instagram, TikTok e YouTube.</p>
+    </div>
+    <div class="ctab">
+      <a class="btn" href="https://www.instagram.com/percepcaoia">Instagram</a>
+      <a class="btn ghost" href="https://www.tiktok.com/@percepcaoia">TikTok</a>
+      <a class="btn ghost" href="https://www.youtube.com/@percepcaoia">YouTube</a>
+    </div>
   </section>
 </Base>
 <style>
-  .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:20px}
-  .head h1{margin:0;font-size:34px;font-weight:900;letter-spacing:-1px}.head span{color:var(--mut);font-weight:600}
-  .grid{display:flex;flex-wrap:wrap;gap:28px}
-  .lead{flex:999 1 560px;min-width:0;background:var(--navy);color:#fff;border-radius:22px;overflow:hidden;display:flex;flex-wrap:wrap}
-  .art{width:300px;max-width:100%;aspect-ratio:9/16;object-fit:cover}
-  .lbody{flex:1 1 300px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-  .lbody h2{margin:0;font-size:38px;line-height:1.07;font-weight:900;letter-spacing:-1.5px}
-  .lbody p{margin:0;font-size:18px;line-height:1.55;color:#D4DBEA}
-  .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
-  .side{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:14px}.side h3{margin:0}
-  .item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;gap:16px}
-  .item b{font-size:30px;font-weight:900;color:#C99700;line-height:1}.item .t{display:block;font-weight:700;font-size:17px;line-height:1.3;margin-top:4px}
-  .item:hover{border-color:var(--y)}
-  .old{margin-top:56px}.old h3{font-size:24px;font-weight:900;margin:0 0 18px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .card img,.card .ph{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;background:#DDE3EE;display:block}
-  .cb{padding:16px}.cb p{margin:6px 0 0;font-weight:700;line-height:1.35}
-  .news{margin-top:56px;background:var(--navy);color:#fff;border-radius:22px;padding:36px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
-  .news h3{margin:0;font-size:28px;font-weight:900}.news p{margin:8px 0 0;color:#B8C4DE}
+  .intro{margin-bottom:24px}
+  .intro h1{font-size:clamp(34px,5vw,56px);line-height:1;font-weight:900;letter-spacing:-.04em;margin:6px 0 10px}
+  .intro .sub{color:var(--mut);font-size:17px;margin:0}
+  .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .bento .mini{grid-column:span 2}
+  .lead{grid-column:span 4;background:var(--navy);color:#fff;border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr)}
+  .lart{background:var(--navy2)}
+  .lart img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .lbody{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:16px;align-items:flex-start;justify-content:center}
+  .lbody h2{margin:0;font-size:clamp(28px,3.4vw,46px);line-height:1.05;font-weight:900;letter-spacing:-.03em}
+  .lbody p{margin:0;font-size:18px;line-height:1.55;color:#D4DBEA;max-width:600px}
+  .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .mini{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:start;transition:border-color .15s,transform .15s}
+  .mini:hover{border-color:var(--y);transform:translateY(-2px)}
+  .num{width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--y);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:16px}
+  .mtext{display:flex;flex-direction:column;gap:6px}
+  .mtext b{font-size:18px;line-height:1.3}
+  .mthumb{width:64px;height:96px;object-fit:cover;object-position:top;border-radius:10px}
+  .sh{font-size:28px;font-weight:900;letter-spacing:-.02em;margin:0 0 8px}
+  .arch{margin-top:64px}
+  .day h3{font-size:14px;color:var(--mut);font-weight:700;margin:24px 0 12px}
+  .rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .card:hover{border-color:var(--y)}
+  .cimg{aspect-ratio:16/10;background:linear-gradient(135deg,var(--navy2),var(--navy))}
+  .cimg img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .cb{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px}
+  .cb b{font-size:15px;line-height:1.35}
+  .cta{margin-top:64px;background:var(--navy);color:#fff;border-radius:var(--r);padding:clamp(24px,4vw,44px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+  .cta h2{margin:0;font-size:clamp(24px,3vw,32px);font-weight:900;letter-spacing:-.02em}
+  .cta p{margin:8px 0 0;color:#B8C4DE}
+  .ctab{display:flex;flex-wrap:wrap;gap:10px}
+  @media (max-width:1080px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.lead{grid-column:span 2}.bento .mini{grid-column:span 1}}
+  @media (max-width:720px){
+    .bento{grid-template-columns:minmax(0,1fr)}.lead{grid-column:auto;grid-template-columns:1fr}.bento .mini{grid-column:auto}
+    .lart{display:none}
+    .lbody p{font-size:16px}
+    .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}
+    .rail::-webkit-scrollbar{display:none}
+    .rail .card{flex:0 0 72%;scroll-snap-align:start}
+    .acts .btn{flex:1 1 auto;justify-content:center}
+  }
 </style>

@@ -1,9 +1,11 @@
 ---
+import Logo from '../components/Logo.astro';
 import { CATS, slugify, SOCIAL } from '../lib';
 interface Props { title?: string; description?: string; image?: string; trending?: string[] }
 const { title, description = 'Os assuntos que o Brasil está buscando, resumidos todo dia.', image = '/marca/avatar.png', trending = [] } = Astro.props;
 const full = title ? `${title} | Percepção IA` : 'Percepção IA – Panorama de Notícias';
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -12,6 +14,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{full}</title>
   <meta name="description" content={description} />
+  <meta name="theme-color" content="#0A1430" />
   <link rel="canonical" href={canonical} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="alternate" type="application/rss+xml" title="Percepção IA" href="/rss.xml" />
@@ -24,50 +27,95 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
 </head>
 <body>
-  <header class="top">
-    <div class="wrap bar">
-      <a href="/" aria-label="Página inicial"><img src="/marca/logo_dark.png" alt="Percepção IA" class="logo" /></a>
-      <nav class="nav">
-        <a href="/" class="on">Hoje</a>
-        {CATS.map((c) => <a href={`/categoria/${slugify(c)}/`}>{c}</a>)}
+  <header class="hd">
+    <div class="wrap hrow">
+      <a href="/" aria-label="Percepção IA, página inicial"><Logo size={40} /></a>
+      <nav class="nav" aria-label="Seções">
+        <a href="/" class={path === '/' ? 'on' : ''}>Hoje</a>
+        {CATS.map((c) => { const u = `/categoria/${slugify(c)}/`; return <a href={u} class={path.startsWith(u) ? 'on' : ''}>{c}</a>; })}
       </nav>
-      <a class="btn" href={SOCIAL.instagram}>Seguir no Instagram</a>
+      <a class="follow" href={SOCIAL.instagram}>Seguir</a>
+      <details class="menu">
+        <summary aria-label="Abrir menu"><span></span><span></span><span></span></summary>
+        <div class="drop">
+          <a href="/">Hoje</a>
+          {CATS.map((c) => <a href={`/categoria/${slugify(c)}/`}>{c}</a>)}
+          <a class="btn" href={SOCIAL.instagram}>Seguir no Instagram</a>
+        </div>
+      </details>
     </div>
+    {trending.length > 0 && (
+      <div class="tk"><div class="wrap tkrow"><b>Em alta</b><div class="tklist">{trending.map((t) => <span>{t}</span>)}</div></div></div>
+    )}
   </header>
-  {trending.length > 0 && (
-    <div class="trend"><div class="wrap trow"><b>EM ALTA AGORA</b>{trending.map((t) => <span>{t}</span>)}</div></div>
-  )}
   <main class="wrap main"><slot /></main>
-  <footer class="foot">
-    <div class="wrap bar">
-      <img src="/marca/logo_dark.png" alt="Percepção IA" class="logo sm" />
-      <div class="links">
-        <a href={SOCIAL.tiktok}>TikTok</a><a href={SOCIAL.youtube}>YouTube</a><a href={SOCIAL.instagram}>Instagram</a>
-        <a href="/contato/">Contato</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Privacidade</a>
+  <footer class="ft">
+    <div class="wrap fgrid">
+      <div class="fbrand">
+        <Logo size={44} sub />
+        <p>Os assuntos mais buscados do Brasil, explicados em 1 minuto. Todo dia às 9h.</p>
+      </div>
+      <div>
+        <h4>Seções</h4>
+        <ul>{CATS.slice(0, 6).map((c) => <li><a href={`/categoria/${slugify(c)}/`}>{c}</a></li>)}</ul>
+      </div>
+      <div>
+        <h4>Siga</h4>
+        <ul><li><a href={SOCIAL.instagram}>Instagram</a></li><li><a href={SOCIAL.tiktok}>TikTok</a></li><li><a href={SOCIAL.youtube}>YouTube</a></li><li><a href="/rss.xml">RSS</a></li></ul>
+      </div>
+      <div>
+        <h4>Institucional</h4>
+        <ul><li><a href="/contato/">Contato</a></li><li><a href="/termos/">Termos de uso</a></li><li><a href="/privacidade/">Privacidade</a></li></ul>
       </div>
     </div>
+    <div class="wrap fbot">© {new Date().getFullYear()} Percepção IA · Textos com apoio de inteligência artificial e revisão editorial.</div>
   </footer>
 </body>
 </html>
 <style is:global>
-  :root{--navy:#0A1430;--navy2:#14254A;--y:#FFC72C;--ink:#0A1430;--mut:#4A5A7A;--bg:#F4F6FA;--line:#E1E6F0}
+  :root{--navy:#0A1430;--navy2:#14254A;--navy3:#1E3363;--y:#FFC72C;--ink:#0A1430;--mut:#55627F;--bg:#F3F5F9;--card:#fff;--line:#E3E8F1;--r:20px}
   *{box-sizing:border-box}
-  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
   a{color:inherit;text-decoration:none}
-  img{max-width:100%}
-  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-  .top{background:var(--navy)}
-  .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
-  .logo{height:52px;width:auto;display:block}.logo.sm{height:40px}
-  .nav{display:flex;flex-wrap:wrap;gap:22px;font-weight:600;font-size:15px}
-  .nav a{color:#E6EBF5}.nav a.on,.nav a:hover{color:var(--y)}
-  .btn{background:var(--y);color:var(--navy);font-weight:800;font-size:14px;padding:12px 18px;border-radius:10px;display:inline-flex;align-items:center;gap:8px}
-  .btn.ghost{background:transparent;border:2px solid var(--y);color:var(--y)}
-  .trend{background:var(--navy2);color:#B8C4DE;font-size:14px;font-weight:600}
-  .trow{display:flex;flex-wrap:wrap;gap:20px;padding-top:10px;padding-bottom:10px}.trow b{color:var(--y)}
-  .main{padding-top:36px;padding-bottom:64px}
-  .foot{background:var(--navy);color:#B8C4DE;font-size:14px}
-  .foot .links{display:flex;flex-wrap:wrap;gap:20px}
-  .tag{display:inline-block;background:var(--y);color:var(--navy);font-weight:800;font-size:12px;padding:5px 10px;border-radius:7px;letter-spacing:1px;text-transform:uppercase}
-  .kick{font-size:12px;font-weight:800;color:var(--mut);letter-spacing:1px;text-transform:uppercase}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 20px}
+  .main{padding-top:28px;padding-bottom:72px}
+  .btn{background:var(--y);color:var(--navy);font-weight:800;font-size:15px;padding:13px 20px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer}
+  .btn.ghost{background:transparent;color:var(--y);box-shadow:inset 0 0 0 2px var(--y)}
+  .chip{display:inline-block;background:var(--y);color:var(--navy);font-weight:800;font-size:11px;padding:5px 10px;border-radius:999px;letter-spacing:.08em;text-transform:uppercase}
+  .chip.soft{background:#FFF3CC;color:#7A5A00}
+  .kick{font-size:12px;font-weight:800;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+  /* header */
+  .hd{background:var(--navy);position:sticky;top:0;z-index:20}
+  .hrow{display:flex;align-items:center;gap:24px;height:68px}
+  .nav{display:flex;gap:4px;margin-left:auto;font-weight:600;font-size:14px}
+  .nav a{color:#C9D3E8;padding:8px 12px;border-radius:999px}
+  .nav a:hover{color:#fff;background:var(--navy2)}
+  .nav a.on{color:var(--navy);background:var(--y)}
+  .follow{background:transparent;color:var(--y);box-shadow:inset 0 0 0 2px var(--y);font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px}
+  .menu{display:none;margin-left:auto}
+  .menu summary{list-style:none;cursor:pointer;width:44px;height:44px;border-radius:12px;background:var(--navy2);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu summary span{width:20px;height:2px;background:#fff;border-radius:2px}
+  .drop{position:absolute;left:0;right:0;top:68px;background:var(--navy);padding:12px 20px 24px;display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--navy2)}
+  .drop a{color:#E6EBF5;font-weight:700;font-size:17px;padding:12px 4px;border-bottom:1px solid var(--navy2)}
+  .drop .btn{margin-top:16px;justify-content:center;border:0;color:var(--navy)}
+  .tk{background:var(--navy2)}
+  .tkrow{display:flex;align-items:center;gap:16px;height:40px;font-size:13px;font-weight:600;color:#B8C4DE}
+  .tkrow b{color:var(--y);text-transform:uppercase;letter-spacing:.1em;font-size:11px;flex:0 0 auto}
+  .tklist{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .tklist::-webkit-scrollbar{display:none}
+  .tklist span::before{content:"#";color:var(--y);margin-right:2px}
+  @media (max-width:1080px){.nav,.follow{display:none}.menu{display:block}}
+  /* footer */
+  .ft{background:var(--navy);color:#B8C4DE;font-size:14px}
+  .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding-top:48px;padding-bottom:32px}
+  .fbrand p{max-width:320px;line-height:1.6;margin:16px 0 0}
+  .ft h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:6px 0 14px}
+  .ft ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .ft a:hover{color:var(--y)}
+  .fbot{border-top:1px solid var(--navy2);padding-top:20px;padding-bottom:28px;font-size:12px;color:#8492B3}
+  @media (max-width:860px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+  @media (max-width:340px){.fgrid{grid-template-columns:1fr}}
 </style>
