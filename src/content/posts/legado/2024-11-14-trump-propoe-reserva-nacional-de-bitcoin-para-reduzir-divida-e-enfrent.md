@@ -1,0 +1,10 @@
+---
+title: "Trump Propõe Reserva Nacional de Bitcoin para Reduzir Dívida e Enfrentar a Inflação nos Estados Unidos"
+description: "Em um movimento significativo para a economia digital e o mercado de criptomoedas, Donald Trump sugeriu a criação de uma “reserva estratégica de bitcoin” como parte de suas…"
+date: 2024-11-14T09:05:00-03:00
+category: Brasil
+legacy: true
+image: /midia/legado/2024-11/vecteezy_golden-bitcoin-coin-on-us-dollars_7183968-1024x683.jpg
+---
+
+Em um movimento significativo para a economia digital e o mercado de criptomoedas, Donald Trump sugeriu a criação de uma “reserva estratégica de bitcoin” como parte de suas propostas políticas.Essa ideia, que visa tornar o bitcoin parte das reservas federais, foi complementada pela proposta da senadora Cynthia Lummis. Ela apresentou um projeto que busca alocar 5% da reserva mundial de bitcoin (cerca de 1 milhão de unidades) para o governo dos estados unidos, com o objetivo de reduzir a dívida nacional no longo prazo. A ideia seria acumular bitcoin em um período de cinco anos, utilizando parte dos recursos excedentes dos bancos federais, que tradicionalmente mantêm ativos como ouro e moedas estrangeiras. Trump, que já foi crítico do bitcoin, agora vê na criptomoeda uma maneira de enfrentar os riscos financeiros que atribui ao governo dos Estados unidos e às políticas inflacionárias. Esse movimento reflete uma mudança de percepção entre muitos políticos conservadores que enxergam o bitcoin como uma alternativa ao dólar, especialmente em tempos de alta inflação e instabilidade financeira. Esse passo audacioso levanta questões sobre como a inclusão do bitcoin em reservas nacionais afetaria a economia, dado o histórico volátil do ativo. Mesmo com o apoio de Lummis, especialistas avaliam que há chances limitadas de que essa proposta se concretize em um futuro próximo, pois ainda enfrenta resistência dentro do sistema econômico tradicional e requer suporte legislativo considerável. Essa visão de um “bitcoin estratégico” reflete, em parte, o entusiasmo da comunidade cripto, que espera uma abordagem mais positiva em relação a ativos digitais em seu segundo mandato.
