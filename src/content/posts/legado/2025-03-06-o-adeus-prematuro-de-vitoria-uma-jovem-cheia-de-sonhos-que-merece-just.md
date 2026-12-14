@@ -4,7 +4,7 @@ description: "A história de Vitória Regina de Sousa, uma jovem de 17 anos, com
 date: 2025-03-06T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Vitoria-768x429.jpg
+image: /midia/legado/2025-03/vitoria-768x429.jpg
 ---
 
 A história de Vitória Regina de Sousa, uma jovem de 17 anos, comoveu a comunidade de Cajamar, São Paulo. No dia 26 de fevereiro de 2025, após encerrar seu turno como operadora de caixa em um restaurante de shopping, Vitória enfrentou uma situação atípica: o carro da família estava com problemas mecânicos, impossibilitando seu pai de buscá-la, como de costume. Assim, ela precisou retornar sozinha para casa, utilizando o transporte público.

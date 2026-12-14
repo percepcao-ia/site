@@ -4,7 +4,7 @@ description: "A Champions League 2025 entrou na sua fase decisiva! A UEFA sorteo
 date: 2025-02-21T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Champions-768x407.jpg
+image: /midia/legado/2025-02/champions-768x407.jpg
 ---
 
 A Champions League 2025 entrou na sua fase decisiva! A UEFA sorteou os confrontos das oitavas de final, e o que já era empolgante ficou ainda mais eletrizante! 💥 O grande destaque é o clássico de Madrid entre Real e Atlético, um duelo que promete tensão, rivalidade e futebol de alto nível. Além disso, PSG e Liverpool farão um confronto de gigantes, enquanto Bayern de Munique e Bayer Leverkusen protagonizam um duelo alemão que pode surpreender.

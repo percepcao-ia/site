@@ -4,7 +4,7 @@ description: "⚖️ Em um momento decisivo para a democracia brasileira, o Supr
 date: 2025-03-26T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/REUTERS_Amanda-Perobelli-768x512.jpg
+image: /midia/legado/2025-03/reuters-amanda-perobelli-768x512.jpg
 ---
 
 ⚖️ Em um momento decisivo para a democracia brasileira, o Supremo Tribunal Federal (STF) tomou uma decisão histórica nesta quarta-feira (26/03/2025): por unanimidade, tornou réus o ex-presidente Jair Bolsonaro e sete de seus aliados em um processo que investiga uma tentativa de golpe de Estado. 🇧🇷

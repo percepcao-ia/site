@@ -4,7 +4,7 @@ description: "O mundo do futebol brasileiro ⚽🇧🇷 foi surpreendido recente
 date: 2025-03-12T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Reproducao-Cruzeiro-768x432.jpg
+image: /midia/legado/2025-03/reproducao-cruzeiro-768x432.jpg
 ---
 
 O mundo do futebol brasileiro ⚽🇧🇷 foi surpreendido recentemente com a decisão de Ronaldo Nazário, o icônico Fenômeno 🌟, de retirar sua candidatura à presidência da Confederação Brasileira de Futebol (CBF) 🏛️.

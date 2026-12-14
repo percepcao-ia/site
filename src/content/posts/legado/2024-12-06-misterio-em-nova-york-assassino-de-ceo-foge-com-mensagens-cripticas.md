@@ -4,7 +4,7 @@ description: "Na última quarta-feira (4), Brian Thompson, CEO da UnitedHealthca
 date: 2024-12-06T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/New-York.jpg
+image: /midia/legado/2024-12/new-york.jpg
 ---
 
 Na última quarta-feira (4), Brian Thompson, CEO da UnitedHealthcare, foi brutalmente assassinado na movimentada 6ª Avenida, em Nova York. O crime, ocorrido em frente ao Hilton Hotel, revelou detalhes chocantes: o assassino, portando uma pistola com silenciador, disparou diversas vezes antes de fugir de bicicleta. Cápsulas deixadas no local continham mensagens como “Atrase” e “Negue”, remetendo ao controverso livro sobre práticas de seguradoras de saúde nos EUA.

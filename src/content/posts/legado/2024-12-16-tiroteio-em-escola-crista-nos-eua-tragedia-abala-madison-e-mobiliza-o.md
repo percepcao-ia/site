@@ -4,7 +4,7 @@ description: "Uma tragédia abalou Madison, Wisconsin, nesta segunda-feira (16/1
 date: 2024-12-16T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Foto_WMTV-1024x683.png
+image: /midia/legado/2024-12/foto-wmtv-1024x683.png
 ---
 
 Uma tragédia abalou Madison, Wisconsin, nesta segunda-feira (16/12/2024). Um tiroteio na Escola Cristã Abundant Life resultou na morte de pelo menos duas pessoas, incluindo o suspeito, segundo informações da polícia local. O incidente, ocorrido às 10h57 (13h57 no horário de Brasília), também deixou nove pessoas feridas. Inicialmente, foi divulgado erroneamente que quatro vítimas haviam falecido, mas as autoridades corrigiram a informação durante uma coletiva de imprensa.

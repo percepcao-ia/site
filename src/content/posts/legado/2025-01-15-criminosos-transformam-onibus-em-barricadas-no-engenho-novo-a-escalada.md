@@ -4,7 +4,7 @@ description: "No início da tarde desta quarta-feira (15/01/2025), o Engenho Nov
 date: 2025-01-15T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/TV-Globo.jpg
+image: /midia/legado/2025-01/tv-globo.jpg
 ---
 
 No início da tarde desta quarta-feira (15/01/2025), o Engenho Novo, na Zona Norte do Rio de Janeiro, foi palco de uma ação ousada: criminosos sequestraram dois ônibus das linhas 638 (Marechal Hermes x Praça Saens Peña) e 353 (Gardênia Azul x Terminal Gentileza), utilizando-os como barricadas para bloquear vias de acesso ao Morro do São João. Além disso, objetos foram incendiados para intensificar as obstruções.

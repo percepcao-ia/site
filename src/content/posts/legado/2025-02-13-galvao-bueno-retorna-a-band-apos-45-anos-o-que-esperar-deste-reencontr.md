@@ -4,7 +4,7 @@ description: "🌟🎤 A volta de Galvão Bueno à Band é uma verdadeira revolu
 date: 2025-02-13T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Galvao-Estadao-768x377.jpg
+image: /midia/legado/2025-02/galvao-estadao-768x377.jpg
 ---
 
 🌟🎤 A volta de Galvão Bueno à Band é uma verdadeira revolução para a televisão brasileira! Depois de 45 anos, o narrador icônico assina contrato com a emissora nesta quinta-feira, 13 de fevereiro de 2025, e trará um novo programa esportivo para as noites de segunda-feira. A expectativa é enorme para esse retorno, especialmente por ser um dos maiores nomes da narração esportiva. 🏆✨

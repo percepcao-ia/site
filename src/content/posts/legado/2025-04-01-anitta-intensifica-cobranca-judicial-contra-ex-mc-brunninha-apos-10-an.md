@@ -4,7 +4,7 @@ description: "A disputa legal entre Anitta 🎤 e Brunna Lopes, conhecida no mei
 date: 2025-04-01T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/Anitta-1024x674.png
+image: /midia/legado/2025-04/anitta-1024x674.png
 ---
 
 A disputa legal entre Anitta 🎤 e Brunna Lopes, conhecida no meio artístico como ex-MC Brunninha, se arrasta por mais de dez anos ⏳, revelando os desafios enfrentados no cenário musical brasileiro 🎶. Tudo começou em 2014, quando Brunninha acusou Anitta de plagiar a melodia de sua música no sucesso “Show das Poderosas”. A Justiça ⚖️, após análise detalhada, rejeitou as alegações de plágio e determinou que Brunninha, sua mãe Jane Lopes e o empresário André Zander de Frontin indenizassem Anitta por danos morais 💰.

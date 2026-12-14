@@ -4,7 +4,7 @@ description: "Nos últimos anos, a Shein emergiu como uma potência no mercado g
 date: 2025-03-25T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Shein-768x403.png
+image: /midia/legado/2025-03/shein-768x403.png
 ---
 
 Nos últimos anos, a Shein emergiu como uma potência no mercado global de moda rápida, desafiando e superando marcas estabelecidas como Zara e H&M. 🛍️ Em 2024, a varejista chinesa alcançou uma participação de mercado de 1,53% 📊, representando um aumento de 0,24 pontos percentuais em comparação ao ano anterior. Esse crescimento reflete a mudança nas preferências dos consumidores, que buscam variedade 🎭, preços acessíveis 💵 e entregas rápidas 📦.

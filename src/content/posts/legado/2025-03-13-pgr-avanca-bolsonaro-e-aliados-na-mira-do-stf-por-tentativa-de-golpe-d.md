@@ -4,7 +4,7 @@ description: "O Brasil está diante de um momento decisivo! A Procuradoria-Geral
 date: 2025-03-13T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Brenno-Carvalho_Agencia-O-Globo-768x512.jpg
+image: /midia/legado/2025-03/brenno-carvalho-agencia-o-globo-768x512.jpg
 ---
 
 O Brasil está diante de um momento decisivo! A Procuradoria-Geral da República (PGR) recomendou que o Supremo Tribunal Federal (STF) aceite a denúncia contra Jair Bolsonaro e aliados, acusados de arquitetar um golpe de Estado para impedir a posse de Luiz Inácio Lula da Silva. 🏛️

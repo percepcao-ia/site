@@ -4,7 +4,7 @@ description: "Em janeiro de 2025, o Índice Nacional de Preços ao Consumidor Am
 date: 2025-01-24T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_abstract-blurred-supermarket-background_1664042-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-abstract-blurred-supermarket-background-1664042-768x512.jpg
 ---
 
 Em janeiro de 2025, o Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15) registrou um aumento de 0,11%, impulsionado principalmente pela alta nos preços de alimentos e bebidas. Nos últimos 12 meses, a prévia da inflação acumula alta de 4,5%, conforme dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) em 24 de janeiro de 2025.

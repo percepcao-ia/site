@@ -4,7 +4,7 @@ description: "“Ainda Estou Aqui” acaba de garantir 3 indicações na maior p
 date: 2025-01-23T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Ainda-estou-aqui-768x432.png
+image: /midia/legado/2025-01/ainda-estou-aqui-768x432.png
 ---
 
 “Ainda Estou Aqui” acaba de garantir 3 indicações na maior premiação do cinema mundial! Isso mesmo, nosso país tá fazendo história em Hollywood!

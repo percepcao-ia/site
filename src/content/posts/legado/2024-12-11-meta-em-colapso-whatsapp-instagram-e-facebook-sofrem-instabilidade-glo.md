@@ -4,7 +4,7 @@ description: "Na tarde desta quarta-feira, 11 de dezembro de 2024, milhões de u
 date: 2024-12-11T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/vecteezy_the-apps-of-social-media-networks-facebook-whatsapp-and_16479214-768x512.jpg
+image: /midia/legado/2024-12/vecteezy-the-apps-of-social-media-networks-facebook-whatsapp-and-16479214-768x51.jpg
 ---
 
 Na tarde desta quarta-feira, 11 de dezembro de 2024, milhões de usuários em todo o mundo enfrentaram dificuldades com as plataformas da Meta: WhatsApp, Instagram e Facebook. No Brasil, relatos começaram por volta das 14h30, com o WhatsApp liderando as queixas no site Downdetector, registrando mais de 70 mil reclamações, sendo 69% delas sobre falhas no envio de mensagens. No Instagram e Facebook, os problemas também afetaram milhares, gerando mais de 3.400 e 1.300 notificações, respectivamente.

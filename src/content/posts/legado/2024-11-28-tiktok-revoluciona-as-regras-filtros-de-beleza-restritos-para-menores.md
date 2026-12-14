@@ -4,7 +4,7 @@ description: "O TikTok deu um passo ousado ao limitar o acesso a filtros de bele
 date: 2024-11-28T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/vecteezy_afyonkarahisar-turkey-december-20-2023-tiktok-android_36135378-768x512.jpg
+image: /midia/legado/2024-11/vecteezy-afyonkarahisar-turkey-december-20-2023-tiktok-android-36135378-768x512.jpg
 ---
 
 O TikTok deu um passo ousado ao limitar o acesso a filtros de beleza para menores de 18 anos, com implementação gradativa no Brasil e no mundo. A medida visa reduzir os impactos negativos na saúde mental, especialmente entre crianças e adolescentes, ao combater a normalização de padrões irreais de beleza. A decisão baseia-se em um estudo da organização Internet Matters, que revelou como esses filtros distorcem a percepção da realidade e influenciam a formação da identidade dos jovens.

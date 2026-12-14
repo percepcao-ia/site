@@ -4,7 +4,7 @@ description: "Na moda, cada detalhe conta, e cada movimento pode mudar o jogo �
 date: 2025-04-10T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Prada-768x512.jpg
+image: /midia/legado/2025-04/prada-768x512.jpg
 ---
 
 Na moda, cada detalhe conta, e cada movimento pode mudar o jogo 🎲. No dia 10/04/2025, o mercado de luxo foi surpreendido por um anúncio de impacto: a Prada adquiriu a grife Versace por cerca de US$ 1,4 bilhão 💼💶. Essa união não é apenas uma transação financeira; é um símbolo poderoso de resgate da força italiana no universo fashion global 🇮🇹✨.

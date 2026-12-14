@@ -4,7 +4,7 @@ description: "Em uma reviravolta inesperada, os astronautas da NASA, Sunita “S
 date: 2025-03-21T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_astronaut-in-space_22638824-768x430.jpg
+image: /midia/legado/2025-03/vecteezy-astronaut-in-space-22638824-768x430.jpg
 ---
 
 Em uma reviravolta inesperada, os astronautas da NASA, Sunita “Suni” Williams e Barry “Butch” Wilmore, embarcaram em uma missão de 8 dias, mas acabaram passando impressionantes 286 dias no espaço 🕰️🚀. Seu retorno aconteceu em 18 de março de 2025, encerrando uma jornada de desafios e superação 🌎💫. (elpais.com)

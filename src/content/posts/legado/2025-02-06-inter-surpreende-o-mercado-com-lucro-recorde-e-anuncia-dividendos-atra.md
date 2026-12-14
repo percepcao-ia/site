@@ -4,7 +4,7 @@ description: "O Banco Inter acaba de surpreender o mercado financeiro ao reporta
 date: 2025-02-06T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Inter-768x512.jpg
+image: /midia/legado/2025-02/inter-768x512.jpg
 ---
 
 O Banco Inter acaba de surpreender o mercado financeiro ao reportar um lucro líquido de R$ 260 milhões no terceiro trimestre de 2024, representando um impressionante aumento de 149,6% em relação ao mesmo período do ano anterior. Este desempenho notável elevou o retorno sobre o patrimônio líquido (ROE) para 11,9%, um crescimento de 6,2 pontos percentuais em um ano.

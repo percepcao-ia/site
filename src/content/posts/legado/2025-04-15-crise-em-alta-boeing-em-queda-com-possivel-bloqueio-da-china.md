@@ -4,7 +4,7 @@ description: "O que parecia um simples contratempo virou uma grande turbulência
 date: 2025-04-15T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-15_04_2025-14_51_57-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-15-04-2025-14-51-57-1024x683.png
 ---
 
 O que parecia um simples contratempo virou uma grande turbulência nos céus da economia mundial . Nesta terça-feira (15), ações da Boeing recuaram mais de 1% após rumores de que a China suspendeu a entrega de aeronaves da gigante americana . A notícia, veiculada pela Bloomberg, reacende a tensão da guerra comercial entre os dois gigantes: Estados Unidos e China .

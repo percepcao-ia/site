@@ -4,7 +4,7 @@ description: "A Forbes divulgou nesta terça-feira, 1º de abril de 2025, sua tr
 date: 2025-04-01T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Forbes-768x514.png
+image: /midia/legado/2025-04/forbes-768x514.png
 ---
 
 A Forbes divulgou nesta terça-feira, 1º de abril de 2025, sua tradicional lista de bilionários, trazendo novidades e reafirmando posições no cenário econômico global. 🌍 O Brasil é representado por 48 nomes, com destaque para a estreia de Mário Araripe, empresário cearense de 70 anos. 🔋 Fundador da Casa dos Ventos em 2007, Araripe transformou a empresa na maior desenvolvedora de energia renovável do país, acumulando uma fortuna de US$ 3 bilhões (cerca de R$ 17,1 bilhões). (opovo.com.br) 💰

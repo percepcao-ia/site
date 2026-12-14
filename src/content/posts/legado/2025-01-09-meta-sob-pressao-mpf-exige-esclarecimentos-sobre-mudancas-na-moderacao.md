@@ -4,7 +4,7 @@ description: "O Ministério Público Federal (MPF) de São Paulo notificou a Met
 date: 2025-01-09T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_facebook-logo-on-a-web-page-illustrative-editorial_2977845-1024x768.jpg
+image: /midia/legado/2025-01/vecteezy-facebook-logo-on-a-web-page-illustrative-editorial-2977845-1024x768.jpg
 ---
 
 O Ministério Público Federal (MPF) de São Paulo notificou a Meta em 8 de janeiro de 2025, solicitando esclarecimentos sobre a aplicação no Brasil das recentes alterações na política de moderação de conteúdo anunciadas por Mark Zuckerberg. O CEO afirmou que a empresa encerrará o sistema de checagem de fatos no Facebook e Instagram, substituindo-o por um modelo de “Notas da Comunidade”, semelhante ao implementado por Elon Musk no X (antigo Twitter).

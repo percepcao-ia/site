@@ -4,7 +4,7 @@ description: "Em uma decisão histórica no Brasil, o Cade determinou que a Appl
 date: 2024-11-27T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Apple-x-Cade-1024x585.png
+image: /midia/legado/2024-11/apple-x-cade-1024x585.png
 ---
 
 Em uma decisão histórica no Brasil, o Cade determinou que a Apple flexibilize o pagamento na App Store. Agora, desenvolvedores poderão redirecionar usuários para métodos de compra externos e oferecer alternativas ao sistema de pagamento exclusivo da empresa. A decisão vem após uma denúncia do Mercado Livre, que em 2022 acusou a Apple de práticas anticompetitivas e venda casada. O sistema atual obriga os desenvolvedores a pagar taxas de até 30% por transação, elevando custos e reduzindo concorrência.

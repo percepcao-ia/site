@@ -4,7 +4,7 @@ description: "A discussão sobre a antecipação do 13º salário para aposentad
 date: 2025-03-26T09:04:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-03/vecteezy_economy-and-finance-with-brazilian-money_3504361-768x576.jpg
+image: /midia/legado/2025-03/vecteezy-economy-and-finance-with-brazilian-money-3504361-768x576.jpg
 ---
 
 A discussão sobre a antecipação do 13º salário para aposentados e pensionistas do INSS ganha destaque novamente em 2025. Nos últimos anos, o governo federal adotou essa prática com o objetivo de oferecer um suporte financeiro antecipado aos beneficiários, especialmente em momentos de desafios econômicos. Embora até o momento não haja um decreto presidencial oficializando a medida, fontes indicam que o governo estuda realizar os pagamentos da primeira parcela em abril e da segunda em maio, mantendo o cronograma adotado anteriormente.

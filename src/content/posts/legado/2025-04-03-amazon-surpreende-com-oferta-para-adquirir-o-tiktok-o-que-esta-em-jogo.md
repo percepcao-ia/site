@@ -4,7 +4,7 @@ description: "A Amazon surpreendeu o mercado ao fazer uma oferta inesperada para
 date: 2025-04-03T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-3_04_2025-15_53_23-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-3-04-2025-15-53-23-1024x683.png
 ---
 
 A Amazon surpreendeu o mercado ao fazer uma oferta inesperada para adquirir as operações do TikTok nos EUA 📱, apenas alguns dias antes do prazo final de 5 de abril de 2025 ⏳. A decisão ocorre após a aprovação de uma lei que exige que a ByteDance 🇨🇳, empresa chinesa controladora do TikTok, venda a plataforma para evitar uma possível proibição no país.

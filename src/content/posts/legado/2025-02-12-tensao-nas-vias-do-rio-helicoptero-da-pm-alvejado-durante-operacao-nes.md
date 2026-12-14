@@ -4,7 +4,7 @@ description: "🚨 Tensão nas Vias do Rio: Helicóptero da PM Alvejado Durante 
 date: 2025-02-12T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Foto_Globo.png
+image: /midia/legado/2025-02/foto-globo.png
 ---
 
 🚨 Tensão nas Vias do Rio: Helicóptero da PM Alvejado Durante Operação 🚨

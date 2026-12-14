@@ -4,7 +4,7 @@ description: "🎬 Os videocasts estão dominando as telas, e a Netflix quer sua
 date: 2025-02-14T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Netflix-768x512.jpg
+image: /midia/legado/2025-02/netflix-768x512.jpg
 ---
 
 🎬 Os videocasts estão dominando as telas, e a Netflix quer sua fatia do bolo! 🍰 Nos primeiros cinco meses de 2024, esse formato acumulou impressionantes 2,9 bilhões de minutos assistidos 📊, um crescimento de 58% em relação ao ano anterior! Mas o que está por trás desse boom? 🤔

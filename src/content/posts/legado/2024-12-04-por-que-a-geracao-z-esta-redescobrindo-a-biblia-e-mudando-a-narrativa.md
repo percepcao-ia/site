@@ -4,7 +4,7 @@ description: "Enquanto a tecnologia domina a vida moderna, a Geração Z está s
 date: 2024-12-04T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/vecteezy_ai-generated-open-bible-with-church-silhouette-in-front-of-it_39894982-768x426.jpg
+image: /midia/legado/2024-12/vecteezy-ai-generated-open-bible-with-church-silhouette-in-front-of-it-39894982.jpg
 ---
 
 Enquanto a tecnologia domina a vida moderna, a Geração Z está surpreendentemente voltando seus olhos para um dos livros mais antigos do mundo: a Bíblia. Dados recentes revelam que as vendas desse texto milenar dispararam 22% em 2024, atingindo 15 milhões de cópias apenas nos Estados Unidos. Curiosamente, esse aumento é liderado por jovens de 18 a 26 anos, que relatam mudanças profundas em suas vidas após se envolverem com as Escrituras.

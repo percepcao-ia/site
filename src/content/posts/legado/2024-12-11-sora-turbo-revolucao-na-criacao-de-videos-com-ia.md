@@ -4,7 +4,7 @@ description: "A OpenAI deu um passo à frente ao lançar o Sora Turbo, uma ferra
 date: 2024-12-11T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Sora-1024x576.png
+image: /midia/legado/2024-12/sora-1024x576.png
 ---
 
 A OpenAI deu um passo à frente ao lançar o Sora Turbo, uma ferramenta de inteligência artificial que cria vídeos realistas a partir de comandos textuais. Apresentada inicialmente em fevereiro de 2024, a ferramenta passou por testes rigorosos antes de sua liberação global, ocorrida em 9 de dezembro. Este lançamento integra a série de inovações “12 Dias de IA”, que inclui o ChatGPT Pro, disponível por US$ 200/mês.

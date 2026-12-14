@@ -4,7 +4,7 @@ description: "Warren Buffett, conhecido por sua filosofia de investimentos a lon
 date: 2024-11-18T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-11/vecteezy_businessman-stands-atop-skyscraper-looking-towards-sunset_25117467-768x439.jpg
+image: /midia/legado/2024-11/vecteezy-businessman-stands-atop-skyscraper-looking-towards-sunset-25117467-768x.jpg
 ---
 
 Warren Buffett, conhecido por sua filosofia de investimentos a longo prazo, surpreendeu o mercado com a venda de US$ 36 bilhões em ações, incluindo grandes reduções em Apple (25%), Bank of America (22,77%) e Nubank (19,31%). Essas movimentações indicam cautela, especialmente considerando o Índice Buffett, que mostra o mercado acionário americano sobrevalorizado. Apesar disso, Buffett adquiriu ações da Domino’s (US$ 549 milhões) e da POOL Corporation (US$ 152 milhões), enquanto sua empresa, Berkshire Hathaway, acumula um recorde de US$ 300 bilhões em caixa.

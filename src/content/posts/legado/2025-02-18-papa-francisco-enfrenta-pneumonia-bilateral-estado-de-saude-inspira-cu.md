@@ -4,7 +4,7 @@ description: "Em 18 de fevereiro de 2025, o Vaticano informou que o Papa Francis
 date: 2025-02-18T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/REUTERS_Remo-Casilli.jpg
+image: /midia/legado/2025-02/reuters-remo-casilli.jpg
 ---
 
 Em 18 de fevereiro de 2025, o Vaticano informou que o Papa Francisco, de 88 anos, foi diagnosticado com pneumonia bilateral, uma inflamação que compromete ambos os pulmões e pode ser especialmente perigosa para idosos e pessoas com sistemas imunológicos debilitados. O quadro clínico é agravado por uma infecção polimicrobiana e condições preexistentes, como bronquiectasias e bronquite asmática, tornando o tratamento mais complexo. Apesar desses desafios, o Pontífice mantém o bom humor, participando de atividades religiosas, incluindo a Eucaristia, e expressando gratidão pelas mensagens de apoio recebidas.

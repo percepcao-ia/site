@@ -4,7 +4,7 @@ description: "O Brasil vive um paradoxo alarmante: enquanto figura entre os 10 p
 date: 2025-02-20T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_a-set-of-korean-food_1266663-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-a-set-of-korean-food-1266663-768x512.jpg
 ---
 
 O Brasil vive um paradoxo alarmante: enquanto figura entre os 10 países que mais desperdiçam alimentos no mundo, a população enfrenta o impacto da alta dos preços nos supermercados. De um lado, toneladas de alimentos são jogadas fora antes mesmo de chegarem às mesas dos brasileiros. Do outro, o presidente Luiz Inácio Lula da Silva sugere que a própria população pode pressionar a queda dos preços ao evitar comprar produtos caros. Mas será que essa estratégia é suficiente para lidar com o problema de forma estrutural?

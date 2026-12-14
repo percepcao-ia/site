@@ -4,7 +4,7 @@ description: "Imagine um Brasil onde cada cidadão tem acesso facilitado ao cré
 date: 2025-02-07T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Lula-768x399.jpg
+image: /midia/legado/2025-02/lula-768x399.jpg
 ---
 
 Imagine um Brasil onde cada cidadão tem acesso facilitado ao crédito, podendo transformar sonhos em realidade e impulsionar a economia local. Em 7 de fevereiro de 2025, o presidente Luiz Inácio Lula da Silva revelou que, a partir da próxima semana, o governo lançará novos programas de ampliação de crédito para a população. Embora os detalhes ainda sejam mantidos em sigilo, a promessa é clara: colocar mais recursos nas mãos do povo brasileiro.

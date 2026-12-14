@@ -4,7 +4,7 @@ description: "Imagine um líder religioso que, aos 38 anos, 📱🙏 conquista m
 date: 2025-03-13T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Frei-Gilson.jpg
+image: /midia/legado/2025-03/frei-gilson.jpg
 ---
 
 Imagine um líder religioso que, aos 38 anos, 📱🙏 conquista milhões de seguidores nas redes sociais, transformando transmissões ao vivo durante as madrugadas da Quaresma em verdadeiros encontros de fé e reflexão. ⏳✨ Este é Frei Gilson da Silva Pupo Azevedo, conhecido como Frei Gilson, um fenômeno digital que une espiritualidade e tecnologia para engajar fiéis em todo o Brasil.

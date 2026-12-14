@@ -4,7 +4,7 @@ description: "O Roblox, popular plataforma de jogos com 89 milhões de usuários
 date: 2024-11-19T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Rbx-1024x558.jpg
+image: /midia/legado/2024-11/rbx-1024x558.jpg
 ---
 
 O Roblox, popular plataforma de jogos com 89 milhões de usuários ativos no último trimestre, anunciou mudanças significativas para reforçar a segurança infantil após denúncias de abuso. A partir de agora, usuários menores de 13 anos não poderão enviar mensagens privadas fora dos jogos, e será necessário consentimento parental para acessar determinadas funcionalidades de chat e experiências na plataforma. Além disso, menores de 9 anos terão acesso limitado a jogos com conteúdo classificado como “mínimo” ou “moderado”.

@@ -4,7 +4,7 @@ description: "Na tarde de terça-feira, 18 de fevereiro de 2025, a cidade de Ner
 date: 2025-02-20T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Creche-768x503.png
+image: /midia/legado/2025-02/creche-768x503.png
 ---
 
 Na tarde de terça-feira, 18 de fevereiro de 2025, a cidade de Nerópolis, em Goiás, foi palco de uma tragédia que comoveu o país. O pequeno Salomão Rodrigues Faustino, de apenas 2 anos, perdeu a vida após ser esquecido dentro do carro pela proprietária da creche que frequentava. A responsável, que tinha o hábito de buscar as crianças em suas residências, inadvertidamente deixou Salomão no veículo por várias horas, culminando em seu falecimento.

@@ -4,7 +4,7 @@ description: "Para enfrentar os desafios recorrentes de quedas de energia e apri
 date: 2024-12-19T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_electric-towers-supporting-the-copper-cables-that-transmit_12568960-768x512.jpg
+image: /midia/legado/2024-12/vecteezy-electric-towers-supporting-the-copper-cables-that-transmit-12568960-768.jpg
 ---
 
 Para enfrentar os desafios recorrentes de quedas de energia e aprimorar seus serviços, a Enel Distribuição São Paulo aposta em uma expansão estratégica: a abertura de 500 novas vagas para eletricistas na Região Metropolitana. Este movimento integra um plano robusto que prevê 1.200 contratações até maio de 2025, focado em melhorar o atendimento emergencial, reduzir impactos nos casos de falta de energia, intensificar manutenções e combater perdas.

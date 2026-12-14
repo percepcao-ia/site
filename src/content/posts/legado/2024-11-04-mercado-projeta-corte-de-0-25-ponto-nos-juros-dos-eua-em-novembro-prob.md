@@ -4,7 +4,7 @@ description: "O mercado financeiro está praticamente certo de que o Federal Res
 date: 2024-11-04T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-11/vecteezy_washington-dc-apr-3-2021-art-deco-facade-of-the_16110685-768x511.jpg
+image: /midia/legado/2024-11/vecteezy-washington-dc-apr-3-2021-art-deco-facade-of-the-16110685-768x511.jpg
 ---
 
 O mercado financeiro está praticamente certo de que o Federal Reserve (Fed), banco central dos Estados Unidos, irá realizar um corte de 0,25 ponto percentual na taxa de juros na próxima reunião, marcada para quinta-feira. De acordo com a CME Group, uma das maiores plataformas de derivativos do mundo, a probabilidade desse corte aumentou de 93,1% para 99,5%. Esse ajuste na expectativa ocorre em um cenário de desaceleração econômica global e menor pressão inflacionária, fatores que incentivam o Fed a tornar a política monetária mais acomodatícia para estimular a economia.

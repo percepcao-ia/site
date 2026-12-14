@@ -4,7 +4,7 @@ description: "As projeções para a economia brasileira em 2024 e 2025 sofreram 
 date: 2024-12-10T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_business-growth-performance-monitoring-concept-to-analyze_15397833-768x513.jpg
+image: /midia/legado/2024-12/vecteezy-business-growth-performance-monitoring-concept-to-analyze-15397833-768x.jpg
 ---
 
 As projeções para a economia brasileira em 2024 e 2025 sofreram ajustes importantes, conforme divulgado no Relatório Focus do Banco Central em 09/12/2024. A expectativa para a taxa Selic no fim de 2024 subiu para 12%, refletindo pressões inflacionárias. Para 2025, a previsão agora é de 13,50%, contra 12,63% anteriormente.

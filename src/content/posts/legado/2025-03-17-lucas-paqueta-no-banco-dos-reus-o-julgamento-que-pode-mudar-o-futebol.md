@@ -4,7 +4,7 @@ description: "⚖️ Nesta segunda-feira, 17 de março de 2025, inicia-se um dos
 date: 2025-03-17T09:02:00-03:00
 category: Esportes
 legacy: true
-image: /midia/legado/2025-03/PAqueta-768x432.jpg
+image: /midia/legado/2025-03/paqueta-768x432.jpg
 ---
 
 ⚖️ Nesta segunda-feira, 17 de março de 2025, inicia-se um dos julgamentos mais aguardados do futebol: Lucas Paquetá, meio-campista do West Ham United, está sendo acusado de manipulação de resultados para favorecer apostas esportivas 🎰💸.

@@ -4,7 +4,7 @@ description: "O comércio internacional ganhou um novo capítulo tenso com o an�
 date: 2025-04-03T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/Fabio-Rodrigues-Pozzebom_ABr-768x512.jpg
+image: /midia/legado/2025-04/fabio-rodrigues-pozzebom-abr-768x512.jpg
 ---
 
 O comércio internacional ganhou um novo capítulo tenso com o anúncio do presidente dos EUA, Donald Trump, em 2 de abril de 2025. A decisão impõe uma tarifa de 10% sobre produtos importados 🌎, afetando diretamente o Brasil 🇧🇷 e outros países exportadores. A medida gerou reações imediatas, especialmente no setor do agronegócio 🌽🐂 e na indústria nacional 🏭, que temem prejuízos bilionários.

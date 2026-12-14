@@ -4,7 +4,7 @@ description: "A partir de abril de 2025, os Microempreendedores Individuais (MEI
 date: 2025-02-05T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Mei-1024x659.png
+image: /midia/legado/2025-02/mei-1024x659.png
 ---
 
 A partir de abril de 2025, os Microempreendedores Individuais (MEIs) terão que seguir novas regras fiscais importantes. Uma das principais mudanças é a obrigatoriedade de incluir o Código de Regime Tributário (CRT) “4 – Simples Nacional – Microempreendedor Individual – MEI” em todas as Notas Fiscais Eletrônicas (NF-e) e Notas Fiscais do Consumidor Eletrônicas (NFC-e). Isso ajudará na fiscalização e evitará problemas com a Receita Federal.

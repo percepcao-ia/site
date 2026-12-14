@@ -4,7 +4,7 @@ description: "📢 A partir de hoje, 13 de março de 2025, a Receita Federal lib
 date: 2025-03-13T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_ternopil-ukraine-may-20-2022-comprovante-de-arrecadacao_12582723-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-ternopil-ukraine-may-20-2022-comprovante-de-arrecadacao-12582723-1024x6.jpg
 ---
 
 📢 A partir de hoje, 13 de março de 2025, a Receita Federal libera o Programa Gerador da Declaração do Imposto de Renda (DIRPF) 💻. Esse software é fundamental para que os contribuintes 🧑‍💼 possam enviar sua declaração dentro do prazo ⏳. No ano passado, 81,4% das declarações foram enviadas pelo programa 📊, demonstrando sua eficiência.

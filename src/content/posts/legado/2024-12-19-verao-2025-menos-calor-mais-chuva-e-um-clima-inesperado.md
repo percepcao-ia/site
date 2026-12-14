@@ -4,7 +4,7 @@ description: "O verão 2025 promete surpreender os brasileiros com um início at
 date: 2024-12-19T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_rio-de-janeiro-rj-brazil-2022-ipanema-at-sunset-people_13035630-768x389.jpg
+image: /midia/legado/2024-12/vecteezy-rio-de-janeiro-rj-brazil-2022-ipanema-at-sunset-people-13035630-768x389.jpg
 ---
 
 O verão 2025 promete surpreender os brasileiros com um início atípico. Oficialmente começando no sábado, 21 de dezembro, às 6h20, a estação chega com menos calor e mais instabilidade. Sem a influência do fenômeno El Niño, que elevou as temperaturas no passado, as condições climáticas deste verão serão marcadas por temporais e temperaturas amenas em grande parte do Brasil.

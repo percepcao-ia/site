@@ -4,7 +4,7 @@ description: "A Flórida enfrenta um desafio significativo: a escassez de mão d
 date: 2025-03-27T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_young-teenagers-couple-walking-together-in-park-relaxing_3146346-768x513.jpg
+image: /midia/legado/2025-03/vecteezy-young-teenagers-couple-walking-together-in-park-relaxing-3146346-768x51.jpg
 ---
 
 A Flórida enfrenta um desafio significativo: a escassez de mão de obra em empregos de baixa remuneração, exacerbada por políticas mais rígidas contra a imigração irregular. Em resposta, o governador Ron DeSantis e legisladores estaduais estão propondo uma flexibilização das leis de trabalho infantil, uma medida que tem gerado intensos debates.

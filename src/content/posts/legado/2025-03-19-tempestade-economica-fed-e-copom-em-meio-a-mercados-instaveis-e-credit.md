@@ -4,7 +4,7 @@ description: "Nesta “superquarta”, os holofotes estão voltados para as deci
 date: 2025-03-19T09:01:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-03/vecteezy_red-arrows-up-with-coin-on-scales-board-concept-of-foreign_22732303-768x512.jpg
+image: /midia/legado/2025-03/vecteezy-red-arrows-up-with-coin-on-scales-board-concept-of-foreign-22732303-768.jpg
 ---
 
 Nesta “superquarta”, os holofotes estão voltados para as decisões cruciais dos bancos centrais dos Estados Unidos e do Brasil, que enfrentam um cenário econômico desafiador. O Federal Reserve (Fed) iniciou ontem sua reunião de política monetária de dois dias, com expectativa de manter a taxa de juros inalterada entre 4,25% e 4,50%. Entretanto, a recente volatilidade dos mercados financeiros e as políticas comerciais imprevisíveis do governo Trump adicionam uma camada de complexidade às deliberações do Fed. As vendas no varejo dos EUA em fevereiro ficaram abaixo do esperado, indicando uma possível retração nos gastos dos consumidores, que são fundamentais para a economia americana. Além disso, a queda nos preços das ações, que já subtraiu quase US$ 6 trilhões em valor de mercado, pode afetar a confiança e o patrimônio das famílias, levando a uma maior cautela nos gastos futuros.

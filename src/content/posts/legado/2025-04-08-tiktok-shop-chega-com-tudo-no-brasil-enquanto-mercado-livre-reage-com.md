@@ -4,7 +4,7 @@ description: "🎉 O cenário do e-commerce brasileiro está prestes a ser sacud
 date: 2025-04-08T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-8_04_2025-14_38_45-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-8-04-2025-14-38-45-1024x683.png
 ---
 
 🎉 O cenário do e-commerce brasileiro está prestes a ser sacudido por duas gigantes do mercado! De um lado, o TikTok, conhecido por seus vídeos curtos e virais 🎬, está lançando o TikTok Shop no Brasil 🇧🇷. Essa nova funcionalidade permite que os usuários comprem produtos diretamente pelo aplicativo, transformando o ato de assistir a vídeos em uma verdadeira vitrine interativa 🛍️.

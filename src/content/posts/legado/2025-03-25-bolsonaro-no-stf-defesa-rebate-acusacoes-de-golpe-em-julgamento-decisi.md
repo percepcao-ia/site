@@ -4,7 +4,7 @@ description: "O cenário político brasileiro está pegando fogo! Nesta terça-f
 date: 2025-03-25T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Gustavo-Moreno-_-STF-768x512.jpg
+image: /midia/legado/2025-03/gustavo-moreno-stf-768x512.jpg
 ---
 
 O cenário político brasileiro está pegando fogo! Nesta terça-feira (25), o ex-presidente Jair Bolsonaro fez uma aparição surpreendente no Supremo Tribunal Federal (STF) 🏛️ para acompanhar de perto o julgamento de uma denúncia que o coloca no centro de um suposto golpe de Estado ⚔️ após as eleições de 2022.

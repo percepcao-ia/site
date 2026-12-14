@@ -4,7 +4,7 @@ description: "Prepare-se para a nova era da realidade mista! Após a Apple chama
 date: 2024-12-13T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-13-19.22.41-Uma-imagem-em-formato-16_9-representando-inovacao-tecnologica-no-mercado-de-oculos-de-realidade-mista-com-destaque-para-dispositivos-futuristas-como-1024x585.webp
+image: /midia/legado/2024-12/dalle-2024-12-13-19-22-41-uma-imagem-em-formato-16-9-representando-inovacao-tecn.webp
 ---
 
 Prepare-se para a nova era da realidade mista! Após a Apple chamar atenção com o Vision Pro, uma parceria poderosa entre Google e Samsung promete sacudir o mercado. Juntas, as gigantes não estão apenas criando óculos de última geração — que será lançado sob a marca Samsung — mas também desenvolvendo o Android XR, uma plataforma revolucionária para rodar em dispositivos de qualquer fabricante. Isso coloca Google e Samsung na vanguarda tecnológica, com potencial para transformar a indústria.

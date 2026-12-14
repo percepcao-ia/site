@@ -4,7 +4,7 @@ description: "As recentes projeções do Boletim Focus, divulgadas pelo Banco Ce
 date: 2025-01-27T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_stock-market-data-displayed-on-smartphone-with-urban-night_49086915-768x417.jpeg
+image: /midia/legado/2025-01/vecteezy-stock-market-data-displayed-on-smartphone-with-urban-night-49086915-768.jpeg
 ---
 
 As recentes projeções do Boletim Focus, divulgadas pelo Banco Central em 27 de janeiro de 2025, revelam uma elevação na expectativa de inflação para este ano, atingindo 5,5%, acima da meta de 3% estabelecida pelo BC, que possui uma margem de tolerância de 1,5 ponto percentual para mais ou para menos. Em 2024, o Índice de Preços ao Consumidor Amplo (IPCA) registrou um aumento de 4,83%.

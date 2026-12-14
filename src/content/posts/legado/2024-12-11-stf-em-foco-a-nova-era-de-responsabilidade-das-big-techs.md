@@ -4,7 +4,7 @@ description: "O Supremo Tribunal Federal (STF) vive um momento decisivo sobre a 
 date: 2024-12-11T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-11-17.58.51-An-artistic-depiction-of-a-courtroom-scene-focused-on-a-futuristic-interpretation-of-digital-justice.-The-central-focus-is-a-balance-scale-where-one-s-768x439.webp
+image: /midia/legado/2024-12/dalle-2024-12-11-17-58-51-an-artistic-depiction-of-a-courtroom-scene-focused-on.webp
 ---
 
 O Supremo Tribunal Federal (STF) vive um momento decisivo sobre a regulamentação das plataformas digitais no Brasil. Em julgamento retomado nesta quarta-feira (11), o ministro Luiz Fux propôs uma mudança significativa: ampliar a responsabilidade das big techs, como Google e Facebook, pelos conteúdos publicados por seus usuários. Atualmente, as plataformas só podem ser punidas se descumprirem uma ordem judicial de remoção. Fux sugere que a notificação direta do usuário já seja suficiente em casos de calúnia, injúria ou difamação.

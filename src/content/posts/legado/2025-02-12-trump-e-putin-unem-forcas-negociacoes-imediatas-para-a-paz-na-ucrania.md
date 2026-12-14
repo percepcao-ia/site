@@ -4,7 +4,7 @@ description: "📢! Em uma “longa e produtiva” conversa com Vladimir Putin, 
 date: 2025-02-12T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Reuters-1024x683.jpg
+image: /midia/legado/2025-02/reuters-1024x683.jpg
 ---
 
 📢! Em uma “longa e produtiva” conversa com Vladimir Putin, os líderes decidiram iniciar negociações para tentar acabar com a guerra na Ucrânia 🌋. Como primeiro passo, Trump afirmou que ligará para Zelensky 🇦🇱, presidente ucraniano, para informá-lo sobre a iniciativa. O Kremlin confirmou que a conversa durou cerca de 90 minutos e que um encontro entre os dois presidentes está nos planos 📞.

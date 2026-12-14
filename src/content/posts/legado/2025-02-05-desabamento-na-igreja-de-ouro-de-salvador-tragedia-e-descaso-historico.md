@@ -4,7 +4,7 @@ description: "Na tarde desta quarta-feira (5), parte do teto da icônica Igreja 
 date: 2025-02-05T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Fabio-Marconi.jpg
+image: /midia/legado/2025-02/fabio-marconi.jpg
 ---
 
 Na tarde desta quarta-feira (5), parte do teto da icônica Igreja de São Francisco de Assis, conhecida como “Igreja de Ouro”, desabou no Centro Histórico de Salvador. O incidente resultou na morte de uma mulher e deixou cinco feridos. Equipes do Corpo de Bombeiros atuam no local, enquanto o Samu presta socorro aos sobreviventes.

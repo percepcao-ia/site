@@ -4,7 +4,7 @@ description: "O Departamento de Justiça dos EUA (DOJ) propôs uma medida ousada
 date: 2024-11-21T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/DALL·E-2024-11-21-15.25.07-A-conceptual-image-illustrating-the-Department-of-Justice-of-the-United-States-taking-action-against-Google.-The-image-features-a-courtroom-setting-w-768x439.webp
+image: /midia/legado/2024-11/dalle-2024-11-21-15-25-07-a-conceptual-image-illustrating-the-department-of-just.webp
 ---
 
 O Departamento de Justiça dos EUA (DOJ) propôs uma medida ousada para enfrentar o monopólio do Google: a venda do navegador Chrome, ferramenta essencial para os negócios da big tech. Segundo o DOJ, o Chrome reforça ilegalmente o domínio do Google nas buscas, segmentando anúncios com dados dos usuários. Além disso, a proposta inclui restrições ao Android para impedir que o sistema operacional favoreça o buscador.

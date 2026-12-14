@@ -4,7 +4,7 @@ description: "O Bitcoin alcançou um marco histórico, ultrapassando US$ 107 mil
 date: 2024-12-17T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-17-13.55.47-A-digital-illustration-showing-Bitcoin-reaching-a-record-value.-A-large-golden-Bitcoin-coin-is-centered-surrounded-by-glowing-financial-graphs-and-st-1024x585.webp
+image: /midia/legado/2024-12/dalle-2024-12-17-13-55-47-a-digital-illustration-showing-bitcoin-reaching-a-reco.webp
 ---
 
 O Bitcoin alcançou um marco histórico, ultrapassando US$ 107 mil nesta segunda-feira, 16 de dezembro de 2024, impulsionado por declarações do presidente eleito dos Estados Unidos, Donald Trump. Trump sugeriu a criação de uma reserva estratégica de Bitcoin, semelhante à reserva de petróleo, visando posicionar os EUA como líder no mercado global de criptomoedas.

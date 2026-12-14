@@ -4,7 +4,7 @@ description: "O turismo no Mar Vermelho, famoso por seus recifes de coral e biod
 date: 2025-03-27T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Submarino-768x572.jpg
+image: /midia/legado/2025-03/submarino-768x572.jpg
 ---
 
 O turismo no Mar Vermelho, famoso por seus recifes de coral e biodiversidade marinha, sofreu um duro golpe nesta quinta-feira, 27 de março de 2025. O submarino turístico “Sindbad”, operado pela empresa Sindbad Submarines, naufragou nas proximidades de Hurghada, Egito, resultando na morte de seis turistas russos, incluindo duas crianças.

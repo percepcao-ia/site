@@ -4,7 +4,7 @@ description: "O que faz um país ser realmente feliz? 🤔 Pelo oitavo ano conse
 date: 2025-03-20T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_smiley-face-and-happy-word-icons-on-wooden-cubes_2075792-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-smiley-face-and-happy-word-icons-on-wooden-cubes-2075792-1024x683.jpg
 ---
 
 O que faz um país ser realmente feliz? 🤔 Pelo oitavo ano consecutivo, a Finlândia 🇫🇮 lidera o Relatório Mundial da Felicidade, um ranking divulgado pela ONU 🌎 que avalia fatores como PIB per capita 💰, suporte social 🤝, expectativa de vida saudável 🏥, liberdade 🕊️, generosidade ❤️ e percepção de corrupção 🚫. O relatório de 2025, publicado em 19 de março 📅, mostra que os países nórdicos seguem no topo da lista, enquanto o Brasil 🇧🇷 teve um crescimento significativo.

@@ -4,7 +4,7 @@ description: "O Boletim Focus, divulgado hoje (16/12/2024), traz uma previsão s
 date: 2024-12-16T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_graphs-on-a-desk_2116631-768x509.jpg
+image: /midia/legado/2024-12/vecteezy-graphs-on-a-desk-2116631-768x509.jpg
 ---
 
 O Boletim Focus, divulgado hoje (16/12/2024), traz uma previsão surpreendente para a economia brasileira: a taxa Selic pode alcançar 14% ao ano em 2025. Essa projeção reflete uma política monetária mais contracionista, impulsionada pelo temor de uma piora na dinâmica inflacionária após medidas fiscais anunciadas pelo governo. Na última semana, o Copom elevou a Selic para 12,25% e indicou novas altas, reforçando o cenário de juros elevados.

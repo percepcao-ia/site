@@ -4,7 +4,7 @@ description: "📢 Imposto de Renda 2025: Você está na lista de obrigatoriedad
 date: 2025-02-27T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_asian-accountant-working-and-analyzing-financial-reports_3275623-1024x683.jpg
+image: /midia/legado/2025-02/vecteezy-asian-accountant-working-and-analyzing-financial-reports-3275623-1024x6.jpg
 ---
 
 📢 Imposto de Renda 2025: Você está na lista de obrigatoriedade? Descubra agora! 💰📄

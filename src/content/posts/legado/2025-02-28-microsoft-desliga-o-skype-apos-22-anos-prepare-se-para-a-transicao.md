@@ -4,7 +4,7 @@ description: "Prepare-se para uma mudança significativa no mundo da comunicaç�
 date: 2025-02-28T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_chiang-mai-thailand-may-11-2019-man-hand-holding-oneplus_2451249-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-chiang-mai-thailand-may-11-2019-man-hand-holding-oneplus-2451249-768x51.jpg
 ---
 
 Prepare-se para uma mudança significativa no mundo da comunicação digital: o Skype, serviço pioneiro em chamadas de voz e vídeo pela internet, encerrará suas operações em 5 de maio de 2025. ⏳ A Microsoft, que adquiriu o Skype em 2011 por US$ 8,5 bilhões 💰, anunciou que os usuários poderão migrar para o Microsoft Teams 🔄, garantindo a transferência automática de contas, históricos de mensagens, grupos e contatos.

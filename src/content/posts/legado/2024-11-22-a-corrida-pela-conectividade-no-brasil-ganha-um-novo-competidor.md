@@ -4,7 +4,7 @@ description: "O governo brasileiro firmou um acordo inovador com a SpaceSail, em
 date: 2024-11-22T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/DALL·E-2024-11-22-11.45.15-A-futuristic-scene-showcasing-Earth-from-space-with-multiple-satellites-orbiting-the-planet.-The-satellites-are-modern-and-sleek-emitting-beams-of-in-768x439.webp
+image: /midia/legado/2024-11/dalle-2024-11-22-11-45-15-a-futuristic-scene-showcasing-earth-from-space-with-mu.webp
 ---
 
 O governo brasileiro firmou um acordo inovador com a SpaceSail, empresa chinesa especializada em internet via satélite de baixa órbita. Enquanto a gigante Starlink domina o mercado com alta velocidade, a SpaceSail promete mudar o jogo. Em apenas 14 meses, pretende lançar mais 648 satélites, ampliando sua cobertura global. Além disso, a parceria com a Telebras permitirá acesso à infraestrutura estatal, como data centers e redes de fibra óptica, fortalecendo a transformação digital do país.

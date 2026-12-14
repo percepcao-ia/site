@@ -4,7 +4,7 @@ description: "A disputa pelo prêmio de Game of the Year (GOTY) 2024 está acirr
 date: 2024-11-18T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/The-words-1024x576.jpg
+image: /midia/legado/2024-11/the-words-1024x576.jpg
 ---
 
 A disputa pelo prêmio de Game of the Year (GOTY) 2024 está acirrada, com fortes concorrentes se destacando tanto pelo impacto crítico quanto pela recepção do público. Entre os principais títulos estão:

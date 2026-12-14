@@ -4,7 +4,7 @@ description: "🚨 Em Ribeirão Pires (SP), uma investigação do Ministério P�
 date: 2025-04-17T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/GCM-1024x576.jpg
+image: /midia/legado/2025-04/gcm-1024x576.jpg
 ---
 
 🚨 Em Ribeirão Pires (SP), uma investigação do Ministério Público revelou denúncias graves envolvendo a Guarda Civil Municipal (GCM). Entre 2019 e 2023, ao menos cinco agentes são acusados de formar um grupo organizado para cometer crimes como furtos e extorsões. Entre os investigados está Sandro Torres Amante, atual secretário de Segurança Pública, condenado a quase três anos de prisão por furto qualificado.​

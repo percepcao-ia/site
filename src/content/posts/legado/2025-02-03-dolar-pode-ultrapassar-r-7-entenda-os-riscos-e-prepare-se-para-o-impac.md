@@ -4,7 +4,7 @@ description: "Você já imaginou o dólar acima de R$ 7? Essa possibilidade est�
 date: 2025-02-03T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_one-ruble-coin-against-the-background-of-notes-of-american_3102947-1024x683.jpg
+image: /midia/legado/2025-02/vecteezy-one-ruble-coin-against-the-background-of-notes-of-american-3102947-1024.jpg
 ---
 
 Você já imaginou o dólar acima de R$ 7? Essa possibilidade está cada vez mais real, e entender os fatores que impulsionam essa alta é essencial para se preparar para os desafios econômicos que vêm pela frente.

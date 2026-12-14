@@ -4,7 +4,7 @@ description: "Em uma reviravolta digna de filme 🎬, a Polícia Civil do Rio de
 date: 2025-03-13T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/TPC-768x439.jpg
+image: /midia/legado/2025-03/tpc-768x439.jpg
 ---
 
 Em uma reviravolta digna de filme 🎬, a Polícia Civil do Rio de Janeiro prendeu Luiz Carlos de Lomba, conhecido como “Chocolate” 🍫, um dos líderes do Terceiro Comando Puro (TCP), enquanto ele realizava uma harmonização facial 💉. A captura aconteceu durante a megaoperação Espoliador 🎯, que mobilizou mais de 700 agentes 👮‍♀️ em todo o estado e já resultou na prisão de 345 criminosos ⚖️.

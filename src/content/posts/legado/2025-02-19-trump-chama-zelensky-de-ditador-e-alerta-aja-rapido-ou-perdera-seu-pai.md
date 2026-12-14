@@ -4,7 +4,7 @@ description: "Nesta quarta-feira (19), o presidente dos Estados Unidos, Donald T
 date: 2025-02-19T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/tRUMP_afp_tickers-768x512.jpg
+image: /midia/legado/2025-02/trump-afp-tickers-768x512.jpg
 ---
 
 Nesta quarta-feira (19), o presidente dos Estados Unidos, Donald Trump, elevou as tensões internacionais ao chamar o presidente ucraniano, Volodymyr Zelensky, de “ditador sem eleições” e alertar que, se não agir rapidamente, poderá perder seu país 🇺🇦. Trump afirmou estar conduzindo negociações bem-sucedidas com a Rússia 🇷🇺 para encerrar a guerra, alegando que apenas sua administração teria a capacidade de resolver o conflito ✍️.

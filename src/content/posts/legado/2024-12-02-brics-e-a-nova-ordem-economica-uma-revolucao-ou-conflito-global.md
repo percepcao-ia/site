@@ -4,7 +4,7 @@ description: "O Brics, bloco que reúne Brasil, Rússia, Índia, China e África
 date: 2024-12-02T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/BRICS_text_generated-768x512.jpg
+image: /midia/legado/2024-12/brics-text-generated-768x512.jpg
 ---
 
 O Brics, bloco que reúne Brasil, Rússia, Índia, China e África do Sul, avança como uma alternativa ao sistema financeiro global dominado pelo dólar. A desdolarização, que busca reduzir a dependência da moeda norte-americana, tem gerado tensões, especialmente com os EUA. O presidente eleito dos Estados Unidos, Donald Trump, criticou abertamente as iniciativas do bloco e ameaçou impor tarifas de 100% caso uma moeda alternativa ao dólar seja criada.

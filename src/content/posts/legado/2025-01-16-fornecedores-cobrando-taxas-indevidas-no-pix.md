@@ -4,7 +4,7 @@ description: "Recentemente, o Procon-SP emitiu um alerta sobre fornecedores que 
 date: 2025-01-16T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Divulgacao_Prefeitura-de-Uberlandia.jpg
+image: /midia/legado/2025-01/divulgacao-prefeitura-de-uberlandia.jpg
 ---
 
 Recentemente, o Procon-SP emitiu um alerta sobre fornecedores que estão cobrando taxas adicionais para pagamentos realizados via Pix, justificando essa prática com base em supostas mudanças na fiscalização da Receita Federal. Contudo, a Receita esclareceu que não há criação ou aumento de tributos relacionados ao Pix, e tais cobranças são ilegais.

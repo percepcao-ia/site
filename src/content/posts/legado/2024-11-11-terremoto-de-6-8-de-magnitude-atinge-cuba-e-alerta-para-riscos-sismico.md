@@ -4,7 +4,7 @@ description: "Na manhã de domingo, 10 de novembro de 2024, um terremoto de magn
 date: 2024-11-11T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Terremoto.jpg
+image: /midia/legado/2024-11/terremoto.jpg
 ---
 
 Na manhã de domingo, 10 de novembro de 2024, um terremoto de magnitude 6,8 atingiu o mar do Caribe, próximo à costa de Cuba, com seu epicentro localizado a aproximadamente 41 km de Bartolomé Masó, na província de Granma. O abalo, a uma profundidade de 14 km, foi sentido em grande parte da ilha e chamou a atenção para os riscos sísmicos na região do Caribe, uma área onde a atividade tectônica, apesar de menos frequente, pode trazer grandes impactos quando ocorre.

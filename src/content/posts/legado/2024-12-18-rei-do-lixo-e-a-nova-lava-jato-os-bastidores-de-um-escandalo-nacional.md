@@ -4,7 +4,7 @@ description: "Imagine um esquema de corrupção que se estende por 17 estados br
 date: 2024-12-18T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Rei-do-Lixo-768x460.jpg
+image: /midia/legado/2024-12/rei-do-lixo-768x460.jpg
 ---
 
 Imagine um esquema de corrupção que se estende por 17 estados brasileiros, envolvendo figuras políticas de destaque e bilhões de reais em contratos fraudulentos. Este é o cenário desvendado pela Operação Overclean, que levou à prisão de Marcos Moura, conhecido como “Rei do Lixo”, acusado de liderar um vasto esquema de fraudes em licitações públicas financiadas por emendas parlamentares.

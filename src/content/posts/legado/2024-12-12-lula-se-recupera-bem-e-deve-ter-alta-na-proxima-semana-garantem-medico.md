@@ -4,7 +4,7 @@ description: "Após uma cirurgia de emergência para drenar um hematoma na cabe�
 date: 2024-12-12T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Roberto-Kalil-Filho.jpeg
+image: /midia/legado/2024-12/roberto-kalil-filho.jpeg
 ---
 
 Após uma cirurgia de emergência para drenar um hematoma na cabeça, o presidente Luiz Inácio Lula da Silva, de 79 anos, apresenta uma recuperação positiva. Na terça-feira (10), Lula passou por um procedimento endovascular para prevenir novos sangramentos, que foi bem-sucedido e sem necessidade de anestesia geral. Segundo os médicos, ele está neurologicamente perfeito, com exames normais e quadro estável.

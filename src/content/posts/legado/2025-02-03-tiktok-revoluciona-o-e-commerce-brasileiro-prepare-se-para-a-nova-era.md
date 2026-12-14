@@ -4,7 +4,7 @@ description: "Imagine transformar seus vídeos favoritos em oportunidades de com
 date: 2025-02-03T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_woman-hand-holding-smart-phone-with-tik-tok-logo-on-apple_5142068-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-woman-hand-holding-smart-phone-with-tik-tok-logo-on-apple-5142068-768x5.jpg
 ---
 
 Imagine transformar seus vídeos favoritos em oportunidades de compra instantâneas. O TikTok, fenômeno global das redes sociais, está prestes a inaugurar uma nova era no comércio eletrônico brasileiro com o lançamento do TikTok Shop em 2025. Com mais de 111 milhões de usuários no país, a plataforma tem o potencial de movimentar cerca de R$ 39 bilhões em mercadorias até 2028, capturando até 9% do mercado de e-commerce nacional. Essa iniciativa promete revolucionar a forma como consumimos conteúdo e realizamos compras, integrando entretenimento e conveniência em uma única experiência.

@@ -4,7 +4,7 @@ description: "🦇 Recentemente, cientistas chineses fizeram uma descoberta intr
 date: 2025-02-21T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Corona-1024x683.jpg
+image: /midia/legado/2025-02/corona-1024x683.jpg
 ---
 
 🦇 Recentemente, cientistas chineses fizeram uma descoberta intrigante: uma nova linhagem de coronavírus em morcegos que pode se ligar ao receptor humano ACE2 🧬, o mesmo utilizado pelo SARS-CoV-2, causador da COVID-19 🏥.

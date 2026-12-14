@@ -4,7 +4,7 @@ description: "A caçada a Emílio Carlos Gongorra Castilha, conhecido como “Jo
 date: 2025-02-13T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/PCC-768x448.png
+image: /midia/legado/2025-02/pcc-768x448.png
 ---
 
 A caçada a Emílio Carlos Gongorra Castilha, conhecido como “João Cigarreiro”, ainda não acabou. Apontado como o mandante da execução de Vinicius Gritzbach, delator do PCC morto a tiros no Aeroporto de Guarulhos, ele segue foragido, e a polícia acredita que esteja escondido na Vila Cruzeiro, no Complexo da Penha, Rio de Janeiro, área dominada pelo Comando Vermelho.

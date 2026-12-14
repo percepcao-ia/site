@@ -4,7 +4,7 @@ description: "A Seleção Brasileira 🇧🇷 atravessa um período de turbulên
 date: 2025-03-26T09:02:00-03:00
 category: Esportes
 legacy: true
-image: /midia/legado/2025-03/Foto-768x512.jpg
+image: /midia/legado/2025-03/foto-768x512.jpg
 ---
 
 A Seleção Brasileira 🇧🇷 atravessa um período de turbulência 🌪️ após a acachapante derrota por 4 a 1 ⚽😞 para a Argentina 🇦🇷 em Buenos Aires. O resultado não apenas abalou a confiança dos torcedores 😤, mas também colocou em xeque a continuidade do técnico Dorival Júnior 🏟️. Diante disso, a CBF ⚖️ agendou uma reunião decisiva 📅 para sexta-feira, 28 de março, onde o presidente Ednaldo Rodrigues 🏛️ deve anunciar mudanças no comando técnico.

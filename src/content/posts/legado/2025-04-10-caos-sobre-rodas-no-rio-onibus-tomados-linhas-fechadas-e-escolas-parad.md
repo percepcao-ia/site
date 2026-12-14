@@ -4,7 +4,7 @@ description: "Na manhã desta quinta-feira, 10 de abril de 2025, o Rio de Janeir
 date: 2025-04-10T09:06:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/Mare.jpg
+image: /midia/legado/2025-04/mare.jpg
 ---
 
 Na manhã desta quinta-feira, 10 de abril de 2025, o Rio de Janeiro foi novamente tomado por um cenário caótico e preocupante 😰. Criminosos utilizaram sete ônibus 🚍 para bloquear ruas em dois pontos distintos da Zona Norte: a Pavuna e o Complexo da Maré. Essas ações impactaram o trânsito, a segurança da população e até o funcionamento de escolas 🏫.

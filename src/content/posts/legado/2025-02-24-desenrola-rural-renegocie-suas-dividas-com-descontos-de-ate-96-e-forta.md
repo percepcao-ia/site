@@ -4,7 +4,7 @@ description: "A partir desta segunda-feira, 24 de fevereiro de 2025, agricultore
 date: 2025-02-24T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Gov.jpg
+image: /midia/legado/2025-02/gov.jpg
 ---
 
 A partir desta segunda-feira, 24 de fevereiro de 2025, agricultores familiares, assentados da reforma agrária, quilombolas e comunidades tradicionais têm uma nova oportunidade para reorganizar suas finanças e impulsionar a produção agrícola. O Programa Desenrola Rural, sancionado pelo presidente Luiz Inácio Lula da Silva através do Decreto Nº 12.381/2025, oferece condições especiais para a renegociação de dívidas, com descontos que podem chegar a até 96%. Essa iniciativa visa facilitar o acesso ao crédito rural, permitindo que os produtores invistam em suas atividades e contribuam para a oferta de alimentos saudáveis na mesa dos brasileiros.

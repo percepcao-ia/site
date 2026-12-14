@@ -4,7 +4,7 @@ description: "🌌 Em um canto distante do cosmos, a 124 anos-luz da Terra, um p
 date: 2025-04-17T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-17_04_2025-15_26_23-768x512.png
+image: /midia/legado/2025-04/chatgpt-image-17-04-2025-15-26-23-768x512.png
 ---
 
 🌌 Em um canto distante do cosmos, a 124 anos-luz da Terra, um planeta chamado K2-18 b está capturando a atenção da comunidade científica. Utilizando o poderoso Telescópio Espacial James Webb, pesquisadores detectaram na atmosfera desse exoplaneta duas moléculas intrigantes: o dimetil sulfeto (DMS) e o dissulfeto de dimetila (DMDS). Na Terra, esses compostos são produzidos exclusivamente por organismos vivos, como o fitoplâncton marinho. A presença dessas substâncias em K2-18 b, com uma confiança estatística de 99,7%, levanta a possibilidade de processos biológicos ocorrendo além do nosso planeta.​

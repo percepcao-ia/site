@@ -4,7 +4,7 @@ description: "O Brasil está oficialmente pronto para receber o “5G puro” (s
 date: 2024-12-04T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-04-10.49.03-A-sleek-and-futuristic-representation-of-5G-technology-in-Brazil.-The-image-features-a-glowing-3D-map-of-Brazil-highlighted-with-points-of-light-wher-1024x585.webp
+image: /midia/legado/2024-12/dalle-2024-12-04-10-49-03-a-sleek-and-futuristic-representation-of-5g-technology.webp
 ---
 
 O Brasil está oficialmente pronto para receber o “5G puro” (standalone), mas a realidade ainda é desafiadora: apenas 18% dos municípios contam com antenas compatíveis, segundo a Anatel. Das 5.570 cidades brasileiras, somente 1.022 têm infraestrutura licenciada para esta tecnologia revolucionária, que promete benefícios como menor latência, maior capacidade de conexão simultânea e avanço em setores como saúde, indústria e agricultura.

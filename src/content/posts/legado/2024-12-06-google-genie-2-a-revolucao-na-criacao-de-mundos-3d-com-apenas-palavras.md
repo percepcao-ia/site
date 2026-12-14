@@ -4,7 +4,7 @@ description: "Imagine criar mundos 3D jogáveis em segundos, usando apenas uma d
 date: 2024-12-06T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Geni-2-1024x576.png
+image: /midia/legado/2024-12/geni-2-1024x576.png
 ---
 
 Imagine criar mundos 3D jogáveis em segundos, usando apenas uma descrição ou uma imagem como base. Isso é o que o Google Genie 2 promete! Desenvolvida pela DeepMind, essa inteligência artificial representa um marco na criação de jogos. Revelada em 4 de dezembro de 2024, a ferramenta transforma prompts simples em ambientes jogáveis por até 60 segundos, oferecendo aos desenvolvedores uma solução inovadora para prototipagem de games.

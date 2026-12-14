@@ -4,7 +4,7 @@ description: "O mundo assiste apreensivo a uma escalada sem precedentes nas tens
 date: 2025-04-08T09:06:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-8_04_2025-14_57_02-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-8-04-2025-14-57-02-1024x683.png
 ---
 
 O mundo assiste apreensivo a uma escalada sem precedentes nas tensões comerciais entre as duas maiores economias globais.

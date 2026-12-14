@@ -4,7 +4,7 @@ description: "O Oriente Médio está à beira de uma nova crise! Nesta segunda-f
 date: 2025-03-17T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Reuters-1-768x432.jpg
+image: /midia/legado/2025-03/reuters-1-768x432.jpg
 ---
 
 O Oriente Médio está à beira de uma nova crise! Nesta segunda-feira (17), o presidente Donald Trump alertou que o Irã 🇮🇷 será diretamente responsabilizado por ataques dos Houthis 🇾🇪, intensificando a tensão na região ⚠️.

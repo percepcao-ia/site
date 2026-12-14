@@ -4,7 +4,7 @@ description: "A Faculdade de Direito da Universidade de São Paulo (USP) finaliz
 date: 2025-01-30T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/UPS-768x576.jpg
+image: /midia/legado/2025-01/ups-768x576.jpg
 ---
 
 A Faculdade de Direito da Universidade de São Paulo (USP) finalizou, em 9 de janeiro de 2025, uma sindicância preliminar para apurar denúncias de assédio sexual contra o professor Alysson Mascaro. O relatório foi encaminhado à Procuradoria-Geral da USP, que emitirá parecer sobre a abertura de um Processo Administrativo Disciplinar, podendo culminar na exoneração do docente. Mascaro permanece afastado de suas funções desde dezembro de 2024, quando surgiram as primeiras acusações.

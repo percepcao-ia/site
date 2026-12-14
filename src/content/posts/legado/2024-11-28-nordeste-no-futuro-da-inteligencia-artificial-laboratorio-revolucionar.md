@@ -4,7 +4,7 @@ description: "O Instituto Atlântico, referência em ciência e tecnologia, est�
 date: 2024-11-28T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Fundo-Atlantico-768x439.png
+image: /midia/legado/2024-11/fundo-atlantico-768x439.png
 ---
 
 O Instituto Atlântico, referência em ciência e tecnologia, está prestes a transformar o cenário da Inteligência Artificial (IA) no Brasil. Com sede em Fortaleza, a instituição investirá em um laboratório de IA no Nordeste, recebendo R$ 13,23 milhões do governo federal, por meio da Finep. A inauguração dessa infraestrutura, prevista para 2025, promete tornar o Brasil um protagonista em inovação tecnológica e inclusão digital.

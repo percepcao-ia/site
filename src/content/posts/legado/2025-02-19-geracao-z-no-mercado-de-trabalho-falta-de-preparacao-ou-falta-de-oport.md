@@ -4,7 +4,7 @@ description: "A chegada da Geração Z ao mercado de trabalho tem causado debate
 date: 2025-02-19T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_group-of-teens-working-on-laptop-outdoor_11610354-1024x683.jpg
+image: /midia/legado/2025-02/vecteezy-group-of-teens-working-on-laptop-outdoor-11610354-1024x683.jpg
 ---
 
 A chegada da Geração Z ao mercado de trabalho tem causado debates intensos sobre a adaptação desses jovens e a flexibilidade das empresas 🏢. Nascidos entre 1997 e 2012, eles cresceram em um mundo digital e dinâmico 🌎💻, o que influencia diretamente suas expectativas e comportamentos no ambiente profissional. No entanto, pesquisas apontam que muitos deles enfrentam dificuldades para manter seus empregos por períodos prolongados 📉.

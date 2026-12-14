@@ -4,7 +4,7 @@ description: "✈️ Uma nova era se inicia nos céus brasileiros com a chegada 
 date: 2025-02-28T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Avion.jpg
+image: /midia/legado/2025-02/avion.jpg
 ---
 
 ✈️ Uma nova era se inicia nos céus brasileiros com a chegada da Avion Express Brasil! 🌎 A Agência Nacional de Aviação Civil (Anac) concedeu à empresa o Certificado de Operador Aéreo (COA), autorizando-a a operar no país. ✅

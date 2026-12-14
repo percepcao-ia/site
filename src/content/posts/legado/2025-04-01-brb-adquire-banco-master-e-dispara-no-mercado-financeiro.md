@@ -4,7 +4,7 @@ description: "O Banco de Brasília (BRB) anunciou um movimento estratégico de g
 date: 2025-04-01T09:06:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/BRB.jpg
+image: /midia/legado/2025-04/brb.jpg
 ---
 
 O Banco de Brasília (BRB) anunciou um movimento estratégico de grande impacto no mercado financeiro 🏦💰. Em 28 de março de 2025 📅, foi oficializada a aquisição de 58% do Banco Master, incluindo 49% das ações ordinárias e 100% das preferenciais. O acordo, avaliado em aproximadamente R$ 2 bilhões, visa expandir a atuação do BRB e diversificar seus serviços financeiros 💳.

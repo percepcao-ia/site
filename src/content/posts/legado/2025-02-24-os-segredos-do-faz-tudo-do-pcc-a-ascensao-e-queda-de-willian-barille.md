@@ -4,7 +4,7 @@ description: "Willian Barille, aos 37 anos, apresentava-se como um empresário b
 date: 2025-02-24T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/TV-Globo.jpg
+image: /midia/legado/2025-02/tv-globo.jpg
 ---
 
 Willian Barille, aos 37 anos, apresentava-se como um empresário bem-sucedido, dono de nove empresas e residente em mansões luxuosas em áreas nobres de São Paulo e Florianópolis. Entretanto, investigações da Polícia Federal revelaram uma realidade sombria por trás dessa fachada: Barille seria o “faz-tudo” do Primeiro Comando da Capital (PCC), atuando como elo entre a facção brasileira e organizações criminosas internacionais, incluindo a temida máfia italiana ‘Ndrangheta.

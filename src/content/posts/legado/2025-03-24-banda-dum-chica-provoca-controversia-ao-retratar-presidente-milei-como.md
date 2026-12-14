@@ -4,7 +4,7 @@ description: "🎸 No sábado (22), o Lollapalooza Argentina foi palco de uma ap
 date: 2025-03-24T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Reproducao-X-768x471.jpg
+image: /midia/legado/2025-03/reproducao-x-768x471.jpg
 ---
 
 🎸 No sábado (22), o Lollapalooza Argentina foi palco de uma apresentação controversa da banda Dum Chica. Durante o show, o grupo exibiu uma imagem do presidente Javier Milei com chifres 👹 e a boca ensanguentada, culminando com a explosão de sua cabeça 💥. A performance gerou uma onda de reações 🔥 e debates acalorados sobre os limites da liberdade de expressão ⚖️.

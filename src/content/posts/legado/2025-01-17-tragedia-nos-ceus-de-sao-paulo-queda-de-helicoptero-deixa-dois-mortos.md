@@ -4,7 +4,7 @@ description: "Na manhã desta sexta-feira, 17 de janeiro de 2025, um helicópter
 date: 2025-01-17T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Defesa-Civil.jpg
+image: /midia/legado/2025-01/defesa-civil.jpg
 ---
 
 Na manhã desta sexta-feira, 17 de janeiro de 2025, um helicóptero modelo EC130 B4, prefixo PRWVT, caiu em uma área de mata fechada no Morro do Tico-Tico, em Caieiras, região metropolitana de São Paulo. A bordo estavam quatro pessoas: o piloto Edenilson de Oliveira Costa, o empresário André Feldman, sua esposa Juliana Elisa Alves Maria e a filha do casal, uma menina de 11 anos. Infelizmente, André e Juliana não resistiram ao acidente e foram encontrados sem vida. O piloto e a criança foram resgatados com vida e encaminhados ao Hospital das Clínicas.

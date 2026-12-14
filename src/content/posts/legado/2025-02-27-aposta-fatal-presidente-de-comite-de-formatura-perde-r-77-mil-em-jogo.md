@@ -4,7 +4,7 @@ description: "O que parecia ser uma simples comissão de formatura 🎓 se trans
 date: 2025-02-27T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Trigrinho-768x432.png
+image: /midia/legado/2025-02/trigrinho-768x432.png
 ---
 
 O que parecia ser uma simples comissão de formatura 🎓 se transformou em um verdadeiro pesadelo para um grupo de estudantes de direito da Unidade Central de Educação Faem de Chapecó (SC). A presidente da comissão, que foi escolhida voluntariamente pelos colegas para gerenciar os recursos da festa 🎉, utilizou o dinheiro arrecadado em apostas online 🎰 e perdeu cerca de R$ 77 mil.

@@ -4,7 +4,7 @@ description: "Boas notícias para os aposentados e pensionistas do INSS! O presi
 date: 2025-04-03T09:06:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/vecteezy_photography-for-economics-and-finance-themes-with-brazilian_3504367-1024x768.jpg
+image: /midia/legado/2025-04/vecteezy-photography-for-economics-and-finance-themes-with-brazilian-3504367-102.jpg
 ---
 
 Boas notícias para os aposentados e pensionistas do INSS! O presidente Luiz Inácio Lula da Silva assinou, nesta quinta-feira (3 de abril de 2025), um decreto que antecipa o pagamento do tão esperado 13º salário. Normalmente efetuado no segundo semestre, este ano o abono será depositado em duas parcelas: a primeira entre 24 de abril e 8 de maio, e a segunda entre 25 de maio e 8 de junho, junto com os pagamentos mensais regulares. Essa medida beneficiará cerca de 34,2 milhões de brasileiros, injetando aproximadamente R$ 73,3 bilhões na economia nacional.​

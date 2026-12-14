@@ -4,7 +4,7 @@ description: "Imagine uma cidade onde milhares de famílias aguardam ansiosament
 date: 2025-02-14T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Lula_Gov-768x513.jpg
+image: /midia/legado/2025-02/lula-gov-768x513.jpg
 ---
 
 Imagine uma cidade onde milhares de famílias aguardam ansiosamente pelo direito de chamar um pedaço de terra de seu lar. Em Belém, essa realidade está prestes a mudar. O presidente Luiz Inácio Lula da Silva, em um evento recente, afirmou com convicção: “não tem sentido a União, a universidade, as Forças Armadas ficarem com tanta terra enquanto o povo não tem onde morar”. Essa declaração reflete um compromisso firme com a justiça social e a redução das desigualdades.

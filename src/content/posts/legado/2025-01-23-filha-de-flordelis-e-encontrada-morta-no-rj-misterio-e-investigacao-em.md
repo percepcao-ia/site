@@ -4,7 +4,7 @@ description: "Na madrugada desta quarta-feira (22), Gabriella dos Santos de Souz
 date: 2025-01-23T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/fLOR-DE-LIZ.jpg
+image: /midia/legado/2025-01/flor-de-liz.jpg
 ---
 
 Na madrugada desta quarta-feira (22), Gabriella dos Santos de Souza, de 25 anos, filha adotiva da ex-deputada federal Flordelis, foi encontrada desacordada na Estrada do Pacheco, em São Gonçalo, Região Metropolitana do Rio de Janeiro. Socorrida para a Unidade de Pronto Atendimento (UPA) local, infelizmente não resistiu. A Polícia Civil investiga as circunstâncias de sua morte, não descartando nenhuma linha de investigação. Informações preliminares indicam que o corpo não apresentava sinais evidentes de violência.

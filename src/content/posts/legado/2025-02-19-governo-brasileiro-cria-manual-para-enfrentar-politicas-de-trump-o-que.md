@@ -4,7 +4,7 @@ description: "🌍 Em resposta às recentes políticas comerciais implementadas 
 date: 2025-02-19T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/REUTERS_Leah-Millis-768x430.jpg
+image: /midia/legado/2025-02/reuters-leah-millis-768x430.jpg
 ---
 
 🌍 Em resposta às recentes políticas comerciais implementadas pelo presidente dos Estados Unidos, Donald Trump, o governo brasileiro está elaborando um “Manual do Efeito Trump” 📖. Este documento estratégico mapeia os riscos associados às medidas norte-americanas e propõe soluções diplomáticas para minimizar impactos negativos na economia brasileira 🇧🇷. A iniciativa será atualizada periodicamente e servirá como referência para decisões dentro da administração federal 🏛️.

@@ -4,7 +4,7 @@ description: "🚨 Alerta: Dados de 30 Milhões de Clientes do Banco Neon Vazado
 date: 2025-02-12T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Neon-768x407.jpg
+image: /midia/legado/2025-02/neon-768x407.jpg
 ---
 
 🚨 Alerta: Dados de 30 Milhões de Clientes do Banco Neon Vazados! Saiba Como Proteger Suas Informações 🚨

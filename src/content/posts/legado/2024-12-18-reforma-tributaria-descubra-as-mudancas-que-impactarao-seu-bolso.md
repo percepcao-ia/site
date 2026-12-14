@@ -4,7 +4,7 @@ description: "A Câmara dos Deputados aprovou, em 17 de dezembro de 2024, o prim
 date: 2024-12-18T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Reforma-768x432.png
+image: /midia/legado/2024-12/reforma-768x432.png
 ---
 
 A Câmara dos Deputados aprovou, em 17 de dezembro de 2024, o primeiro projeto de regulamentação da Reforma Tributária, que agora aguarda sanção presidencial. Essa reforma visa simplificar o sistema tributário brasileiro, unificando cinco tributos em dois principais: o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS).

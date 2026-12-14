@@ -4,7 +4,7 @@ description: "Você já usou o simulador de aposentadoria do INSS e se deparou c
 date: 2025-01-21T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/sIMULADOR-1024x513.jpg
+image: /midia/legado/2025-01/simulador-1024x513.jpg
 ---
 
 Você já usou o simulador de aposentadoria do INSS e se deparou com informações inconsistentes? Essa ferramenta, disponível no site e aplicativo Meu INSS, ajuda a prever quanto tempo falta para a aposentadoria e até simular o valor do benefício para quem está próximo de se aposentar. Porém, muitos usuários não sabem que os resultados podem ser imprecisos devido a informações desatualizadas ou incompletas no Cadastro Nacional de Informações Sociais (CNIS).

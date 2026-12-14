@@ -4,7 +4,7 @@ description: "Em uma virada surpreendente, o Brasil encerrou 2024 com a taxa de 
 date: 2025-01-31T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_engineers-inspect-wooden-materials-in-the-warehouse-to_54903347-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-engineers-inspect-wooden-materials-in-the-warehouse-to-54903347-768x512.jpg
 ---
 
 Em uma virada surpreendente, o Brasil encerrou 2024 com a taxa de desemprego mais baixa já registrada: 6,6% em média anual, conforme dados divulgados hoje, 31 de janeiro de 2025, pelo IBGE. Este é o terceiro ano consecutivo de queda, refletindo uma recuperação robusta do mercado de trabalho após os desafios impostos pela pandemia. No último trimestre, a taxa caiu para 6,2%, indicando um mercado de trabalho em franca expansão.

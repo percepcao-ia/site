@@ -4,7 +4,7 @@ description: "O cenário corporativo brasileiro foi abalado por um escândalo se
 date: 2025-04-01T09:05:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/Americanas-1024x575.png
+image: /midia/legado/2025-04/americanas-1024x575.png
 ---
 
 O cenário corporativo brasileiro foi abalado por um escândalo sem precedentes: o Ministério Público Federal (MPF) denunciou, em 31 de março de 2025, 13 ex-executivos e ex-funcionários das Lojas Americanas por fraudes que ultrapassam R$ 25 bilhões. 🔎 Entre os denunciados estão figuras de destaque como Miguel Gutierrez, que liderou a empresa por duas décadas, Anna Saicali, ex-presidente da Ame Digital, além de José Timotheo Barros e Márcio Meirelles, ambos ex-vice-presidentes.

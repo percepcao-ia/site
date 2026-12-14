@@ -4,7 +4,7 @@ description: "No dia 12 de março de 2025, entrou em vigor nos EUA 🇺🇸 uma 
 date: 2025-03-12T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_stack-of-coins-with-brazil-flag-on-usa-america-dollar_2885303-768x512.jpg
+image: /midia/legado/2025-03/vecteezy-stack-of-coins-with-brazil-flag-on-usa-america-dollar-2885303-768x512.jpg
 ---
 
 No dia 12 de março de 2025, entrou em vigor nos EUA 🇺🇸 uma tarifa de 25% sobre as importações de aço 🔩 e alumínio 🏗️, atingindo diretamente Brasil 🇧🇷, Canadá 🇨🇦 e México 🇲🇽.

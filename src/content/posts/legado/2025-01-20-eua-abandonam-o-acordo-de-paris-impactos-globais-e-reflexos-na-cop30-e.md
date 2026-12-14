@@ -4,7 +4,7 @@ description: "Hoje, 20 de janeiro de 2025, o presidente Donald Trump anunciou a 
 date: 2025-01-20T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Chip-Somodevilla_Getty-Images-1024x683.jpg
+image: /midia/legado/2025-01/chip-somodevilla-getty-images-1024x683.jpg
 ---
 
 Hoje, 20 de janeiro de 2025, o presidente Donald Trump anunciou a retirada dos Estados Unidos do Acordo de Paris, repetindo uma decisão tomada em seu primeiro mandato. O Acordo de Paris, firmado em 2015, é um pacto internacional que reúne quase 200 nações com o objetivo de limitar o aumento da temperatura global a 1,5°C acima dos níveis pré-industriais, reduzindo emissões de gases do efeito estufa e mitigando os impactos das mudanças climáticas. A saída dos EUA, o segundo maior emissor de gases de efeito estufa do mundo, ao lado de China e Índia, coloca em risco os esforços globais para frear o aquecimento do planeta.

@@ -4,7 +4,7 @@ description: "Na vibrante noite de 9 de abril de 2025, o Allianz Parque foi palc
 date: 2025-04-10T09:05:00-03:00
 category: Esportes
 legacy: true
-image: /midia/legado/2025-04/Palmeiras.jpg
+image: /midia/legado/2025-04/palmeiras.jpg
 ---
 
 Na vibrante noite de 9 de abril de 2025, o Allianz Parque foi palco da vitória suada do Palmeiras por 1 a 0 sobre o Cerro Porteño, em partida válida pela Copa Libertadores. No entanto, um episódio lamentável ofuscou o brilho do triunfo: um torcedor alviverde foi flagrado imitando gestos de macaco em direção aos torcedores paraguaios, desencadeando uma onda de indignação e repúdio.​

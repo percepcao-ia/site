@@ -4,7 +4,7 @@ description: "Prepare-se para um espetáculo celeste imperdível! Em 28 de fever
 date: 2025-01-13T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/vecteezy_solar-system-elements-of-this-image-furnished-by-nasa_3104472-1024x547.jpg
+image: /midia/legado/2025-01/vecteezy-solar-system-elements-of-this-image-furnished-by-nasa-3104472-1024x547.jpg
 ---
 
 Prepare-se para um espetáculo celeste imperdível! Em 28 de fevereiro de 2025, sete planetas do nosso Sistema Solar — Saturno, Mercúrio, Netuno, Vênus, Urano, Júpiter e Marte — estarão visíveis simultaneamente no céu noturno. Antes disso, em 21 de janeiro, seis desses planetas, com exceção de Mercúrio, também poderão ser observados juntos. Esses alinhamentos planetários são fenômenos raros que não se repetirão na próxima década, oferecendo uma oportunidade única para entusiastas da astronomia e curiosos.

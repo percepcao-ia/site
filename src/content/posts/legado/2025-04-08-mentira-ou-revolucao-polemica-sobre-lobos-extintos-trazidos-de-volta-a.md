@@ -4,7 +4,7 @@ description: "🐺 A Colossal Biosciences, famosa por querer reviver mamutes, ac
 date: 2025-04-08T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Lobo.jpg
+image: /midia/legado/2025-04/lobo.jpg
 ---
 
 🐺 A Colossal Biosciences, famosa por querer reviver mamutes, acaba de anunciar algo que parece saído de um filme: três filhotes de “lobos-terríveis” — espécie extinta há mais de 10 mil anos ⌛. Segundo a empresa, eles foram criados ao editar o DNA de lobos-cinzentos com variantes genéticas extraídas de fósseis antigos 🧬.

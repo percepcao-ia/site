@@ -4,7 +4,7 @@ description: "Os recentes vazamentos sobre o Nintendo Switch 2 estão agitando a
 date: 2025-01-16T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Swifit-2-768x432.jpg
+image: /midia/legado/2025-01/swifit-2-768x432.jpg
 ---
 
 Os recentes vazamentos sobre o Nintendo Switch 2 estão agitando a comunidade gamer e causando tensão nos bastidores da Nintendo. Informações confidenciais, incluindo datas de lançamento, jogos planejados e até mockups do dispositivo, vieram à tona, comprometendo a capacidade da empresa de surpreender seus fãs. Imagens da suposta placa-mãe e dos novos Joy-Cons magnéticos alimentam especulações sobre as funcionalidades do console. A Nintendo classificou essas imagens como “não oficiais”, sem negar sua veracidade, sugerindo que o design final pode ser semelhante ao que foi vazado.

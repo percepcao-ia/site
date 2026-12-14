@@ -4,7 +4,7 @@ description: "O Carrefour Brasil anunciou, em 12 de dezembro de 2024, a demissã
 date: 2024-12-13T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_brasilia-df-brazil-december-3-2021-the-carrefour_4731907-1024x683.jpg
+image: /midia/legado/2024-12/vecteezy-brasilia-df-brazil-december-3-2021-the-carrefour-4731907-1024x683.jpg
 ---
 
 O Carrefour Brasil anunciou, em 12 de dezembro de 2024, a demissão de 2,2 mil colaboradores, equivalente a 1,7% de sua força de trabalho de 130 mil pessoas. A empresa esclareceu que as dispensas não refletem uma crise interna, mas fazem parte de ajustes comuns ao varejo nesta época do ano, caracterizada por alta rotatividade. O Carrefour destaca ainda que abriu 6 mil vagas em outubro, reforçando seu quadro com contratações temporárias para atender a demanda de final de ano.

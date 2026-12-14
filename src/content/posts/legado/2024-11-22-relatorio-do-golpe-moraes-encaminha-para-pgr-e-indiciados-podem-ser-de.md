@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes, do STF, encaminhará na próxima s
 date: 2024-11-22T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/STF-Alexandre.jpg
+image: /midia/legado/2024-11/stf-alexandre.jpg
 ---
 
 O ministro Alexandre de Moraes, do STF, encaminhará na próxima segunda-feira (25/11) o relatório final do inquérito do golpe à Procuradoria-Geral da República (PGR). O documento, que permanece sob sigilo, é peça-chave para as denúncias contra Jair Bolsonaro, Braga Netto e outras 35 pessoas indiciadas pela Polícia Federal. A decisão de manter o sigilo visa garantir uma análise tranquila e criteriosa pela equipe liderada por Paulo Gonet, Procurador-Geral da República, que se destaca por sua meticulosidade.

@@ -4,7 +4,7 @@ description: "Imagine um retiro espiritual exclusivo para homens, onde a promess
 date: 2025-04-10T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/Retiro-Espiritual-768x433.jpg
+image: /midia/legado/2025-04/retiro-espiritual-768x433.jpg
 ---
 
 Imagine um retiro espiritual exclusivo para homens, onde a promessa é uma transformação profunda em apenas 72 horas ⏳. Essa é a proposta do retiro cristão que tem conquistado a atenção de influenciadores e gerado debates acalorados nas redes sociais 📱. Figuras como Eliezer, Thiago Nigro e Gustavo Tubarão compartilharam suas experiências nesses encontros, destacando momentos de silêncio, superação 💪 e uma conexão intensa com Deus 🙌. Gustavo, por exemplo, revelou que após enfrentar uma depressão profunda 😔, encontrou no retiro uma renovação de fé e propósito 🌟.

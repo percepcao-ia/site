@@ -4,7 +4,7 @@ description: "Em uma reviravolta que promete intensificar as tensões comerciais
 date: 2025-02-04T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_usa-and-china-trade-war-economy-conflict-tax-business_21165767-1024x684.jpg
+image: /midia/legado/2025-02/vecteezy-usa-and-china-trade-war-economy-conflict-tax-business-21165767-1024x684.jpg
 ---
 
 Em uma reviravolta que promete intensificar as tensões comerciais globais, a China anunciou nesta terça-feira, 4 de fevereiro de 2025, a imposição de novas tarifas sobre importações dos Estados Unidos, incluindo petróleo bruto, máquinas agrícolas e gás natural liquefeito (GNL). Essas medidas são uma retaliação direta às tarifas de 10% implementadas recentemente pelo governo Trump sobre produtos chineses que entram no mercado americano.

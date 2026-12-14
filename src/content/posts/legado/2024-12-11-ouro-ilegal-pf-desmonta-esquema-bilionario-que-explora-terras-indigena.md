@@ -4,7 +4,7 @@ description: "Em 11 de dezembro de 2024, a Polícia Federal realizou a Operaçã
 date: 2024-12-11T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Quadrilha-do-Ouro.jpg
+image: /midia/legado/2024-12/quadrilha-do-ouro.jpg
 ---
 
 Em 11 de dezembro de 2024, a Polícia Federal realizou a Operação Flygold II, desvendando um esquema milionário de transporte ilegal de ouro extraído de terras indígenas no Pará. Com foco na Terra Indígena Munduruku, a investigação revelou o envio de aproximadamente uma tonelada de ouro ao exterior, gerando movimentações financeiras que ultrapassaram R$ 4 bilhões em um ano. O esquema, liderado por organizações criminosas, utilizava estrangeiros para transportar o ouro em bagagens durante voos comerciais.

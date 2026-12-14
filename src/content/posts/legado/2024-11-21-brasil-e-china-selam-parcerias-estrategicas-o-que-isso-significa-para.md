@@ -4,7 +4,7 @@ description: "Na noite de 20 de novembro de 2024, um seleto grupo de empresário
 date: 2024-11-21T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Foto_Ricardo-Stukert_PR-768x396.jpg
+image: /midia/legado/2024-11/foto-ricardo-stukert-pr-768x396.jpg
 ---
 
 Na noite de 20 de novembro de 2024, um seleto grupo de empresários participou de um jantar exclusivo com os presidentes Luiz Inácio Lula da Silva e Xi Jinping no Itamaraty. O evento, cercado por forte segurança devido a recentes tensões em Brasília, destacou a assinatura de 37 novos acordos bilaterais, abrangendo desde agronegócio até tecnologia. A conversa informal incluiu discussões sobre a reforma tributária brasileira e a segurança do capital, temas cruciais para os investidores chineses que visam expandir suas operações no Brasil.

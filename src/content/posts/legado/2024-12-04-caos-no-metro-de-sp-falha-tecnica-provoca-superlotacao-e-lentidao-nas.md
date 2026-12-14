@@ -4,7 +4,7 @@ description: "Na manhã desta quarta-feira, 4 de dezembro de 2024, uma falha no 
 date: 2024-12-04T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Metro.jpg
+image: /midia/legado/2024-12/metro.jpg
 ---
 
 Na manhã desta quarta-feira, 4 de dezembro de 2024, uma falha no sistema de sinalização afetou gravemente as linhas 2-Verde e 1-Azul do Metrô de São Paulo. A interrupção, ocorrida às 6h38, gerou lentidão no deslocamento dos trens, aumentou o intervalo entre viagens e causou paradas prolongadas. Estações como Vila Prudente ficaram lotadas, refletindo o impacto do problema em toda a rede de transporte.

@@ -4,7 +4,7 @@ description: "Atenção, MEIs! A partir de 1º de abril de 2025, será obrigató
 date: 2025-04-01T09:02:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/vecteezy_close-up-of-an-accountant_1310186-768x512.jpg
+image: /midia/legado/2025-04/vecteezy-close-up-of-an-accountant-1310186-768x512.jpg
 ---
 
 Atenção, MEIs! A partir de 1º de abril de 2025, será obrigatório incluir o Código de Regime Tributário (CRT) 4 ao emitir suas notas fiscais eletrônicas 📑. Essa mudança foi implementada para tornar a fiscalização mais eficiente 🔎 e facilitar a distinção entre MEIs e outras empresas do Simples Nacional.

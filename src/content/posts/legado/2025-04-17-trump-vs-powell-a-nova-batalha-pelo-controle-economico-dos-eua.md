@@ -4,7 +4,7 @@ description: "🌍 Em um momento delicado para a economia global, o presidente d
 date: 2025-04-17T09:06:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Reuters.jpg
+image: /midia/legado/2025-04/reuters.jpg
 ---
 
 🌍 Em um momento delicado para a economia global, o presidente dos Estados Unidos, Donald Trump, reacende uma antiga rivalidade ao criticar publicamente Jerome Powell, presidente do Federal Reserve (Fed). Trump expressou sua insatisfação com a atual política monetária, enfatizando a necessidade de cortes nas taxas de juros, seguindo o exemplo do Banco Central Europeu. Em sua rede social, Truth Social, Trump apelidou Powell de “tarde demais” e pediu sua demissão, alegando que a manutenção das taxas elevadas prejudica a economia americana.​

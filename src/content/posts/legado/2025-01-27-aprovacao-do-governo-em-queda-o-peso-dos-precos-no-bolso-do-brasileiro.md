@@ -4,7 +4,7 @@ description: "A recente pesquisa Genial/Quaest, divulgada em 27 de janeiro de 20
 date: 2025-01-27T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Padilha-768x512.jpg
+image: /midia/legado/2025-01/padilha-768x512.jpg
 ---
 
 A recente pesquisa Genial/Quaest, divulgada em 27 de janeiro de 2025, revelou uma inversão na percepção pública: pela primeira vez desde janeiro de 2023, a desaprovação ao governo Lula (49%) supera a aprovação (47%). Essa mudança reflete diretamente o impacto dos crescentes preços de alimentos e energia no cotidiano das famílias brasileiras. O ministro da Secretaria de Relações Institucionais, Alexandre Padilha, reconhece que “todas as vezes em que há aumento de preços de alimentos e de energia tivemos uma oscilação na popularidade”.

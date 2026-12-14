@@ -4,7 +4,7 @@ description: "A bancada evangélica do Congresso Nacional enfrenta, nesta terça
 date: 2025-02-25T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Gilberto-Nascimento_Foto_-Claudio-Araujo.jpg
+image: /midia/legado/2025-02/gilberto-nascimento-foto-claudio-araujo.jpg
 ---
 
 A bancada evangélica do Congresso Nacional enfrenta, nesta terça-feira (25) 📆, uma eleição sem precedentes 🏛️ para definir sua nova liderança, evidenciando divisões internas ⚔️ que desafiam a tradicional unidade do grupo ✝️. Composta por 246 parlamentares, a frente se vê fragmentada quanto ao posicionamento em relação ao governo de Luiz Inácio Lula da Silva (PT) 🇧🇷, gerando debates sobre apoio ou oposição ao atual presidente 🤨.

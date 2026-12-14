@@ -4,7 +4,7 @@ description: "A gigante tecnológica Prosus, controladora do iFood, anunciou hoj
 date: 2024-12-23T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/Decolar-1024x538.jpg
+image: /midia/legado/2024-12/decolar-1024x538.jpg
 ---
 
 A gigante tecnológica Prosus, controladora do iFood, anunciou hoje, 23 de dezembro de 2024, a aquisição da Despegar, conhecida no Brasil como Decolar, por US$ 1,7 bilhão. A oferta de US$ 19,50 por ação representa um prêmio de 33% sobre o fechamento anterior, destacando a confiança da Prosus no potencial de crescimento da América Latina.

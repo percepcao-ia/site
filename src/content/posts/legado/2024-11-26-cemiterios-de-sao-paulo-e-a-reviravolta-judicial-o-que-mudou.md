@@ -4,7 +4,7 @@ description: "O STF, por decisão monocrática de Flávio Dino em 26 de novembro
 date: 2024-11-26T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/vecteezy_liberia-guanaste-costa-rica-memories-of-joy_11228331-1024x576.jpg
+image: /midia/legado/2024-11/vecteezy-liberia-guanaste-costa-rica-memories-of-joy-11228331-1024x576.jpg
 ---
 
 O STF, por decisão monocrática de Flávio Dino em 26 de novembro de 2024, anulou os preços praticados nos cemitérios de São Paulo após sua privatização. A medida atende a um pedido do PCdoB e critica o aumento superior a 200% em alguns serviços funerários desde a concessão. Apesar das melhorias estruturais promovidas pelas empresas privadas, surgiram denúncias de cobranças abusivas, falta de transparência e impacto sobre trabalhadores e famílias de baixa renda. A prefeitura defendia a privatização, destacando benefícios como o “funeral social”, com desconto de 25% para vulneráveis, benefício agora suspenso.

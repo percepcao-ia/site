@@ -4,7 +4,7 @@ description: "Imagine entrar em uma farmácia 🏪 e, além de comprar seus rem�
 date: 2025-03-20T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_portrait-of-female-pharmacist-using-tablet-in-a-modern_9284498-768x511.jpg
+image: /midia/legado/2025-03/vecteezy-portrait-of-female-pharmacist-using-tablet-in-a-modern-9284498-768x511.jpg
 ---
 
 Imagine entrar em uma farmácia 🏪 e, além de comprar seus remédios, poder receber uma prescrição diretamente do farmacêutico. 🩺💊 Essa é a nova realidade proposta pela Resolução nº 5/2025 do Conselho Federal de Farmácia (CFF), publicada em 17 de março de 2025, permitindo que farmacêuticos prescrevam medicamentos, inclusive os que exigem receita médica. 📜 Para isso, o profissional precisa do Registro de Qualificação de Especialista (RQE) em Farmácia Clínica, obtido por meio de cursos específicos. 🎓

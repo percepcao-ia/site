@@ -4,7 +4,7 @@ description: "📆 A partir de 28 de fevereiro, uma nova massa de ar quente atin
 date: 2025-02-25T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_vibrant-festival-parade-with-illuminated-floats-and-colorful_53793563-768x430.jpeg
+image: /midia/legado/2025-02/vecteezy-vibrant-festival-parade-with-illuminated-floats-and-colorful-53793563-7.jpeg
 ---
 
 📆 A partir de 28 de fevereiro, uma nova massa de ar quente atinge RS, SC, PR, SP, MG, GO e MS, com picos acima dos 40°C. Esse fenômeno deve durar pelo menos até 5 de março.

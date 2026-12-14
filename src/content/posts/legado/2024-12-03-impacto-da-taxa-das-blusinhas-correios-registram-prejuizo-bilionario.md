@@ -4,7 +4,7 @@ description: "Entre julho e setembro de 2024, os Correios enfrentaram um grande 
 date: 2024-12-03T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Correios.jpg
+image: /midia/legado/2024-12/correios.jpg
 ---
 
 Entre julho e setembro de 2024, os Correios enfrentaram um grande impacto financeiro, com um faturamento de R$ 200 milhões abaixo do esperado, o que contribuiu para um prejuízo acumulado de R$ 2 bilhões até setembro. Este déficit é alarmante, especialmente em comparação com o saldo negativo de R$ 824 milhões registrado no ano anterior. A principal causa desse rombo é a implementação da chamada “taxa das blusinhas”, uma medida da Lei 14.902/2024 que estabelece a taxação de 20% sobre compras internacionais de até US$ 50.

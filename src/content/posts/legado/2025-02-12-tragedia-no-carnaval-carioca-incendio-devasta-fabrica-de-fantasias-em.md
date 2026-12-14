@@ -4,7 +4,7 @@ description: "Na manhã desta quarta-feira (12), por volta das 7h39, um incêndi
 date: 2025-02-12T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Rio-768x453.jpg
+image: /midia/legado/2025-02/rio-768x453.jpg
 ---
 
 Na manhã desta quarta-feira (12), por volta das 7h39, um incêndio de grandes proporções atingiu a Maximus Confecções, uma das principais fábricas de fantasias de Carnaval e uniformes militares, situada na Rua Roberto Silva, em Ramos, Zona Norte do Rio de Janeiro. O incidente ocorreu em um momento crucial, a poucos dias dos desfiles, afetando diretamente o planejamento das escolas de samba.

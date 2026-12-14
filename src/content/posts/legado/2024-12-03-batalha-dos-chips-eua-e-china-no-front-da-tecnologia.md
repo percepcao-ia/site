@@ -4,7 +4,7 @@ description: "Os Estados Unidos impuseram novas restrições à exportação de 
 date: 2024-12-03T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-03-12.51.18-A-high-tech-futuristic-representation-of-a-geopolitical-conflict-over-semiconductor-technology.-The-image-features-a-dramatic-backdrop-with-the-flags-768x439.webp
+image: /midia/legado/2024-12/dalle-2024-12-03-12-51-18-a-high-tech-futuristic-representation-of-a-geopolitica.webp
 ---
 
 Os Estados Unidos impuseram novas restrições à exportação de semicondutores para a China, em um esforço para desacelerar seu avanço em tecnologias de inteligência artificial (IA) e aplicações militares. O governo Biden anunciou, em 2 de dezembro de 2024, limitações à venda de equipamentos de fabricação de chips e softwares avançados, visando restringir o acesso da China a tecnologias críticas. Washington alega que tais medidas são essenciais para proteger a segurança nacional, enquanto Pequim as vê como intimidação unilateral.

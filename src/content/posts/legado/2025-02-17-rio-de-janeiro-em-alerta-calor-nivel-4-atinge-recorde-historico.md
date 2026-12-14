@@ -4,7 +4,7 @@ description: "Atenção, cariocas! 🌞 Nesta segunda-feira (17), o Rio de Janei
 date: 2025-02-17T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_the-sun-sets-over-the-beach-and-mountains-in-rio-ai-generated_31521683-1024x683.jpg
+image: /midia/legado/2025-02/vecteezy-the-sun-sets-over-the-beach-and-mountains-in-rio-ai-generated-31521683.jpg
 ---
 
 Atenção, cariocas! 🌞 Nesta segunda-feira (17), o Rio de Janeiro atingiu, pela primeira vez, o Nível de Calor 4 às 12h35. Isso significa temperaturas entre 40 °C e 44 °C, com sensação térmica ainda maior! 🌡️ O calor intenso, causado por um sistema de alta pressão no oceano, deve continuar até sexta-feira (21), tornando essa uma das ondas de calor mais severas já registradas.

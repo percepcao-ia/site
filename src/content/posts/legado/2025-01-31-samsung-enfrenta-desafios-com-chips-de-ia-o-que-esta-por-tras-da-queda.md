@@ -4,7 +4,7 @@ description: "A Samsung anunciou que espera uma queda nas vendas de seus chips d
 date: 2025-01-31T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/vecteezy_samsung-logo-commercial-advertisement-consumer-goods-and_25736545-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-samsung-logo-commercial-advertisement-consumer-goods-and-25736545-768x5.jpg
 ---
 
 A Samsung anunciou que espera uma queda nas vendas de seus chips de inteligência artificial (IA) no primeiro trimestre de 2025, atribuindo essa previsão às restrições de exportação impostas pelos Estados Unidos à China. Essas medidas, implementadas em dezembro, visam limitar o avanço do setor de semicondutores chinês, afetando diretamente empresas que dependem do mercado chinês para uma parcela significativa de suas receitas. No caso da Samsung, aproximadamente 20% de suas vendas de chips HBM são destinadas a clientes chineses.

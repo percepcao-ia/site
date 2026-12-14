@@ -4,7 +4,7 @@ description: "No Microsoft Ignite 2024, a Microsoft e a Atom Computing revelaram
 date: 2024-11-22T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Microsoft.png
+image: /midia/legado/2024-11/microsoft.png
 ---
 
 No Microsoft Ignite 2024, a Microsoft e a Atom Computing revelaram um marco na computação quântica ao criar 24 qubits lógicos usando átomos neutros. Essa inovação emprega 80 qubits físicos para processar dados, destacando-se por ser menos suscetível a ruídos e altamente escalável. Diferente dos bits tradicionais, os qubits quânticos operam em superposição, representando 0 e 1 simultaneamente, o que acelera cálculos complexos.

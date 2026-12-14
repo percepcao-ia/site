@@ -4,7 +4,7 @@ description: "O mercado ilegal de aranhas no Brasil está em alta, movimentando 
 date: 2024-11-26T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/vecteezy_rescued-tarantulexploring-its-habitat-in-shelter-delicate_48609940-768x512.jpg
+image: /midia/legado/2024-11/vecteezy-rescued-tarantulexploring-its-habitat-in-shelter-delicate-48609940-768x.jpg
 ---
 
 O mercado ilegal de aranhas no Brasil está em alta, movimentando milhões de reais e se tornando um hobby popular, especialmente entre jovens de classe média. Rifas, vendas parceladas e grupos secretos no WhatsApp e Facebook alimentam esse comércio, onde espécies podem custar até R$ 1,2 mil. Apesar da prática ser ilegal, as punições são raras, e o interesse pelo tema cresce exponencialmente nas redes sociais.

@@ -4,7 +4,7 @@ description: "Atenção, motoristas! A partir deste sábado, 1º de fevereiro de
 date: 2025-01-29T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_holding-blue-fuel-nozzle-to-refuel-gasoline-for-car_2463434-1024x683.jpg
+image: /midia/legado/2025-01/vecteezy-holding-blue-fuel-nozzle-to-refuel-gasoline-for-car-2463434-1024x683.jpg
 ---
 
 Atenção, motoristas! A partir deste sábado, 1º de fevereiro de 2025, os preços dos combustíveis sofrerão um reajuste significativo devido ao aumento do ICMS (Imposto sobre Circulação de Mercadorias e Serviços). A alíquota para a gasolina passará de R$ 1,37 para R$ 1,47 por litro, representando um acréscimo de R$ 0,10. Para o diesel, o imposto subirá de R$ 1,06 para R$ 1,12 por litro, um aumento de R$ 0,06.

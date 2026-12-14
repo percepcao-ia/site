@@ -4,7 +4,7 @@ description: "Em uma manhã que promete ficar marcada na história da segurança
 date: 2025-03-20T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Foto-de-Divulgacao.jpg
+image: /midia/legado/2025-03/foto-de-divulgacao.jpg
 ---
 
 Em uma manhã que promete ficar marcada na história da segurança pública brasileira, a Polícia Federal (PF) deflagrou, nesta quinta-feira (20), a Operação Cash Courier. 🔫 O objetivo: desmantelar uma sofisticada rede de tráfico internacional que enviou aproximadamente 2 mil fuzis de Miami 🇺🇸 para o Rio de Janeiro 🇧🇷, abastecendo facções criminosas.

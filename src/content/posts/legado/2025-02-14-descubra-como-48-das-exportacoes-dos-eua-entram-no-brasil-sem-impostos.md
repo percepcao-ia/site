@@ -4,7 +4,7 @@ description: "Você já se perguntou como funcionam as tarifas de importação e
 date: 2025-02-14T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Trump_Reuters-1024x683.jpg
+image: /midia/legado/2025-02/trump-reuters-1024x683.jpg
 ---
 
 Você já se perguntou como funcionam as tarifas de importação entre Brasil e Estados Unidos? 🌍💼 Atualmente, 48% das exportações americanas para o Brasil entram sem qualquer tarifa, e outros 15% são taxados em até 2%, conforme dados da Câmara Americana de Comércio para o Brasil (Amcham Brasil). 📊✨ Isso acontece porque alguns produtos, como aeronaves ✈️, peças, petróleo bruto 🛢️ e gás natural 🌱, estão isentos de impostos, além de existirem regimes aduaneiros especiais, como o “drawback” e o “ex-tarifário”, que reduzem ou eliminam as taxas de importação. 🔄💰

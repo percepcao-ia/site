@@ -4,7 +4,7 @@ description: "Em um cenário internacional cada vez mais tenso, o presidente bra
 date: 2025-02-05T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Agencia-Brasil-768x432.jpg
+image: /midia/legado/2025-02/agencia-brasil-768x432.jpg
 ---
 
 Em um cenário internacional cada vez mais tenso, o presidente brasileiro Luiz Inácio Lula da Silva criticou duramente a recente proposta do presidente dos Estados Unidos, Donald Trump, de assumir o controle da Faixa de Gaza. Lula classificou o plano como “praticamente incompreensível”, questionando: “Os palestinos vão para onde, onde vão viver? Qual o país deles?” Essa indagação ressalta a preocupação com a autodeterminação palestina e a viabilidade de um Estado próprio.

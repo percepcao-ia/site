@@ -4,7 +4,7 @@ description: "Em meio a revelações surpreendentes, a ex-primeira-dama Michelle
 date: 2025-01-27T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Michele.jpg
+image: /midia/legado/2025-01/michele.jpg
 ---
 
 Em meio a revelações surpreendentes, a ex-primeira-dama Michelle Bolsonaro reagiu com sarcasmo às acusações de que teria incentivado um golpe de Estado em 2022. Em um evento do PL Mulher, realizado em Vitória (ES), Michelle comentou: “Recebi uma mensagem que meu enteado Duda [Eduardo Bolsonaro] e eu estávamos incitando o golpe. Eu, incitando golpe? Com qual arma? Minha Bíblia poderosa? Aí, sim”. Em seguida, demonstrou movimentos de luta, afirmando: “Eu sei dar golpe e quero ensinar para vocês agora: jab, jab, direto, cruzado, up, esquiva, up”.

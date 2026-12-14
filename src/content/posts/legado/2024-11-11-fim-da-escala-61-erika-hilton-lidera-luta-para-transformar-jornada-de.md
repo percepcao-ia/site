@@ -4,7 +4,7 @@ description: "A proposta de abolir a escala de trabalho 6×1 — que exige seis 
 date: 2024-11-11T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Foto_-Zeca-Ribeiro_-Camara-dos-Deputados-768x435.jpg
+image: /midia/legado/2024-11/foto-zeca-ribeiro-camara-dos-deputados-768x435.jpg
 ---
 
 A proposta de abolir a escala de trabalho 6×1 — que exige seis dias consecutivos de trabalho para um único dia de descanso — avança no cenário nacional e ganha apoio popular, sindical e político. Liderada pela deputada Erika Hilton, a medida busca reduzir o desgaste e melhorar a qualidade de vida dos trabalhadores brasileiros, enfrentando um modelo laboral há décadas criticado por seu impacto na saúde física e mental. Erika argumenta que a alteração proporcionaria maior equilíbrio entre vida pessoal e trabalho, beneficiando a saúde dos trabalhadores e reduzindo os níveis de estresse e exaustão, especialmente em setores como comércio e serviços, onde as jornadas prolongadas são comuns.

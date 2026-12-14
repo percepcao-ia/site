@@ -4,7 +4,7 @@ description: "🥚 A indústria de ovos brasileira está em plena ascensão 🚀
 date: 2025-04-10T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/vecteezy_chicken-eggs-and-duck-eggs-collect-from-farm-products_12425821-768x576.jpg
+image: /midia/legado/2025-04/vecteezy-chicken-eggs-and-duck-eggs-collect-from-farm-products-12425821-768x576.jpg
 ---
 
 🥚 A indústria de ovos brasileira está em plena ascensão 🚀, destacando-se no cenário internacional ao registrar um aumento de 346,4% nas exportações para os Estados Unidos no primeiro trimestre de 2025. O Brasil assume o protagonismo e mostra sua força como fornecedor confiável. 🇧🇷

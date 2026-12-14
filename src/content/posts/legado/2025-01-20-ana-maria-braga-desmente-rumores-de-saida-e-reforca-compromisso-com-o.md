@@ -4,7 +4,7 @@ description: "Recentemente, a ausência de Ana Maria Braga no comando do “Mais
 date: 2025-01-20T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Ana-Maria.jpg
+image: /midia/legado/2025-01/ana-maria.jpg
 ---
 
 Recentemente, a ausência de Ana Maria Braga no comando do “Mais Você” por três dias consecutivos gerou uma onda de especulações sobre sua possível saída do programa matinal da Globo. A apresentadora, conhecida por sua energia contagiante e carisma inigualável, tranquilizou os fãs ao explicar que sua ausência se deu por motivos de saúde, especificamente uma infecção bacteriana contraída durante o litoral, conforme relatado em suas redes sociais.

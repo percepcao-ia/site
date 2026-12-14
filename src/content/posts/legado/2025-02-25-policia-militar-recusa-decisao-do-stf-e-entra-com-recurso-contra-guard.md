@@ -4,7 +4,7 @@ description: "A recente decisão do STF ⚖️, que autorizou guardas municipais
 date: 2025-02-25T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/PM-Divulgacao-768x528.jpg
+image: /midia/legado/2025-02/pm-divulgacao-768x528.jpg
 ---
 
 A recente decisão do STF ⚖️, que autorizou guardas municipais a realizarem policiamento ostensivo comunitário 🚔, gerou forte reação da Polícia Militar. A Federação Nacional de Entidades de Oficiais Militares Estaduais (Feneme) anunciou que irá recorrer 📑, alegando que a medida pode gerar conflitos entre as forças de segurança e insegurança jurídica ⚠️. Segundo a entidade, o policiamento ostensivo é uma atribuição exclusiva das polícias militares e a ampliação das funções das guardas pode ultrapassar os limites da Constituição 📜.

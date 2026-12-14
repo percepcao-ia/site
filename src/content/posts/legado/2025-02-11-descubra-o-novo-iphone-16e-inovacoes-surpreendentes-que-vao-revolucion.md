@@ -4,7 +4,7 @@ description: "🚀 Prepare-se para a Revolução! O tão esperado iPhone 16E, an
 date: 2025-02-11T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/iPHONE-se.jpg
+image: /midia/legado/2025-02/iphone-se.jpg
 ---
 
 🚀 Prepare-se para a Revolução! O tão esperado iPhone 16E, anteriormente conhecido como iPhone SE 4, está prestes a ser revelado pela Apple, trazendo inovações que vão transformar sua experiência móvel. Com design elegante inspirado no iPhone 14, o dispositivo abandona o clássico botão Home e adota uma tela OLED de 6,1 polegadas, oferecendo uma visualização mais imersiva e moderna. 📱✨

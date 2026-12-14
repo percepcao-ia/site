@@ -4,7 +4,7 @@ description: "O presidente Lula movimenta as peças no tabuleiro da Petrobras, i
 date: 2024-12-05T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Foto_-Ricardo-Stuckert.jpg
+image: /midia/legado/2024-12/foto-ricardo-stuckert.jpg
 ---
 
 O presidente Lula movimenta as peças no tabuleiro da Petrobras, intensificando o impacto político no comando da maior estatal do Brasil. A decisão de nomear Pietro Mendes, atual presidente do Conselho, para a Agência Nacional do Petróleo (ANP), abre espaço para Bruno Moretti, aliado histórico do PT, assumir o Conselho de Administração. A mudança, ainda pendente de aprovação no Senado, amplia o controle do governo sobre a empresa, onde já detém a maioria dos 11 conselheiros.

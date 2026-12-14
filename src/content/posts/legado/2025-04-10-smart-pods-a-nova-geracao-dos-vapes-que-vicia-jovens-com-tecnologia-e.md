@@ -4,7 +4,7 @@ description: "📱🎮 Eles tocam música 🎵, enviam mensagens 💬, acendem l
 date: 2025-04-10T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Smart-vape.jpg
+image: /midia/legado/2025-04/smart-vape.jpg
 ---
 
 📱🎮 Eles tocam música 🎵, enviam mensagens 💬, acendem luzes coloridas 💡 e até mantêm um tamagotchi “vivo” 🐣… desde que você continue tragando. Os Smart Pods são a nova geração dos cigarros eletrônicos 🚭 — e estão cada vez mais parecidos com gadgets modernos do que com um produto de tabaco. O problema? Eles continuam sendo altamente viciantes, ilegais no Brasil 🚫 e voltados, em grande parte, para adolescentes.

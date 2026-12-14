@@ -4,7 +4,7 @@ description: "No dia 13 de fevereiro de 2025, a Polícia Federal iniciou a opera
 date: 2025-02-13T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/PF.jpg
+image: /midia/legado/2025-02/pf.jpg
 ---
 
 No dia 13 de fevereiro de 2025, a Polícia Federal iniciou a operação “A Grana da Saúde” 🏥, com o objetivo de investigar o desvio de emendas parlamentares para o Hospital Ana Nery, em Santa Cruz do Sul (RS). O esquema envolvia uma rede criminosa que desviava recursos públicos destinados à saúde para fins privados 💸.

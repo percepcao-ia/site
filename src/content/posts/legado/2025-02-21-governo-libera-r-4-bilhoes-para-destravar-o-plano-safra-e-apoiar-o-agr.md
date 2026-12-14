@@ -4,7 +4,7 @@ description: "Em um movimento decisivo para fortalecer o agronegócio brasileiro
 date: 2025-02-21T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Haddad-768x489.jpg
+image: /midia/legado/2025-02/haddad-768x489.jpg
 ---
 
 Em um movimento decisivo para fortalecer o agronegócio brasileiro 🌱, o ministro da Fazenda, Fernando Haddad, anunciou nesta sexta-feira (21) a abertura de um crédito extraordinário de R$ 4 bilhões 💵. Essa ação visa resolver o impasse gerado pela suspensão das linhas de crédito subvencionadas do Plano Safra 2024/2025, essencial para o financiamento da produção agrícola nacional 🚜.

@@ -4,7 +4,7 @@ description: "🛒 A conta do mercado está pesando no bolso? Em janeiro de 2025
 date: 2025-02-11T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_blurred-street-market_1900944-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-blurred-street-market-1900944-768x512.jpg
 ---
 
 🛒 A conta do mercado está pesando no bolso? Em janeiro de 2025, o Índice Nacional de Preços ao Consumidor Amplo (IPCA) apontou uma alta de 0,96% no setor de Alimentos e Bebidas, consolidando cinco meses seguidos de aumentos 📈. Produtos básicos da dieta brasileira sofreram reajustes expressivos: a cenoura 🥕 disparou 36,14%, o tomate 🍅 subiu 20,27%, e o café moído ☕ teve um acréscimo de 8,56%.

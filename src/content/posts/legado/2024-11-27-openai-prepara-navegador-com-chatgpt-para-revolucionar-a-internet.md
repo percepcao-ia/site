@@ -4,7 +4,7 @@ description: "A OpenAI, criadora do ChatGPT, está desenvolvendo um navegador re
 date: 2024-11-27T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-11/SearchGPT.jpg
+image: /midia/legado/2024-11/searchgpt.jpg
 ---
 
 A OpenAI, criadora do ChatGPT, está desenvolvendo um navegador revolucionário que promete integrar inteligência artificial de forma nativa à navegação. Segundo informações divulgadas pelo site The Information, o projeto visa competir diretamente com o Google Chrome, oferecendo uma experiência única e personalizada. A OpenAI já discute parcerias com empresas como Conde Nast e Redfin para explorar o potencial de sua nova tecnologia.

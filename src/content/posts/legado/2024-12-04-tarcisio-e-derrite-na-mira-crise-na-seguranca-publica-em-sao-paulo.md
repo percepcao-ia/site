@@ -4,7 +4,7 @@ description: "O governador de São Paulo, Tarcísio de Freitas, enfrenta um cen�
 date: 2024-12-04T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Imagem_-Werther-Santana_-Estadao-768x432.jpg
+image: /midia/legado/2024-12/imagem-werther-santana-estadao-768x432.jpg
 ---
 
 O governador de São Paulo, Tarcísio de Freitas, enfrenta um cenário de tensão na segurança pública após graves episódios de violência policial, como o caso de um homem jogado de uma ponte por PMs e outro morto por roubar sabão em pó. Apesar da pressão, Tarcísio reafirma o apoio ao secretário Guilherme Derrite e descarta sua exoneração, optando por um ajuste estrutural no sistema em vez de medidas drásticas.

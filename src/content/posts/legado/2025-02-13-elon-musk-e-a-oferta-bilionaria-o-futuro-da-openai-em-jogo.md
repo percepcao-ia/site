@@ -4,7 +4,7 @@ description: "🚀 Elon Musk quer o controle da OpenAI! E ele não está brincan
 date: 2025-02-13T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Openai-1024x575.jpg
+image: /midia/legado/2025-02/openai-1024x575.jpg
 ---
 
 🚀 Elon Musk quer o controle da OpenAI! E ele não está brincando. Recentemente, fez uma oferta de US$ 97,4 bilhões para comprar a organização por trás do ChatGPT e outros sistemas de IA de ponta. Musk, como sempre, está apostando alto, mas com uma condição: que a OpenAI continue sem fins lucrativos. 💰

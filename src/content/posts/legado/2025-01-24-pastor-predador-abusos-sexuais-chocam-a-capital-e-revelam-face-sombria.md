@@ -4,7 +4,7 @@ description: "Em um caso que chocou a comunidade e expôs a face sombria da fé,
 date: 2025-01-24T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Pastor.jpg
+image: /midia/legado/2025-01/pastor.jpg
 ---
 
 Em um caso que chocou a comunidade e expôs a face sombria da fé, um pastor evangélico foi preso em Brasília, acusado de abusar sexualmente de adolescentes dentro da própria igreja. As investigações, iniciadas em novembro de 2024, revelaram um cenário de terror psicológico e manipulação, onde o líder religioso se aproveitava de sua posição de confiança para cometer os crimes.

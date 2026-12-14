@@ -4,7 +4,7 @@ description: "Na manhã desta terça-feira, 15 de abril de 2025, a comunidade da
 date: 2025-04-15T09:06:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/TV-Globo-1.jpg
+image: /midia/legado/2025-04/tv-globo-1.jpg
 ---
 
 Na manhã desta terça-feira, 15 de abril de 2025, a comunidade da Ladeira dos Tabajaras, em Copacabana, foi palco de uma operação policial que resultou na morte de cinco suspeitos e na prisão de 12 pessoas. A ação, conduzida pela Polícia Civil, visava cumprir mandados de prisão relacionados ao assassinato do agente da Coordenadoria de Recursos Especiais (Core), João Pedro Marquini, ocorrido em 30 de março.​

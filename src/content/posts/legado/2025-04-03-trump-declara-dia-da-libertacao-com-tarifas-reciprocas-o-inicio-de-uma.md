@@ -4,7 +4,7 @@ description: "A partir de 5 de abril, uma tarifa base de 10% será imposta sobre
 date: 2025-04-03T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Reuters_Carlos-Barria-768x512.jpg
+image: /midia/legado/2025-04/reuters-carlos-barria-768x512.jpg
 ---
 
 A partir de 5 de abril, uma tarifa base de 10% será imposta sobre quase todas as importações, com taxas adicionais para países com os quais os EUA mantêm déficits comerciais significativos.

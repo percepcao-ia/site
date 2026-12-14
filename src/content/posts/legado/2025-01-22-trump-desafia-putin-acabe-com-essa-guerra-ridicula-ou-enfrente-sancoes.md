@@ -4,7 +4,7 @@ description: "Em uma jogada que aumenta as tensões globais, Donald Trump, presi
 date: 2025-01-22T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/vecteezy_russia-flag-and-ukraine-flag-print-screen-on-wall-crack-for_6668851-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-russia-flag-and-ukraine-flag-print-screen-on-wall-crack-for-6668851-768.jpg
 ---
 
 Em uma jogada que aumenta as tensões globais, Donald Trump, presidente dos Estados Unidos, fez um apelo direto e contundente a Vladimir Putin: encerrar a guerra na Ucrânia imediatamente. Caso contrário, Trump ameaçou impor altas tarifas e sanções à Rússia, impactando sua já fragilizada economia. A declaração, feita nas redes sociais nesta quarta-feira (22/01), vem acompanhada de uma retórica persuasiva. Trump afirmou que sempre teve um bom relacionamento com Putin e que sua intenção não é prejudicar o povo russo, mas enfatizou que a situação só tende a piorar se um acordo não for alcançado.

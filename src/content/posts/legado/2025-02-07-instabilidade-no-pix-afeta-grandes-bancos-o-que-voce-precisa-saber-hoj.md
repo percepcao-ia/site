@@ -4,7 +4,7 @@ description: "Imagine precisar fazer um pagamento urgente e descobrir que o sist
 date: 2025-02-07T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/PIX-1024x665.png
+image: /midia/legado/2025-02/pix-1024x665.png
 ---
 
 Imagine precisar fazer um pagamento urgente e descobrir que o sistema está fora do ar. Foi exatamente o que aconteceu no início da tarde desta sexta-feira, 7 de fevereiro de 2025, quando clientes de diversas instituições financeiras enfrentaram dificuldades ao utilizar o PIX. Relatos nas redes sociais indicaram que bancos como Bradesco, Itaú, Nubank, PicPay, Mercado Pago e Santander apresentaram instabilidade no serviço, gerando preocupação entre os usuários.

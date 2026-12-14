@@ -4,7 +4,7 @@ description: "Já imaginou uma empresa prometer injetar R$ 34 bilhões em um só
 date: 2025-04-08T09:02:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/Mercado-Livre.jpg
+image: /midia/legado/2025-04/mercado-livre.jpg
 ---
 
 Já imaginou uma empresa prometer injetar R$ 34 bilhões em um só país? 😮 Pois é exatamente isso que o Mercado Livre anunciou nesta terça-feira, 8 de abril de 2025. A gigante argentina do e-commerce revelou que vai fazer o maior investimento da sua história no Brasil, seu principal mercado. 🇧🇷 O anúncio foi feito por Fernando Yunes, vice-presidente sênior da empresa, durante um evento com a presença do presidente Luiz Inácio Lula da Silva. A meta? Expandir ainda mais sua operação, gerando 14 mil novos empregos e fortalecendo a infraestrutura em logística, tecnologia e atendimento. 💼🚚

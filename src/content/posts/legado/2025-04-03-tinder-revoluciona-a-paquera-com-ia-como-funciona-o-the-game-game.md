@@ -4,7 +4,7 @@ description: "💘 Você já imaginou treinar suas habilidades de conquista sem 
 date: 2025-04-03T09:02:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/vecteezy_kyiv-ukraine-february-23-2024-tinder-logo-of-famous_47640782-768x512.jpg
+image: /midia/legado/2025-04/vecteezy-kyiv-ukraine-february-23-2024-tinder-logo-of-famous-47640782-768x512.jpg
 ---
 
 💘 Você já imaginou treinar suas habilidades de conquista sem medo de errar? O Tinder acaba de lançar o “The Game Game”, um jogo interativo que simula flertes em cenários inspirados em comédias românticas 🎬, tudo com a ajuda de bots baseados na IA GPT-4o da OpenAI 🤖.

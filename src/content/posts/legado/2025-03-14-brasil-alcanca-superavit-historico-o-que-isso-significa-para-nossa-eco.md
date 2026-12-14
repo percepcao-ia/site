@@ -4,7 +4,7 @@ description: "Você já parou para pensar como as finanças de um país podem im
 date: 2025-03-14T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_cassilandia-mato-grosso-do-sul-brazil-2021-new-two_3751629-768x512.jpg
+image: /midia/legado/2025-03/vecteezy-cassilandia-mato-grosso-do-sul-brazil-2021-new-two-3751629-768x512.jpg
 ---
 
 Você já parou para pensar como as finanças de um país podem impactar diretamente a vida de seus cidadãos? 🤔💰 Em janeiro de 2025, o Brasil surpreendeu ao registrar um superávit primário de R$ 104,1 bilhões, equivalente a 10,83% do PIB. 📊💵 Este resultado não apenas superou as expectativas, mas também estabeleceu um recorde histórico para qualquer mês desde o início da série em 2002. 🏆📈

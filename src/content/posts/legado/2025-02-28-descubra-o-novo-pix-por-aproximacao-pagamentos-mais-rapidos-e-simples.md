@@ -4,7 +4,7 @@ description: "Já pensou em pagar suas compras apenas encostando o celular 📱 
 date: 2025-02-28T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_woman-paying-bill-through-smartphone-using-nfc-technology-in_7310965-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-woman-paying-bill-through-smartphone-using-nfc-technology-in-7310965-76.jpg
 ---
 
 Já pensou em pagar suas compras apenas encostando o celular 📱 na maquininha 💳, sem a necessidade de senhas ou QR Codes? Essa comodidade agora é realidade com o Pix por Aproximação 🚀, lançado oficialmente hoje, 28 de fevereiro de 2025. Desenvolvido pelo Banco Central 🇧🇷, essa funcionalidade visa tornar as transações financeiras mais ágeis e práticas para os brasileiros.

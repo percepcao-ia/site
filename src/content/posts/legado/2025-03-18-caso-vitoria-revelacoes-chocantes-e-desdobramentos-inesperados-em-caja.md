@@ -4,7 +4,7 @@ description: "A comunidade de Cajamar, na Grande São Paulo, foi profundamente a
 date: 2025-03-18T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Capricho.jpg
+image: /midia/legado/2025-03/capricho.jpg
 ---
 
 A comunidade de Cajamar, na Grande São Paulo, foi profundamente abalada pela perda de Vitória Regina de Sousa, uma jovem de 17 anos cheia de sonhos e planos para o futuro. No dia 26 de fevereiro de 2025, após encerrar seu expediente em um shopping, Vitória embarcou em um ônibus rumo à sua residência, mas nunca chegou ao destino. Mensagens enviadas a uma amiga durante o trajeto revelaram sua apreensão ao notar a presença de indivíduos suspeitos no coletivo. Infelizmente, seu corpo foi encontrado em 5 de março, em uma área de mata, nu e com a cabeça raspada, sinais da crueldade a que foi submetida.

@@ -4,7 +4,7 @@ description: "Em um cenário onde a autonomia universitária e a liberdade acad�
 date: 2025-04-15T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-15_04_2025-15_14_56-768x512.png
+image: /midia/legado/2025-04/chatgpt-image-15-04-2025-15-14-56-768x512.png
 ---
 
 Em um cenário onde a autonomia universitária e a liberdade acadêmica estão em jogo 🎓, a Universidade de Harvard tomou uma decisão histórica: manter suas políticas de diversidade, equidade e inclusão (DEI) 🌈, mesmo sob intensa pressão do governo Trump 🇺🇸. A recusa em atender às exigências resultou na suspensão de US$ 2,2 bilhões 💸 em subsídios federais e US$ 60 milhões em contratos, colocando em risco até US$ 9 bilhões em financiamentos 📉.

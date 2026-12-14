@@ -4,7 +4,7 @@ description: "Se você achava que Cristiano Ronaldo só brilhava nos campos, pre
 date: 2025-03-26T09:03:00-03:00
 category: Games
 legacy: true
-image: /midia/legado/2025-03/Cristiano-1024x600.jpg
+image: /midia/legado/2025-03/cristiano-1024x600.jpg
 ---
 
 Se você achava que Cristiano Ronaldo só brilhava nos campos, prepare-se para vê-lo em um novo desafio! ⚽🔥 O astro do futebol agora será um personagem jogável em Fatal Fury: City of the Wolves, um dos games de luta mais aguardados do ano.

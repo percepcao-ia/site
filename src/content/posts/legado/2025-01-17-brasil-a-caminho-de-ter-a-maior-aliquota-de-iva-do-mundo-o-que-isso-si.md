@@ -4,7 +4,7 @@ description: "Em 16 de janeiro de 2025, o presidente Luiz Inácio Lula da Silva 
 date: 2025-01-17T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Reforma.jpg
+image: /midia/legado/2025-01/reforma.jpg
 ---
 
 Em 16 de janeiro de 2025, o presidente Luiz Inácio Lula da Silva sancionou a primeira lei de regulamentação da reforma tributária, estabelecendo um Imposto sobre Valor Agregado (IVA) com alíquota estimada em 28%. Essa taxa coloca o Brasil à frente da Hungria, que atualmente possui a maior alíquota de IVA do mundo, fixada em 27%.

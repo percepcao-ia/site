@@ -4,7 +4,7 @@ description: "O desaparecimento da jornalista britânica Charlotte Alice Peet, d
 date: 2025-02-19T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Turista-1024x656.png
+image: /midia/legado/2025-02/turista-1024x656.png
 ---
 
 O desaparecimento da jornalista britânica Charlotte Alice Peet, de 32 anos, no Brasil, tem gerado grande comoção e mobilização internacional. Charlotte, uma profissional experiente e fluente em português, já contribuiu como freelancer para veículos de destaque como Al Jazeera, The Times e The Independent. Após residir no Rio de Janeiro durante quase dois anos, retornou a Londres no final de 2023 a pedido da família. Em novembro de 2024, decidiu voltar ao Brasil, demonstrando seu carinho pelo país e dedicação à profissão.

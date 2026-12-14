@@ -4,7 +4,7 @@ description: "Após 15 meses de intensos confrontos, Israel e Hamas chegaram a u
 date: 2025-01-15T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/vecteezy_tension-escalate-between-israel-and-gaza-strip_31085193-1024x574.jpg
+image: /midia/legado/2025-01/vecteezy-tension-escalate-between-israel-and-gaza-strip-31085193-1024x574.jpg
 ---
 
 Após 15 meses de intensos confrontos, Israel e Hamas chegaram a um acordo de cessar-fogo na Faixa de Gaza, mediado por Catar, Egito e Estados Unidos. O pacto, anunciado em 15 de janeiro de 2025, prevê uma trégua inicial de seis semanas e a libertação de 33 reféns israelenses em troca de cerca de mil prisioneiros palestinos detidos por Israel.

@@ -4,7 +4,7 @@ description: "🌎 Imagine o Brasil, uma potência agrícola 🌾, enfrentando d
 date: 2025-03-06T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_a-harvester-works-across-golden-fields-capturing-the_53410724-768x512.jpeg
+image: /midia/legado/2025-03/vecteezy-a-harvester-works-across-golden-fields-capturing-the-53410724-768x512.jpeg
 ---
 
 🌎 Imagine o Brasil, uma potência agrícola 🌾, enfrentando desafios no comércio internacional devido a barreiras impostas pelos Estados Unidos, sob a liderança de Donald Trump. Em resposta a essas medidas protecionistas, o governo brasileiro está considerando a edição de uma Medida Provisória (MP) que autoriza a Câmara de Comércio Exterior (Camex) a adotar medidas como o aumento de tarifas e a suspensão de patentes de países que imponham restrições aos produtos brasileiros. Essa iniciativa surge como uma alternativa ao Projeto de Lei 2088/2023, atualmente em tramitação no Senado.

@@ -4,7 +4,7 @@ description: "O Mercosul e a União Europeia (UE) acabam de anunciar, em 6 de de
 date: 2024-12-06T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Mercosul.jpg
+image: /midia/legado/2024-12/mercosul.jpg
 ---
 
 O Mercosul e a União Europeia (UE) acabam de anunciar, em 6 de dezembro de 2024, um acordo histórico de livre comércio. Após 25 anos de negociações, líderes de ambos os blocos oficializaram o compromisso durante a cúpula do Mercosul, em Montevidéu, Uruguai. Este acordo promete criar uma das maiores alianças comerciais globais, conectando mais de 700 milhões de consumidores e gerando um PIB conjunto de cerca de US$ 22 trilhões.

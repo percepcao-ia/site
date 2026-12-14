@@ -4,7 +4,7 @@ description: "O PS5 Pro chegou ao mercado em 8 de novembro de 2024, trazendo uma
 date: 2024-11-13T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/PS5-768x402.jpg
+image: /midia/legado/2024-11/ps5-768x402.jpg
 ---
 
 O PS5 Pro chegou ao mercado em 8 de novembro de 2024, trazendo uma tecnologia de ponta e o suporte a ray tracing, melhorando imersão gráfica e performance. Mas o alto preço tem dificultado a vida dos cambistas. Em revendas online, especialmente no Reino Unido e Japão, o console tem aparecido com desconto, refletindo o baixo interesse no preço elevado do modelo. No eBay, o PS5 Pro, que custa cerca de £700, pode ser encontrado até por £510, enquanto no Japão é vendido com um pequeno acréscimo, que ainda não gera altos lucros para cambistas.

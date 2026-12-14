@@ -4,7 +4,7 @@ description: "Em um movimento estratégico para reforçar a governabilidade e a 
 date: 2025-02-28T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/RICARDO-STUCKERT-768x485.jpg
+image: /midia/legado/2025-02/ricardo-stuckert-768x485.jpg
 ---
 
 Em um movimento estratégico para reforçar a governabilidade e a eficiência administrativa, o presidente Luiz Inácio Lula da Silva anunciou, em 28 de fevereiro de 2025, mudanças significativas em seu gabinete ministerial. 🌐 Gleisi Hoffmann, atual presidente do Partido dos Trabalhadores (PT) e deputada federal pelo Paraná, foi convidada para assumir a Secretaria de Relações Institucionais (SRI) da Presidência da República. 🏛 Com vasta experiência política, incluindo a chefia da Casa Civil durante o governo de Dilma Rousseff, Gleisi é reconhecida por sua habilidade em articulações e negociações políticas. 📜 Sua posse está agendada para o dia 10 de março de 2025. ✨

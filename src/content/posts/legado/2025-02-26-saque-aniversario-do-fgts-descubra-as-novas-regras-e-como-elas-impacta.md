@@ -4,7 +4,7 @@ description: "Você sabia que pode sacar parte do seu FGTS todos os anos 🎂�
 date: 2025-02-26T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/FGTS.jpg
+image: /midia/legado/2025-02/fgts.jpg
 ---
 
 Você sabia que pode sacar parte do seu FGTS todos os anos 🎂💰, sem precisar ser demitido? Essa é a essência do saque-aniversário, uma opção que permite ao trabalhador retirar uma parcela do saldo do Fundo de Garantia do Tempo de Serviço no mês de seu aniversário. Agora, uma mudança temporária nas regras promete beneficiar milhões de brasileiros!

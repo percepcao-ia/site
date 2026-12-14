@@ -4,7 +4,7 @@ description: "A Faixa de Gaza já foi dominada por diferentes impérios e civili
 date: 2025-02-05T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Gaza-768x395.jpg
+image: /midia/legado/2025-02/gaza-768x395.jpg
 ---
 
 A Faixa de Gaza já foi dominada por diferentes impérios e civilizações ao longo dos séculos. De base egípcia a cidade dos filisteus, foi também parte do Império Otomano até o início do século XX. Com o fim da Segunda Guerra Mundial e a criação do Estado de Israel em 1948, milhares de palestinos fugiram ou foram expulsos da região, resultando em um fluxo intenso de refugiados e décadas de disputas territoriais.

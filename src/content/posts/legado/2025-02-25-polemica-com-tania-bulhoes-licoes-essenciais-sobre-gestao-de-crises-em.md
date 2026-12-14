@@ -4,7 +4,7 @@ description: "Em janeiro de 2025, a influenciadora Izadora Palmeira compartilhou
 date: 2025-02-25T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Tania-1024x595.png
+image: /midia/legado/2025-02/tania-1024x595.png
 ---
 
 Em janeiro de 2025, a influenciadora Izadora Palmeira compartilhou no TikTok uma experiência surpreendente 📱😲: ao tomar um café de R$ 5 na Tailândia ☕🇹🇭, foi servida em uma xícara idêntica à que possuía da coleção “Marquesa” da marca de luxo brasileira Tania Bulhões, adquirida por R$ 210. 💰 O vídeo rapidamente viralizou 🎥🔥, levando outros consumidores a relatarem casos semelhantes, encontrando produtos da marca a preços significativamente menores em plataformas como Shein, Shopee e Aliexpress. 🛒📉

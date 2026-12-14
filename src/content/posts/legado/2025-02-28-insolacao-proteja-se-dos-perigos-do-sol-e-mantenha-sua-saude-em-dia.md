@@ -4,7 +4,7 @@ description: "Aproveitar dias ensolarados é uma delícia, seja na praia, piscin
 date: 2025-02-28T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_crowd-on-beach_12653041-1024x685.jpg
+image: /midia/legado/2025-02/vecteezy-crowd-on-beach-12653041-1024x685.jpg
 ---
 
 Aproveitar dias ensolarados é uma delícia, seja na praia, piscina ou durante o carnaval. 🎉 No entanto, a exposição excessiva ao sol pode levar à insolação, uma condição perigosa que requer atenção imediata. A insolação ocorre quando o corpo é exposto ao calor intenso por períodos prolongados, fazendo com que a temperatura corporal ultrapasse os 40°C. Isso compromete o mecanismo de transpiração, impedindo o corpo de se resfriar adequadamente. Os primeiros sinais incluem dor de cabeça, tontura, náusea e pele quente e seca. Se não houver intervenção, os sintomas podem se agravar para confusão mental, convulsões e até perda de consciência. 😓

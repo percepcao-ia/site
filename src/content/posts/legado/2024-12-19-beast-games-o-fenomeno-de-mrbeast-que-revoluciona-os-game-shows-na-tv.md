@@ -4,7 +4,7 @@ description: "Prepare-se para uma experiência inédita na televisão: “Beast 
 date: 2024-12-19T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/Mr-Best-1024x640.jpg
+image: /midia/legado/2024-12/mr-best-1024x640.jpg
 ---
 
 Prepare-se para uma experiência inédita na televisão: “Beast Games”, o novo game show de MrBeast, já está disponível na Amazon Prime Video. Com 1.000 participantes competindo pelo maior prêmio em dinheiro da história da TV — US$ 5 milhões —, o programa promete desafios emocionantes e recompensas surpreendentes, como Lamborghinis e até uma ilha particular.

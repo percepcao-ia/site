@@ -4,7 +4,7 @@ description: "No domingo, 16 de março de 2025, a icônica praia de Copacabana �
 date: 2025-03-17T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Betinho-Casas-Novas_Globo.png
+image: /midia/legado/2025-03/betinho-casas-novas-globo.png
 ---
 
 No domingo, 16 de março de 2025, a icônica praia de Copacabana 🏝️, no Rio de Janeiro 🇧🇷, foi cenário de uma manifestação organizada por apoiadores do ex-presidente Jair Bolsonaro. O evento tinha como principais pautas a defesa da anistia para os envolvidos nos acontecimentos de 8 de janeiro de 2023 e o apoio ao próprio Bolsonaro, que enfrenta acusações de tentativa de golpe após sua derrota nas eleições de 2022 ⚖️.

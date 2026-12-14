@@ -4,7 +4,7 @@ description: "Desde o dia 15 de abril de 2025, o Instagram iniciou testes no Bra
 date: 2025-04-15T09:05:00-03:00
 category: Tecnologia
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-15_04_2025-15_31_44-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-15-04-2025-15-31-44-1024x683.png
 ---
 
 Desde o dia 15 de abril de 2025, o Instagram iniciou testes no Brasil com uma funcionalidade que permite aos usuários compartilhar sua localização exata com seguidores selecionados.

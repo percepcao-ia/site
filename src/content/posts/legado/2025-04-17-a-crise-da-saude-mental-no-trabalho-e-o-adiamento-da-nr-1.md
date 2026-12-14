@@ -4,7 +4,7 @@ description: "Em 2024, o Brasil registrou um aumento alarmante de 68% nos afasta
 date: 2025-04-17T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-17_04_2025-14_42_08-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-17-04-2025-14-42-08-1024x683.png
 ---
 
 Em 2024, o Brasil registrou um aumento alarmante de 68% nos afastamentos do trabalho por transtornos mentais, totalizando 472.328 casos, segundo dados do Ministério da Previdência Social. Esse número representa o maior índice em 10 anos e reflete a crescente pressão no ambiente de trabalho, exacerbada pela pandemia e pelas mudanças no mercado de trabalho. Ansiedade, depressão e estresse grave lideraram as causas dos afastamentos, afetando principalmente mulheres, que representam 64% dos casos registrados.

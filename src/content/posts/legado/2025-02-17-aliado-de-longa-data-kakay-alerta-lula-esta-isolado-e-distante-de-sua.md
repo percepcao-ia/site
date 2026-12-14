@@ -4,7 +4,7 @@ description: "O advogado Antônio Carlos de Almeida Castro, popularmente conheci
 date: 2025-02-17T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Kakay-768x393.png
+image: /midia/legado/2025-02/kakay-768x393.png
 ---
 
 O advogado Antônio Carlos de Almeida Castro, popularmente conhecido como Kakay, trouxe à tona uma reflexão profunda sobre o atual cenário político brasileiro e a atuação do presidente Luiz Inácio Lula da Silva. Em um texto direcionado a grupos políticos e aliados do governo, Kakay expressou que o Lula deste terceiro mandato difere daquele líder carismático e acessível dos períodos anteriores. Ele aponta que o presidente está “isolado” e “capturado”, sugerindo uma desconexão com a base política que sempre o sustentou.

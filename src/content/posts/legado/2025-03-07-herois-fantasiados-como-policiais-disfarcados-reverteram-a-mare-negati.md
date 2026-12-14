@@ -4,7 +4,7 @@ description: "O Carnaval de São Paulo 🎉 sempre foi sinônimo de alegria, mú
 date: 2025-03-07T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/SSP-SP-768x432.jpg
+image: /midia/legado/2025-03/ssp-sp-768x432.jpg
 ---
 
 O Carnaval de São Paulo 🎉 sempre foi sinônimo de alegria, música e festa, mas também um período crítico para a segurança pública. Neste ano, a Polícia Civil inovou ao infiltrar agentes fantasiados nos blocos para combater furtos e roubos de celulares 📱. A estratégia, que uniu criatividade e inteligência, resultou na prisão de diversos criminosos que tentavam se aproveitar da multidão para agir.

@@ -4,7 +4,7 @@ description: "Na madrugada desta sexta-feira, 24 de janeiro de 2025, o Rio de Ja
 date: 2025-01-24T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Penha-768x431.jpg
+image: /midia/legado/2025-01/penha-768x431.jpg
 ---
 
 Na madrugada desta sexta-feira, 24 de janeiro de 2025, o Rio de Janeiro despertou com uma das maiores operações policiais já vistas na Zona Norte. Com o objetivo de combater o crime organizado e reduzir os alarmantes índices de roubo de veículos e cargas na região metropolitana, cerca de 500 agentes foram mobilizados nos complexos do Alemão e da Penha. A grandiosidade da ação e seus desdobramentos imediatos chamam a atenção para a complexa realidade da segurança pública na cidade.

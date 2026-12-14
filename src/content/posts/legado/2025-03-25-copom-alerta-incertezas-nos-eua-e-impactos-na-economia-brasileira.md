@@ -4,7 +4,7 @@ description: "📅 Na ata divulgada em 25 de março de 2025, o Comitê de Polít
 date: 2025-03-25T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_usa-america-stock-market-new-york-stock-exchange-analysis_4951342-768x513.jpg
+image: /midia/legado/2025-03/vecteezy-usa-america-stock-market-new-york-stock-exchange-analysis-4951342-768x5.jpg
 ---
 
 📅 Na ata divulgada em 25 de março de 2025, o Comitê de Política Monetária (Copom) do Banco Central ressaltou as crescentes preocupações com as incertezas econômicas originadas dos Estados Unidos 🇺🇸. Essas incertezas, especialmente relacionadas às políticas comerciais e tarifárias 💼, começam a impactar negativamente as expectativas globais 🌍, afetando a inflação 📈 e a formação de preços em mercados emergentes como o Brasil 🇧🇷.

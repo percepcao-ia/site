@@ -4,7 +4,7 @@ description: "Nesta quarta-feira, 22 de janeiro de 2025, o dólar registrou uma 
 date: 2025-01-22T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_us-dollar-banknotes-money-on-chart-graph-paper-financial_2885371-1024x683.jpg
+image: /midia/legado/2025-01/vecteezy-us-dollar-banknotes-money-on-chart-graph-paper-financial-2885371-1024x6.jpg
 ---
 
 Nesta quarta-feira, 22 de janeiro de 2025, o dólar registrou uma queda significativa, atingindo R$ 5,91, menor valor desde dezembro de 2024.

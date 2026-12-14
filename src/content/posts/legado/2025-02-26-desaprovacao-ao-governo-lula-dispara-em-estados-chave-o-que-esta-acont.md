@@ -4,7 +4,7 @@ description: "A insatisfação com o governo Lula está em alta! 📊 Uma pesqui
 date: 2025-02-26T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Marcelo-Camargo_Agencia-Brasil-768x460.jpg
+image: /midia/legado/2025-02/marcelo-camargo-agencia-brasil-768x460.jpg
 ---
 
 A insatisfação com o governo Lula está em alta! 📊 Uma pesquisa da Genial/Quaest, realizada entre os dias 19 e 23 de fevereiro, revelou que a desaprovação ao governo subiu expressivamente em estados importantes. Na Bahia, o índice aumentou em 19 pontos percentuais desde dezembro, enquanto em Pernambuco o crescimento foi de 16 pontos. 📈

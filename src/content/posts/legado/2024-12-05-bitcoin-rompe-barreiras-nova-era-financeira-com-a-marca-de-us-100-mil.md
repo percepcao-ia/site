@@ -4,7 +4,7 @@ description: "O bitcoin alcançou, em 5 de dezembro de 2024, um marco histórico
 date: 2024-12-05T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-05-11.29.15-A-high-quality-visually-engaging-16_9-image-showcasing-the-historic-rise-of-Bitcoin-as-it-surpasses-100000.-The-scene-includes-a-glowing-Bitcoin-lo-768x439.webp
+image: /midia/legado/2024-12/dalle-2024-12-05-11-29-15-a-high-quality-visually-engaging-16-9-image-showcasing.webp
 ---
 
 O bitcoin alcançou, em 5 de dezembro de 2024, um marco histórico ao ultrapassar os US$ 100 mil, atingindo o pico de US$ 103.619. O movimento foi impulsionado pela nomeação de Paul Atkins como líder da SEC pelo presidente eleito Donald Trump, criando um cenário favorável para a consolidação das criptomoedas no mainstream financeiro. A escolha de Atkins, conhecido por sua expertise em ativos digitais, simboliza uma mudança regulatória que pode beneficiar enormemente o setor.

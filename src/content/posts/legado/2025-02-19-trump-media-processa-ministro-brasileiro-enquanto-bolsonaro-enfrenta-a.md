@@ -4,7 +4,7 @@ description: "🌎 Em um cenário internacional de crescente tensão política, 
 date: 2025-02-19T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Moraes-768x459.jpg
+image: /midia/legado/2025-02/moraes-768x459.jpg
 ---
 
 🌎 Em um cenário internacional de crescente tensão política, o Trump Media & Technology Group, liderado pelo atual presidente dos EUA 🇺🇸 Donald Trump, moveu uma ação judicial contra o ministro do Supremo Tribunal Federal (STF) do Brasil 🇧🇷, Alexandre de Moraes. ⚖️ A ação, protocolada no Tribunal Federal dos EUA na Flórida, alega que Moraes estaria promovendo censura ilegal sobre discursos políticos de figuras alinhadas à direita, afetando diretamente plataformas como a Rumble 📲, coautora do processo.

@@ -4,7 +4,7 @@ description: "Elon Musk, o visionário por trás de Tesla, SpaceX, Neuralink e o
 date: 2024-12-12T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/Elon-Musk.jpg
+image: /midia/legado/2024-12/elon-musk.jpg
 ---
 
 Elon Musk, o visionário por trás de Tesla, SpaceX, Neuralink e outras gigantes, tornou-se a primeira pessoa na história a atingir um patrimônio líquido de impressionantes US$ 400 bilhões, segundo a Bloomberg (12/12/2024). Este marco histórico foi impulsionado por uma valorização da SpaceX para US$ 350 bilhões, em um acordo recente de ações privilegiadas. Além disso, as ações da Tesla dispararam 65% após as eleições dos EUA, refletindo a crença de investidores de que a aliança de Musk com o governo Trump trará desregulamentações favoráveis ao setor.

@@ -4,7 +4,7 @@ description: "💡 Imagine acessar um empréstimo com juros reduzidos, utilizand
 date: 2025-03-21T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_ternopil-ukraine-july-7-2023-brazilian-work-permit_46535956-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-ternopil-ukraine-july-7-2023-brazilian-work-permit-46535956-1024x683.jpg
 ---
 
 💡 Imagine acessar um empréstimo com juros reduzidos, utilizando seu FGTS como garantia e com descontos direto na folha de pagamento! 💰📉 Essa é a nova realidade para trabalhadores CLT a partir de hoje, 21 de março de 2025, com a nova iniciativa do governo federal.

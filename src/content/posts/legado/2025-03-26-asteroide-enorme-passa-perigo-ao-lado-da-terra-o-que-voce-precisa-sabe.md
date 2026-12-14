@@ -4,7 +4,7 @@ description: "🌍 Em 26 de março de 2025, a Terra será agraciada com uma visi
 date: 2025-03-26T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_ai-generated-an-asteroid-is-near-the-earth-in-an-artist-s_37228526-1024x568.jpg
+image: /midia/legado/2025-03/vecteezy-ai-generated-an-asteroid-is-near-the-earth-in-an-artist-s-37228526-1024.jpg
 ---
 
 🌍 Em 26 de março de 2025, a Terra será agraciada com uma visita especial do asteroide 2014 TN17, que passará a cerca de 5,1 milhões de quilômetros de distância, o que equivale a 13 vezes a distância entre a Terra e a Lua. 🚀 A NASA classifica esse objeto como “potencialmente perigoso” devido ao seu tamanho impressionante, que varia entre 130 e 290 metros de diâmetro, o que o coloca na categoria dos asteroides que exigem monitoramento constante. No entanto, apesar de sua proximidade, o 2014 TN17 não representa perigo imediato para o nosso planeta.

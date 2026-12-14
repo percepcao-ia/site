@@ -4,7 +4,7 @@ description: "A gigante da tecnologia Meta, controladora do Facebook, Instagram 
 date: 2025-02-10T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_meta-logo-on-smartphone-screen-with-hand-hold-and-facebook_4725579-1024x623.jpg
+image: /midia/legado/2025-02/vecteezy-meta-logo-on-smartphone-screen-with-hand-hold-and-facebook-4725579-1024.jpg
 ---
 
 A gigante da tecnologia Meta, controladora do Facebook, Instagram e WhatsApp, iniciou nesta segunda-feira, 10 de fevereiro de 2025, uma onda de demissões que afeta cerca de 3.600 funcionários em diversos países. Essas dispensas, correspondendo a aproximadamente 5% da força de trabalho global da empresa, foram direcionadas a colaboradores avaliados com desempenho inferior. A decisão, antecipada por um memorando interno da vice-presidente de recursos humanos, Janelle Gale, visa otimizar a eficiência operacional e fortalecer a posição financeira da Meta em um cenário de investimentos significativos em infraestrutura de inteligência artificial.

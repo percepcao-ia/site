@@ -4,7 +4,7 @@ description: "Em um momento em que o cenário internacional se mostra cada vez m
 date: 2025-04-08T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/Marcelo-Camargo-Agencia-Brasil.jpg
+image: /midia/legado/2025-04/marcelo-camargo-agencia-brasil.jpg
 ---
 
 Em um momento em que o cenário internacional se mostra cada vez mais instável, o presidente Luiz Inácio Lula da Silva criticou duramente, nesta segunda-feira (08/04/2025), as políticas econômicas do presidente dos EUA, Donald Trump 🇺🇸. Durante evento do setor da construção civil em São Paulo 🏗️, Lula disse que acredita que o plano de Trump “não vai dar certo” e classificou as recentes ações do norte-americano como um “cavalo de pau” na economia global 🌐.

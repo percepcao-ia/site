@@ -4,7 +4,7 @@ description: "Em um episódio que abalou as estruturas do Partido dos Trabalhado
 date: 2025-01-10T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/PT-768x431.jpg
+image: /midia/legado/2025-01/pt-768x431.jpg
 ---
 
 Em um episódio que abalou as estruturas do Partido dos Trabalhadores (PT), o vice-presidente nacional e prefeito de Maricá, Washington Quaquá, recebeu a família de Domingos e Chiquinho Brazão, acusados de serem os mandantes do assassinato da vereadora Marielle Franco e do motorista Anderson Gomes. Quaquá não apenas se encontrou com os familiares, mas também expressou publicamente sua crença na inocência dos irmãos, afirmando: “Li todo o processo e não há sequer uma prova contra eles!”

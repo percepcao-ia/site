@@ -4,7 +4,7 @@ description: "A defesa do ex-presidente Jair Bolsonaro adotou uma postura firme 
 date: 2025-03-07T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Reuters.jpg
+image: /midia/legado/2025-03/reuters.jpg
 ---
 
 A defesa do ex-presidente Jair Bolsonaro adotou uma postura firme 💪 ao solicitar que o Supremo Tribunal Federal (STF) transfira o julgamento da denúncia de tentativa de golpe de Estado para o plenário completo 🏛️, composto pelos 11 ministros, em vez de mantê-lo na Primeira Turma, que conta com cinco membros.

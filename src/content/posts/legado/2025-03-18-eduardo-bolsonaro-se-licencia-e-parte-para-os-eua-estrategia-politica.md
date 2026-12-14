@@ -4,7 +4,7 @@ description: "Em um cenário político já turbulento, a decisão do deputado fe
 date: 2025-03-18T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Rodrigues-Pozzebom-Agencia-Brasil-768x460.jpg
+image: /midia/legado/2025-03/rodrigues-pozzebom-agencia-brasil-768x460.jpg
 ---
 
 Em um cenário político já turbulento, a decisão do deputado federal Eduardo Bolsonaro (PL-SP) 🇧🇷 de se licenciar do mandato e estabelecer residência nos Estados Unidos 🇺🇸 adiciona uma nova camada de complexidade à política brasileira. Anunciada nesta terça-feira (18), a medida pegou de surpresa não apenas seus eleitores, mas também lideranças do PL na Câmara 🏛️.

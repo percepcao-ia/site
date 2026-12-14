@@ -4,7 +4,7 @@ description: "Imagine possuir uma coleção de carros de luxo avaliada em milhõ
 date: 2025-02-07T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Neymar-1024x445.png
+image: /midia/legado/2025-02/neymar-1024x445.png
 ---
 
 Imagine possuir uma coleção de carros de luxo avaliada em milhões, mas ser impedido de trazê-los para casa. Essa é a situação que Neymar enfrenta ao retornar ao Santos após dois anos na Arábia Saudita. Durante sua estadia no Al-Hilal, o craque acumulou veículos exclusivos como Bentley Continental GT, Aston Martin DBX, Lamborghini Huracán STO e Mercedes G Wagon. No entanto, devido à legislação brasileira que proíbe a importação de veículos usados, exceto os de coleção, Neymar não poderá trazer esses supercarros para o Brasil.

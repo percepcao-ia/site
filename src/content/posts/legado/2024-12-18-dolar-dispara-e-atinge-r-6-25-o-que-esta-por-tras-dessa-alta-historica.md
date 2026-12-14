@@ -4,7 +4,7 @@ description: "Nesta quarta-feira, 18 de dezembro de 2024, o dólar alcançou o p
 date: 2024-12-18T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_closeup-of-business-woman-hands-proposing-money-us-dollar_2910273-1024x683.jpg
+image: /midia/legado/2024-12/vecteezy-closeup-of-business-woman-hands-proposing-money-us-dollar-2910273-1024x.jpg
 ---
 
 Nesta quarta-feira, 18 de dezembro de 2024, o dólar alcançou o patamar recorde de R$ 6,25, refletindo a apreensão dos investidores com o pacote fiscal brasileiro e a aguardada decisão de juros nos Estados Unidos. No cenário doméstico, a Câmara dos Deputados aprovou parte das medidas de corte de gastos propostas pelo governo, incluindo restrições à ampliação de benefícios tributários em períodos de déficit primário. Entretanto, o mercado permanece cético quanto à eficácia dessas ações para conter o crescimento da dívida pública a longo prazo.

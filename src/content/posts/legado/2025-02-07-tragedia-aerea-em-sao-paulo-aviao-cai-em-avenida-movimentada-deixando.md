@@ -4,7 +4,7 @@ description: "Na manhã desta sexta-feira, 7 de fevereiro de 2025, São Paulo fo
 date: 2025-02-07T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Queda-de-Aviao-768x429.png
+image: /midia/legado/2025-02/queda-de-aviao-768x429.png
 ---
 
 Na manhã desta sexta-feira, 7 de fevereiro de 2025, São Paulo foi palco de um acidente aéreo que chocou a cidade. Um avião de pequeno porte, modelo King Air F90, decolou do Aeroporto Campo de Marte com destino a Porto Alegre, mas, minutos após a decolagem, perdeu contato com a torre de controle. Às 7h20, a aeronave caiu na Avenida Marquês de São Vicente, na Barra Funda, Zona Oeste da capital paulista, colidindo com um ônibus e causando uma explosão que resultou em uma intensa cortina de fumaça negra.

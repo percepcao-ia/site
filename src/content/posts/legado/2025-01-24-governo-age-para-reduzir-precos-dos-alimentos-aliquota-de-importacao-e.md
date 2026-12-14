@@ -4,7 +4,7 @@ description: "Você sabia que o governo está tomando medidas para aliviar o pes
 date: 2025-01-24T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_focus-of-green-up-arrow-in-bright-side-and-red-down-arrow-in_6932778-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-focus-of-green-up-arrow-in-bright-side-and-red-down-arrow-in-6932778-76.jpg
 ---
 
 Você sabia que o governo está tomando medidas para aliviar o peso do seu bolso na hora de fazer compras? Nesta sexta-feira, 24 de janeiro de 2025, o ministro da Casa Civil, Rui Costa, anunciou que o governo federal está avaliando a redução das alíquotas de importação para alimentos que estão mais caros no Brasil do que no mercado internacional. A ideia é simples: se um produto custa menos lá fora, diminuir os impostos de importação pode equilibrar os preços aqui dentro, tornando sua feira mais acessível.

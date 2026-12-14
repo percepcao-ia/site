@@ -4,7 +4,7 @@ description: "No universo do entretenimento brasileiro, uma denúncia trouxe à 
 date: 2025-03-27T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Otavio-1024x582.png
+image: /midia/legado/2025-03/otavio-1024x582.png
 ---
 
 No universo do entretenimento brasileiro, uma denúncia trouxe à tona discussões sobre comportamento e ética nos bastidores televisivos.

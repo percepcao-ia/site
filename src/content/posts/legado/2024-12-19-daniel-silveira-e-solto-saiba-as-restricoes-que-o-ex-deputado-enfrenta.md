@@ -4,7 +4,7 @@ description: "O ex-deputado federal Daniel Silveira, conhecido por suas polêmic
 date: 2024-12-19T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Foto_Facebook-Daniel-Silveira.jpg
+image: /midia/legado/2024-12/foto-facebook-daniel-silveira.jpg
 ---
 
 O ex-deputado federal Daniel Silveira, conhecido por suas polêmicas declarações, obteve liberdade condicional nesta sexta-feira, 20 de dezembro de 2024, após decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Condenado a 8 anos e 9 meses por ameaças ao Estado Democrático de Direito, Silveira cumpriu um terço da pena e apresentou bom comportamento carcerário, fatores que contribuíram para a concessão do benefício.

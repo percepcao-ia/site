@@ -4,7 +4,7 @@ description: "No coração pulsante do Rio de Janeiro, onde histórias e moderni
 date: 2025-03-20T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Rio-1-768x398.jpg
+image: /midia/legado/2025-03/rio-1-768x398.jpg
 ---
 
 No coração pulsante do Rio de Janeiro, onde histórias e modernidade se entrelaçam, uma tragédia abalou a cidade nesta quinta-feira, 20 de março de 2025. Um casarão de três andares, localizado na esquina das ruas Senador Pompeu e Visconde da Gávea, desabou inesperadamente, ceifando a vida de um homem que estava dentro de seu veículo, atingido pelos escombros. Outros dois carros foram danificados, e postes de iluminação foram derrubados, evidenciando a gravidade do incidente. 🚨

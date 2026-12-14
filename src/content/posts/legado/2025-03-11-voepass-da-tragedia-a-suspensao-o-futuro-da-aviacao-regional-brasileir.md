@@ -4,7 +4,7 @@ description: "Em 9 de agosto de 2024, o Brasil foi abalado por uma tragédia aé
 date: 2025-03-11T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/VoePass.jpg
+image: /midia/legado/2025-03/voepass.jpg
 ---
 
 Em 9 de agosto de 2024, o Brasil foi abalado por uma tragédia aérea: o voo 2283 da Voepass, operado por uma aeronave ATR 72-500, caiu em Vinhedo, São Paulo, resultando na morte de todos os 62 ocupantes. Investigações iniciais sugeriram que o acúmulo de gelo nas asas poderia ter sido um fator contribuinte para o acidente, levantando questões sobre a eficácia dos sistemas de degelo e os procedimentos de manutenção da companhia.

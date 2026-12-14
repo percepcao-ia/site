@@ -4,7 +4,7 @@ description: "Hoje, 8 de janeiro de 2025, o presidente Luiz Inácio Lula da Silv
 date: 2025-01-08T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Obra-768x576.jpg
+image: /midia/legado/2025-01/obra-768x576.jpg
 ---
 
 Hoje, 8 de janeiro de 2025, o presidente Luiz Inácio Lula da Silva lidera um evento emblemático na Praça dos Três Poderes, em Brasília, para celebrar a restauração de obras de arte danificadas nos ataques de 2023 e reforçar o compromisso com a democracia. A cerimônia, iniciada às 9h30 no Palácio do Planalto, é dividida em quatro momentos marcantes:

@@ -4,7 +4,7 @@ description: "Atenção, estudantes do ensino médio! O Programa Pé-de-Meia 202
 date: 2025-01-21T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_glass-bottle-with-graduation-hat-the-concept-of-saving_47529864-1024x768.jpg
+image: /midia/legado/2025-01/vecteezy-glass-bottle-with-graduation-hat-the-concept-of-saving-47529864-1024x76.jpg
 ---
 
 Atenção, estudantes do ensino médio! O Programa Pé-de-Meia 2025 está prestes a iniciar seus pagamentos, oferecendo suporte financeiro essencial para sua jornada educacional. A primeira parcela, destinada aos alunos da Educação de Jovens e Adultos (EJA), será paga de forma escalonada entre 27 de janeiro e 3 de fevereiro de 2025, conforme o mês de nascimento

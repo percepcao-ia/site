@@ -4,7 +4,7 @@ description: "Em uma contundente declaração, o Papa Francisco criticou veement
 date: 2025-01-20T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Papa-Francisco-768x576.png
+image: /midia/legado/2025-01/papa-francisco-768x576.png
 ---
 
 Em uma contundente declaração, o Papa Francisco criticou veementemente o plano do presidente eleito dos Estados Unidos, Donald Trump, de deportar em massa imigrantes ilegais. Durante entrevista à televisão italiana neste domingo (19), o pontífice afirmou que, se confirmada, essa medida seria uma “vergonha”, pois faria com que “os pobres coitados que não têm nada paguem a conta não paga”. Francisco enfatizou que essa abordagem não resolverá os problemas e que “não é assim que se resolve as coisas”.

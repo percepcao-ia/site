@@ -4,7 +4,7 @@ description: "O presidente Luiz Inácio Lula da Silva lançou hoje, 14 de janeir
 date: 2025-01-14T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Pe-de-Meia.jpg
+image: /midia/legado/2025-01/pe-de-meia.jpg
 ---
 
 O presidente Luiz Inácio Lula da Silva lançou hoje, 14 de janeiro de 2025, o programa “Mais Professores para o Brasil”, uma iniciativa transformadora que promete revolucionar a educação brasileira. Com um conjunto de ações integradas, o programa visa atrair, valorizar e qualificar docentes, impactando positivamente cerca de 2,3 milhões de professores e 47,3 milhões de estudantes em todo o país.

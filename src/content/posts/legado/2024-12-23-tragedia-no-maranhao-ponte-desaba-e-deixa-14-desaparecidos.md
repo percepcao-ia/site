@@ -4,7 +4,7 @@ description: "No dia 22 de dezembro de 2024, a ponte Juscelino Kubitschek de Oli
 date: 2024-12-23T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Ponte-768x433.jpg
+image: /midia/legado/2024-12/ponte-768x433.jpg
 ---
 
 No dia 22 de dezembro de 2024, a ponte Juscelino Kubitschek de Oliveira, localizada na BR-226 e conectando Estreito (MA) a Aguiarnópolis (TO), sofreu o colapso de seu vão central de 533 metros, resultando na queda de pelo menos dez veículos, incluindo caminhões, carros de passeio e motocicletas.

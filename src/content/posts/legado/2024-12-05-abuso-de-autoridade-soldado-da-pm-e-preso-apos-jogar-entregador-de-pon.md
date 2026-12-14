@@ -4,7 +4,7 @@ description: "Na noite de 1º de dezembro, na Vila Clara, Zona Sul de São Paulo
 date: 2024-12-05T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/PM-1024x538.png
+image: /midia/legado/2024-12/pm-1024x538.png
 ---
 
 Na noite de 1º de dezembro, na Vila Clara, Zona Sul de São Paulo, um caso de brutalidade policial chocou o Brasil. O soldado Luan Felipe Alves Pereira, da Polícia Militar, foi flagrado jogando Marcelo, um jovem entregador de 25 anos, de uma ponte de 3 metros. O ato ocorreu durante a dispersão de um baile funk. Marcelo, que caiu de cabeça, sofreu ferimentos, mas sobreviveu. O pai do entregador exige justiça, ressaltando que o filho não tem envolvimento com crimes.

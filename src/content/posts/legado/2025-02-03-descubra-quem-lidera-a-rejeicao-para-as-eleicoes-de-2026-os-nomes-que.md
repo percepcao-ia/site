@@ -4,7 +4,7 @@ description: "Uma recente pesquisa da Genial/Quaest revelou dados surpreendentes
 date: 2025-02-03T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Politicos-768x391.png
+image: /midia/legado/2025-02/politicos-768x391.png
 ---
 
 Uma recente pesquisa da Genial/Quaest revelou dados surpreendentes sobre a rejeição dos principais nomes cotados para a presidência em 2026. Fernando Haddad, ministro da Fazenda, e o deputado federal Eduardo Bolsonaro lideram o ranking de rejeição entre os eleitores brasileiros. O levantamento, realizado com 4.500 entrevistas presenciais em todo o país, avaliou o conhecimento, o potencial de voto e a rejeição de diversas lideranças nacionais, com uma margem de erro de um ponto percentual para mais ou para menos.

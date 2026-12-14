@@ -4,7 +4,7 @@ description: "📊 Em 2024, o Brasil alcançou um crescimento de 3,4% em seu Pro
 date: 2025-03-07T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_bangkok-thailand-february-1-2022-brazil-and-ukraine-flag_12929398-768x512.jpg
+image: /midia/legado/2025-03/vecteezy-bangkok-thailand-february-1-2022-brazil-and-ukraine-flag-12929398-768x5.jpg
 ---
 
 📊 Em 2024, o Brasil alcançou um crescimento de 3,4% em seu Produto Interno Bruto (PIB), totalizando R$ 11,7 trilhões, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE) em 7 de março de 2025. 🇧🇷 Esse avanço superou os 2,9% de 2023 e reforça a confiança no mercado nacional. 💰

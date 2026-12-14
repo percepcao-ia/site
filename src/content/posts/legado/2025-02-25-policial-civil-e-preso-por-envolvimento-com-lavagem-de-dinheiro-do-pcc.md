@@ -4,7 +4,7 @@ description: "Em uma ação coordenada na manhã desta terça-feira, 25 de fever
 date: 2025-02-25T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/PCC_-REDES-768x442.png
+image: /midia/legado/2025-02/pcc-redes-768x442.png
 ---
 
 Em uma ação coordenada na manhã desta terça-feira, 25 de fevereiro de 2025, o Grupo de Atuação Especial de Repressão ao Crime Organizado (Gaeco) e a Polícia Federal prenderam o policial civil 👮‍♂️ Cyllas Elia Junior. Além de suas funções na Polícia Civil, Elia Junior atuava como CEO do 2GO Bank 🏦, uma das fintechs sob investigação por facilitar a lavagem de dinheiro 💰 para o Primeiro Comando da Capital (PCC).

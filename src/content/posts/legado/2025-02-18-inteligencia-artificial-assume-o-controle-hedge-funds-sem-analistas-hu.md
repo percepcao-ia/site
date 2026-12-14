@@ -4,7 +4,7 @@ description: "Imagine um cenário onde a inteligência artificial (IA) 🤖 não
 date: 2025-02-18T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Minotaruro.png
+image: /midia/legado/2025-02/minotaruro.png
 ---
 
 Imagine um cenário onde a inteligência artificial (IA) 🤖 não apenas auxilia, mas substitui completamente os analistas humanos nas decisões financeiras mais críticas. A Minotaur Capital, uma inovadora startup de hedge fund, materializou essa visão ao substituir seus analistas por sistemas de IA, alcançando um retorno notável de 📈 13,7% nos primeiros seis meses de operação, enquanto o mercado geral registrou um crescimento de apenas 6,7%. Essa abordagem revolucionária não apenas reduziu custos 💰—sendo quase 50% mais barata em comparação com a contratação de analistas tradicionais—mas também elevou significativamente a eficiência operacional.

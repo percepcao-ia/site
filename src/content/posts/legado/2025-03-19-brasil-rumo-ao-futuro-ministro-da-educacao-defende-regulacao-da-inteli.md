@@ -4,7 +4,7 @@ description: "Você já parou para pensar em como a inteligência artificial (IA
 date: 2025-03-19T09:02:00-03:00
 category: Tecnologia
 legacy: true
-image: /midia/legado/2025-03/vecteezy_artificial-intelligence-communication-and-interaction-with_23585375-768x384.jpg
+image: /midia/legado/2025-03/vecteezy-artificial-intelligence-communication-and-interaction-with-23585375-768.jpg
 ---
 
 Você já parou para pensar em como a inteligência artificial (IA) está moldando o nosso cotidiano? De assistentes virtuais a recomendações personalizadas, essa tecnologia está cada vez mais presente em nossas vidas. Reconhecendo essa realidade, o Ministro da Educação, Camilo Santana, trouxe à tona uma discussão essencial: a necessidade de regulamentar a IA no Brasil.

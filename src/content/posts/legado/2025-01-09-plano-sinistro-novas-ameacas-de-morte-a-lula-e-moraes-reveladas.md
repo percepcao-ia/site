@@ -4,7 +4,7 @@ description: "Em uma reviravolta alarmante, autoridades descobriram um plano aud
 date: 2025-01-09T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Marcelo-Camargo_Agencia-Brasil-768x431.jpg
+image: /midia/legado/2025-01/marcelo-camargo-agencia-brasil-768x431.jpg
 ---
 
 Em uma reviravolta alarmante, autoridades descobriram um plano audacioso para assassinar o presidente Luiz Inácio Lula da Silva e o ministro do STF Alexandre de Moraes. Previsto para este mês, o ataque envolveria o uso de granadas e um fuzil de alta potência, capaz de derrubar helicópteros.

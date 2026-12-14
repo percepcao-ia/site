@@ -4,7 +4,7 @@ description: "Se você é Microempreendedor Individual (MEI) ou possui uma Micro
 date: 2025-01-15T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_ai-generated-minimalist-vivid-advertisment-background-with_38805394-768x430.jpeg
+image: /midia/legado/2025-01/vecteezy-ai-generated-minimalist-vivid-advertisment-background-with-38805394-768.jpeg
 ---
 
 Se você é Microempreendedor Individual (MEI) ou possui uma Micro ou Pequena Empresa (MPE), fique atento: o prazo para regularizar suas dívidas com a Receita Federal foi prorrogado até 31 de janeiro de 2025.

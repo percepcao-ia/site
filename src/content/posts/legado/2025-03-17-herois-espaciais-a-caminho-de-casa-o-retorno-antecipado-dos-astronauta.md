@@ -4,7 +4,7 @@ description: "Após nove meses desafiadores no espaço, os astronautas da missã
 date: 2025-03-17T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Nasa-768x426.jpg
+image: /midia/legado/2025-03/nasa-768x426.jpg
 ---
 
 Após nove meses desafiadores no espaço, os astronautas da missão Crew-9 estão prestes a retornar à Terra, trazendo consigo histórias de superação e dedicação à ciência. Inicialmente, Suni Williams e Butch Wilmore deveriam permanecer na Estação Espacial Internacional (ISS) por apenas uma semana. No entanto, problemas técnicos na cápsula Starliner da Boeing, relacionados ao sistema de propulsão, impediram o retorno conforme o planejado, estendendo sua estadia desde junho de 2024.

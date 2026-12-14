@@ -4,7 +4,7 @@ description: "Boas notícias para os trabalhadores brasileiros! Hoje, 17 de feve
 date: 2025-02-17T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_brazilian-banknotes-in-yellow-paper-envelope-on-brown-surface_3504432-1024x768.jpg
+image: /midia/legado/2025-02/vecteezy-brazilian-banknotes-in-yellow-paper-envelope-on-brown-surface-3504432-1.jpg
 ---
 
 Boas notícias para os trabalhadores brasileiros! Hoje, 17 de fevereiro de 2025, marca o início dos pagamentos do Abono Salarial PIS-Pasep 2025, referente ao ano-base 2023. Nesta fase inicial, os beneficiários nascidos em janeiro já podem acessar seus valores, que podem chegar até um salário-mínimo. Os recursos estarão disponíveis para saque até 29 de dezembro de 2025, oferecendo um período extenso para que todos possam receber seu benefício com tranquilidade.

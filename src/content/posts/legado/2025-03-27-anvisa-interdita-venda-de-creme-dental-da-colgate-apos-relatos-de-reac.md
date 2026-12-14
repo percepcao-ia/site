@@ -4,7 +4,7 @@ description: "Imagine escovar os dentes e, em vez de sentir a refrescância habi
 date: 2025-03-27T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Colgat-768x395.jpg
+image: /midia/legado/2025-03/colgat-768x395.jpg
 ---
 
 Imagine escovar os dentes e, em vez de sentir a refrescância habitual, deparar-se com inchaço e ardência na boca. Foi exatamente isso que ocorreu com diversos consumidores do creme dental Colgate Clean Mint, levando a Agência Nacional de Vigilância Sanitária (Anvisa) a suspender sua comercialização em todo o país nesta quinta-feira, 27 de março de 2025.

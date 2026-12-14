@@ -4,7 +4,7 @@ description: "Você já imaginou a ficção científica se tornando realidade? C
 date: 2024-11-27T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Feixe-de-Luz-Star-War-Real-768x439.webp
+image: /midia/legado/2024-11/feixe-de-luz-star-war-real-768x439.webp
 ---
 
 Você já imaginou a ficção científica se tornando realidade? Cientistas chineses anunciaram a criação de uma arma inspirada na icônica Estrela da Morte de Star Wars. Utilizando micro-ondas de alta potência, sete veículos sincronizam emissões para criar um superfeixe de energia capaz de desativar satélites e sistemas eletrônicos. A precisão é impressionante: cabos de fibra ótica e dispositivos a laser garantem sincronia temporal em trilionésimos de segundo, essencial para manter os transmissores alinhados em até 1 milímetro.

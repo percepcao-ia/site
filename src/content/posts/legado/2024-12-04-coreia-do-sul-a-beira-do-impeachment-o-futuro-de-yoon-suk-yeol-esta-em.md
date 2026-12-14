@@ -4,7 +4,7 @@ description: "O presidente sul-coreano Yoon Suk Yeol enfrenta uma crise polític
 date: 2024-12-04T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/REUTERS_Daewoung-Kim.jpg
+image: /midia/legado/2024-12/reuters-daewoung-kim.jpg
 ---
 
 O presidente sul-coreano Yoon Suk Yeol enfrenta uma crise política sem precedentes. Seis partidos de oposição, incluindo o poderoso Partido Democrata, apresentaram à Assembleia Nacional uma moção de impeachment. A pressão cresceu após a divulgação de um polêmico decreto de lei marcial de curta duração, intensificando as tensões. Além disso, mais de 800 mil sul-coreanos assinaram uma petição online exigindo sua destituição, citando corrupção, tensões com a Coreia do Norte e gestão controversa de águas radioativas de Fukushima.

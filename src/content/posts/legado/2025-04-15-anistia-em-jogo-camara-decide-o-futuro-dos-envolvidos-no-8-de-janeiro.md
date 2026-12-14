@@ -4,7 +4,7 @@ description: "O cenário político brasileiro está em ebulição com o Projeto 
 date: 2025-04-15T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/IMAGEM-Cesar-Bruneli_-ACSP-768x512.jpg
+image: /midia/legado/2025-04/imagem-cesar-bruneli-acsp-768x512.jpg
 ---
 
 O cenário político brasileiro está em ebulição com o Projeto de Lei da Anistia, que propõe o perdão a indivíduos envolvidos em manifestações entre 30 de outubro de 2022 e a data de promulgação da lei. O relator Rodrigo Valadares (União Brasil-SE) e o líder do PL, Sóstenes Cavalcante (RJ), protocolaram um pedido de urgência para acelerar a tramitação do projeto, permitindo sua análise direta no plenário da Câmara dos Deputados.​

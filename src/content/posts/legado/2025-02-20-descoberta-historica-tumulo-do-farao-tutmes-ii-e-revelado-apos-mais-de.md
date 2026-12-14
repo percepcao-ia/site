@@ -4,7 +4,7 @@ description: "Prepare-se para uma viagem no tempo! 🏺✨ Arqueólogos egípcio
 date: 2025-02-20T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/New-Kingdom-Research-Foundation-768x432.jpg
+image: /midia/legado/2025-02/new-kingdom-research-foundation-768x432.jpg
 ---
 
 Prepare-se para uma viagem no tempo! 🏺✨ Arqueólogos egípcios e britânicos fizeram uma descoberta que está encantando o mundo: o túmulo do faraó Tutmés II foi finalmente revelado após mais de um século de buscas. 🏜️ Localizada nas proximidades do icônico Vale dos Reis, em Luxor, esta é a primeira tumba real descoberta desde a famosa tumba de Tutancâmon, em 1922. 🔎

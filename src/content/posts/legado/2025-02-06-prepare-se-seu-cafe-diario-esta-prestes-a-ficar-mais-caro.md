@@ -4,7 +4,7 @@ description: "Você já imaginou começar o dia sem aquela xícara de café que 
 date: 2025-02-06T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_coffee-beans-and-a-cup-of-black-coffee-on-a-wooden-table_24529879-768x430.jpg
+image: /midia/legado/2025-02/vecteezy-coffee-beans-and-a-cup-of-black-coffee-on-a-wooden-table-24529879-768x4.jpg
 ---
 
 Você já imaginou começar o dia sem aquela xícara de café que tanto aprecia? Infelizmente, essa rotina pode pesar mais no seu bolso em breve. A Associação Brasileira da Indústria de Café (Abic) alerta que o preço do café deve aumentar cerca de 25% nos próximos meses. Desde 2021, fatores climáticos adversos têm prejudicado as safras, resultando em colheitas menores e pressionando os preços devido à crescente demanda global.

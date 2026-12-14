@@ -4,7 +4,7 @@ description: "O presidente Luiz Inácio Lula da Silva foi submetido, na madrugad
 date: 2024-12-09T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Lula-768x432.jpg
+image: /midia/legado/2024-12/lula-768x432.jpg
 ---
 
 O presidente Luiz Inácio Lula da Silva foi submetido, na madrugada de 10 de dezembro de 2024, a uma craniotomia para tratar uma hemorragia intracraniana, decorrente de um trauma leve sofrido dias antes. A decisão de operar veio após sintomas como indisposição e dor de cabeça, que levaram ao diagnóstico no Hospital Sírio-Libanês de Brasília e posterior transferência para São Paulo, onde há maior estrutura. A cirurgia foi bem-sucedida, segundo o médico Dr. Roberto Kalil Filho, e não resultará em sequelas.

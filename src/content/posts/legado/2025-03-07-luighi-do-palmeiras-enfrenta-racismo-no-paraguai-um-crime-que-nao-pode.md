@@ -4,7 +4,7 @@ description: "Na última quinta-feira, durante a partida entre Palmeiras Sub-20 
 date: 2025-03-07T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Luigi.jpg
+image: /midia/legado/2025-03/luigi.jpg
 ---
 
 Na última quinta-feira, durante a partida entre Palmeiras Sub-20 e Cerro Porteño pela Conmebol Libertadores Sub-20, um episódio lamentável manchou o espetáculo esportivo. O jovem atacante Luighi, de apenas 18 anos, foi alvo de atos racistas por parte de um torcedor paraguaio. Enquanto o Palmeiras caminhava para uma vitória por 3 a 0, um indivíduo na arquibancada foi flagrado imitando gestos de macaco em direção a Luighi, que, ao perceber a ofensa, dirigiu-se ao árbitro para relatar o ocorrido. Visivelmente abalado, o jogador foi substituído e não conteve as lágrimas no banco de reservas.

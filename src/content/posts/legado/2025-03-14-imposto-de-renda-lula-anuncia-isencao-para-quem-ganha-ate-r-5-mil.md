@@ -4,7 +4,7 @@ description: "Já imaginou não precisar mais pagar Imposto de Renda se você ga
 date: 2025-03-14T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Lula_Gov.jpg
+image: /midia/legado/2025-03/lula-gov.jpg
 ---
 
 Já imaginou não precisar mais pagar Imposto de Renda se você ganha até R$ 5 mil por mês? Pois essa é a proposta que o presidente Lula vai enviar ao Congresso na próxima terça-feira (18). 📜 Durante um evento em Sorocaba, ele anunciou que a medida busca trazer mais justiça fiscal, garantindo que os trabalhadores de baixa e média renda não sejam os mais penalizados com tributos. 🔄

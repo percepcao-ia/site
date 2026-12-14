@@ -4,7 +4,7 @@ description: "👨‍⚕️ E se o seu iPhone virasse seu médico pessoal? A App
 date: 2025-04-03T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-3_04_2025-15_26_53-1024x683.png
+image: /midia/legado/2025-04/chatgpt-image-3-04-2025-15-26-53-1024x683.png
 ---
 
 👨‍⚕️ E se o seu iPhone virasse seu médico pessoal? A Apple está trazendo essa revolução com o Projeto Mulberry, um assistente de Inteligência Artificial 🤖 embutido no app Saúde. Ele analisará informações captadas pelo Apple Watch ⌚ e pelo iPhone 📱, oferecendo insights personalizados sobre sono 😴, nutrição 🥗, batimentos cardíacos ❤️ e muito mais!

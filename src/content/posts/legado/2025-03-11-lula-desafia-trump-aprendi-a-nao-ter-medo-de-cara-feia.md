@@ -4,7 +4,7 @@ description: "Hoje o presidente Lula discursou durante a inauguração do Centro
 date: 2025-03-11T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Marcelo-Camargo_Agencia-Brasil-768x432.jpg
+image: /midia/legado/2025-03/marcelo-camargo-agencia-brasil-768x432.jpg
 ---
 
 Hoje o presidente Lula discursou durante a inauguração do Centro de Desenvolvimento de Tecnologia Híbrida Flex da Stellantis, em Betim (MG), e mandou um recado direto para Donald Trump: “Não adianta o Trump continuar gritando de lá, porque aprendi a não ter medo de cara feia. Fale manso comigo, fale com respeito comigo.” 💬💥

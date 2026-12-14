@@ -4,7 +4,7 @@ description: "📢 Em uma entrevista concedida à CNN nesta sexta-feira (21), a 
 date: 2025-03-21T09:02:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-03/Redes-768x432.jpg
+image: /midia/legado/2025-03/redes-768x432.jpg
 ---
 
 📢 Em uma entrevista concedida à CNN nesta sexta-feira (21), a ministra da Secretaria de Relações Institucionais, Gleisi Hoffmann, compartilhou sua perspectiva sobre a atual meta de inflação do país.

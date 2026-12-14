@@ -4,7 +4,7 @@ description: "A guerra comercial entre EUA 🇺🇸 e UE 🇪🇺 ganhou um novo
 date: 2025-03-13T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_ai-generated-luxury-wine-bottle-on-wooden-table-elegant_36221548-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-ai-generated-luxury-wine-bottle-on-wooden-table-elegant-36221548-1024x6.jpg
 ---
 
 A guerra comercial entre EUA 🇺🇸 e UE 🇪🇺 ganhou um novo capítulo 🔥. No dia 13 de março de 2025, Donald Trump ameaçou impor uma tarifa de 200% sobre vinhos, champanhes e bebidas alcoólicas 🍷🍾 vindas da Europa. O motivo? A União Europeia aplicou uma tarifa de 50% ao uísque americano 🥃, em resposta às tarifas dos EUA sobre aço e alumínio 🏗️.

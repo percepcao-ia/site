@@ -4,7 +4,7 @@ description: "Prepare-se para uma jornada intensa e emocionante! Wagner Moura, a
 date: 2025-03-12T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Ladroes-de-Drogas.jpg
+image: /midia/legado/2025-03/ladroes-de-drogas.jpg
 ---
 
 Prepare-se para uma jornada intensa e emocionante! Wagner Moura, aclamado ator brasileiro 🇧🇷, retorna ao cenário internacional como Manny na série Ladrões de Drogas, que estreia em 14 de março no Apple TV+ 📺. Baseada no livro homônimo de Dennis Tafoya 📖, a produção reúne um elenco de peso, incluindo Brian Tyree Henry, indicado ao Oscar 🏆 por Passagem.

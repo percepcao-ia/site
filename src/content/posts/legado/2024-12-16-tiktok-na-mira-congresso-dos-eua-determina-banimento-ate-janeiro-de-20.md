@@ -4,7 +4,7 @@ description: "O Congresso dos EUA intensificou a pressão sobre Apple e Google p
 date: 2024-12-16T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-16-14.25.33-A-tense-and-dramatic-representation-of-a-ban-on-TikTok-in-the-United-States-showing-a-split-screen.-On-one-side-the-TikTok-logo-being-crossed-out-wi-1024x585.webp
+image: /midia/legado/2024-12/dalle-2024-12-16-14-25-33-a-tense-and-dramatic-representation-of-a-ban-on-tiktok.webp
 ---
 
 O Congresso dos EUA intensificou a pressão sobre Apple e Google para que removam o TikTok de suas lojas de aplicativos até 19 de janeiro de 2025, citando preocupações com segurança nacional. A decisão decorre da aprovação da Lei de Proteção aos Americanos Contra Aplicativos Controlados por Adversários Estrangeiros, sancionada por Joe Biden em abril de 2024. Essa medida visa restringir plataformas ligadas a países considerados adversários, como a China.

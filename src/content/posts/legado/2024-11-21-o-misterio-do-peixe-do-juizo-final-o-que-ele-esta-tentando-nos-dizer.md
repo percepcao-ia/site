@@ -4,7 +4,7 @@ description: "Alison Laferriere_Scripps Institution of Oceanography O enigmátic
 date: 2024-11-21T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Alison-Laferriere_Scripps-Institution-of-Oceanography.jpg
+image: /midia/legado/2024-11/alison-laferriere-scripps-institution-of-oceanography.jpg
 ---
 
 Alison Laferriere_Scripps Institution of Oceanography

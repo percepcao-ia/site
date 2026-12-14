@@ -4,7 +4,7 @@ description: "Um empresário e delator do Primeiro Comando da Capital (PCC), Ant
 date: 2024-11-12T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Foto_Montagem_g1.jpg
+image: /midia/legado/2024-11/foto-montagem-g1.jpg
 ---
 
 Um empresário e delator do Primeiro Comando da Capital (PCC), Antônio Vinicius Lopes Gritzbach, foi assassinado na última sexta-feira no Aeroporto Internacional de Guarulhos, em São Paulo, num episódio que levanta questões graves sobre segurança e corrupção policial. Gritzbach, réu por lavagem de dinheiro e homicídio, foi morto a tiros por criminosos armados com fuzis, resultando também em uma vítima fatal inocente, além de outros três feridos.

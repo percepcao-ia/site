@@ -4,7 +4,7 @@ description: "O Brasil atingiu um feito histórico: tornou-se o segundo maior fo
 date: 2025-02-10T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_two-steelworkers-watch-a-molten-metal-being-poured_53694291-768x430.jpeg
+image: /midia/legado/2025-02/vecteezy-two-steelworkers-watch-a-molten-metal-being-poured-53694291-768x430.jpeg
 ---
 
 O Brasil atingiu um feito histórico: tornou-se o segundo maior fornecedor de aço e ferro para os Estados Unidos, conquistando uma participação de 14,9% no mercado americano em 2024. As exportações somaram US$ 4,677 bilhões (cerca de R$ 27 bilhões), colocando o país atrás apenas do Canadá (24,2%) e à frente de concorrentes como México (10,1%) e Coreia do Sul (5,9%). Essa conquista reforça a força da indústria siderúrgica brasileira, mas um novo obstáculo pode ameaçar esse avanço.

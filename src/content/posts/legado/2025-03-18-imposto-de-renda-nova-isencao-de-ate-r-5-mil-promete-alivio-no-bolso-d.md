@@ -4,7 +4,7 @@ description: "Imagine poder destinar mais do seu salário para realizar sonhos �
 date: 2025-03-18T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_saving-money-wealth-concept-asian-young-business-woman-hand_50632775-768x512.jpg
+image: /midia/legado/2025-03/vecteezy-saving-money-wealth-concept-asian-young-business-woman-hand-50632775-76.jpg
 ---
 
 Imagine poder destinar mais do seu salário para realizar sonhos ✈️, investir em educação 📚 ou simplesmente ter mais qualidade de vida. 🌱

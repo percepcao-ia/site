@@ -4,7 +4,7 @@ description: "Na noite de 13 de janeiro de 2025, um terremoto de magnitude 6,8 a
 date: 2025-01-13T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Japao-768x404.jpg
+image: /midia/legado/2025-01/japao-768x404.jpg
 ---
 
 Na noite de 13 de janeiro de 2025, um terremoto de magnitude 6,8 abalou a região de Kyushu, no sul do Japão, às 21h19 no horário local. O epicentro localizou-se no mar de Hyuga, a uma profundidade de 30 km.

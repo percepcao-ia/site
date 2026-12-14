@@ -4,7 +4,7 @@ description: "A partir de 06/01/2025, entra em vigor no estado de São Paulo a l
 date: 2024-12-06T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_lock-mobile-phone-for-security_3173256-768x512.jpg
+image: /midia/legado/2024-12/vecteezy-lock-mobile-phone-for-security-3173256-768x512.jpg
 ---
 
 A partir de 06/01/2025, entra em vigor no estado de São Paulo a lei sancionada pelo governador Tarcísio de Freitas, que proíbe o uso de celulares em escolas públicas e privadas. A iniciativa, aprovada por unanimidade na Assembleia Legislativa, busca combater os impactos negativos do uso excessivo de dispositivos eletrônicos na sala de aula, como distração, queda de rendimento escolar e diminuição da interação social entre os alunos.

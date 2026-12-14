@@ -4,7 +4,7 @@ description: "No último domingo (13), o ex-presidente Jair Bolsonaro foi submet
 date: 2025-04-15T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/Secretaria-Estadual-de-Seguranca-Sesed-768x431.jpg
+image: /midia/legado/2025-04/secretaria-estadual-de-seguranca-sesed-768x431.jpg
 ---
 
 No último domingo (13), o ex-presidente Jair Bolsonaro foi submetido a uma cirurgia de laparotomia exploradora no Hospital DF Star, em Brasília.

@@ -4,7 +4,7 @@ description: "Em 2025, o Campeonato Brasileiro entra em uma nova era de transmis
 date: 2025-02-04T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_ai-generated-aerial-establishing-shot-of-a-whole-stadium_35872478-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-ai-generated-aerial-establishing-shot-of-a-whole-stadium-35872478-768x5.jpg
 ---
 
 Em 2025, o Campeonato Brasileiro entra em uma nova era de transmissões que promete transformar a forma como você acompanha seu time do coração. A partir deste ano, os direitos de transmissão do Brasileirão serão regidos por acordos distintos firmados por dois grupos de clubes: a Liga do Futebol Brasileiro (Libra) e a Liga Forte União (LFU). Essa divisão estratégica visa ampliar o alcance das partidas e diversificar os canais de exibição, oferecendo aos torcedores mais opções para assistir aos jogos.

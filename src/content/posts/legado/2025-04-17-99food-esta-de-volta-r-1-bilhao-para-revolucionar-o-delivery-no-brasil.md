@@ -4,7 +4,7 @@ description: "A 99 está pronta para transformar o cenário de entregas no Brasi
 date: 2025-04-17T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/ChatGPT-Image-17_04_2025-14_34_28-768x512.png
+image: /midia/legado/2025-04/chatgpt-image-17-04-2025-14-34-28-768x512.png
 ---
 
 A 99 está pronta para transformar o cenário de entregas no Brasil com o relançamento do 99Food! 🍽️ Após uma pausa estratégica em 2023, o serviço retorna com força total, impulsionado por um investimento de R$ 1 bilhão. 💰​

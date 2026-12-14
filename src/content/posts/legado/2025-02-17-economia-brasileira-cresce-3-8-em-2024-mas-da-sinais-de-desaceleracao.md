@@ -4,7 +4,7 @@ description: "Em meio a desafios econômicos globais, o Brasil demonstrou uma no
 date: 2025-02-17T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Bacen-768x512.jpg
+image: /midia/legado/2025-02/bacen-768x512.jpg
 ---
 
 Em meio a desafios econômicos globais, o Brasil demonstrou uma notável capacidade de adaptação, registrando um crescimento de 3,8% em 2024, conforme o Índice de Atividade Econômica do Banco Central (IBC-Br). Este resultado destaca a força e resiliência da economia brasileira, mesmo diante de adversidades. Entretanto, o mês de dezembro apresentou uma contração de 0,7% em relação a novembro, sugerindo a necessidade de atenção aos próximos movimentos econômicos.

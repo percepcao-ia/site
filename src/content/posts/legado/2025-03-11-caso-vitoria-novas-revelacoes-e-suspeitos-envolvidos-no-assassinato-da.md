@@ -4,7 +4,7 @@ description: "O desaparecimento e assassinato de Vitória Regina de Sousa, de 17
 date: 2025-03-11T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Vitoria-1.jpg
+image: /midia/legado/2025-03/vitoria-1.jpg
 ---
 
 O desaparecimento e assassinato de Vitória Regina de Sousa, de 17 anos, trouxe à tona questões alarmantes sobre segurança e violência na região de Cajamar, São Paulo. Em 26 de fevereiro de 2025, após encerrar seu expediente em um shopping local, Vitória dirigiu-se ao ponto de ônibus habitual. Durante o trajeto, enviou mensagens de voz a uma amiga, expressando temor por estar sendo seguida por dois homens; um deles chegou a embarcar no mesmo ônibus que ela. Ao descer no bairro de Ponunduva, onde residia, notou um carro com quatro homens a acompanhando, aumentando sua apreensão.

@@ -4,7 +4,7 @@ description: "Na segunda-feira, 24 de março de 2025, Elon Musk causou alvoroço
 date: 2025-03-24T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Reuters_Carlos-Barria-768x514.jpg
+image: /midia/legado/2025-03/reuters-carlos-barria-768x514.jpg
 ---
 
 Na segunda-feira, 24 de março de 2025, Elon Musk causou alvoroço ao participar de uma reunião na Casa Branca usando um boné vermelho estampado com a frase “Trump estava certo sobre tudo”. O acessório também exibiu os números 45 e 47, simbolizando os mandatos de Donald Trump como 45º e potencial 47º presidente dos Estados Unidos. Musk, além de ser um dos principais doadores da campanha de Trump, atua como conselheiro e lidera o Departamento de Eficiência Governamental (DOGE).​

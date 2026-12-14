@@ -4,7 +4,7 @@ description: "Desdobramentos Mais um capítulo na tensão entre o STF e o X! O m
 date: 2025-02-21T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Gustavo-Moreno_STF-768x513.jpg
+image: /midia/legado/2025-02/gustavo-moreno-stf-768x513.jpg
 ---
 
 Desdobramentos

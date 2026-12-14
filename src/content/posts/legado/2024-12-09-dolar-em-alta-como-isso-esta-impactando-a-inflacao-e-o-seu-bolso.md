@@ -4,7 +4,7 @@ description: "A inflação continua sendo um dos principais desafios econômicos
 date: 2024-12-09T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_woman-in-face-mask-at-checkout-counter-hands-of-the-cashier_15190360-768x512.jpg
+image: /midia/legado/2024-12/vecteezy-woman-in-face-mask-at-checkout-counter-hands-of-the-cashier-15190360-76.jpg
 ---
 
 A inflação continua sendo um dos principais desafios econômicos no Brasil, e os alimentos têm sido os grandes vilões. Em novembro, o IPCA subiu 0,39%, puxado pelo aumento de 1,55% no grupo de alimentação e bebidas. As carnes, por exemplo, tiveram alta de 8,02%, influenciadas pela desvalorização do real frente ao dólar e pelo aumento das importações. Economistas acreditam que essa pressão deve se estender para dezembro, especialmente devido aos fatores sazonais, como a maior demanda de fim de ano.

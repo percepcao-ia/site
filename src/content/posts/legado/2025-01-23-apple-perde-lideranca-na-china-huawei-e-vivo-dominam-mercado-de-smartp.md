@@ -4,7 +4,7 @@ description: "No quarto trimestre de 2024, a Apple enfrentou uma queda significa
 date: 2025-01-23T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/vecteezy_iphone-13-pro-with-apple-logo-loading-and-installing_8066723-1024x684.jpg
+image: /midia/legado/2025-01/vecteezy-iphone-13-pro-with-apple-logo-loading-and-installing-8066723-1024x684.jpg
 ---
 
 No quarto trimestre de 2024, a Apple enfrentou uma queda significativa de 18% nas vendas de iPhones na China, cedendo sua posição de liderança para as marcas locais Huawei e Vivo. A Huawei registrou um impressionante aumento de 15,5% nas vendas anuais, impulsionado pelo sucesso dos modelos Nova 13 e Mate 70, marcando seu retorno ao topo do mercado chinês após as sanções dos EUA. A Vivo também apresentou crescimento notável, consolidando-se como uma das principais fabricantes no país.

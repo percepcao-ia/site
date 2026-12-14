@@ -4,7 +4,7 @@ description: "Nesta manhã de 6 de março de 2025, a tranquilidade de Vila do Co
 date: 2025-03-06T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Galeria.jpg
+image: /midia/legado/2025-03/galeria.jpg
 ---
 
 Nesta manhã de 6 de março de 2025, a tranquilidade de Vila do Conde, distrito de Barcarena, Pará, foi interrompida por um incidente que chamou a atenção de todos. Uma galeria de grãos do Terminal de Grãos Ponta da Montanha (TGPM) desabou sobre a Baía do Capim, gerando preocupação entre moradores e trabalhadores locais. Essa estrutura, essencial para o transporte de grãos do terminal aos navios de exportação, cedeu após uma balsa colidir com um de seus pilares que estava em manutenção. O impacto foi significativo, mas, felizmente, não houve vítimas fatais.

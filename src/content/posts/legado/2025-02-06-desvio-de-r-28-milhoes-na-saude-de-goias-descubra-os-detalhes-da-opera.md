@@ -4,7 +4,7 @@ description: "Em uma ação surpreendente, a Polícia Federal sequestrou mais de
 date: 2025-02-06T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/SES-GO_Divulgacao.jpg
+image: /midia/legado/2025-02/ses-go-divulgacao.jpg
 ---
 
 Em uma ação surpreendente, a Polícia Federal sequestrou mais de R$ 28 milhões de suspeitos de desviar recursos da Saúde de Goiás entre 2012 e 2018. A investigação revelou que os desvios ocorreram por meio de uma Organização Social (OS) que mantinha contratos com o governo estadual da época. A Operação Panaceia, deflagrada nesta quinta-feira (6), cumpriu dez mandados de busca e apreensão em Goiânia e um em Brasília. As autoridades acreditam que o montante desviado pode ser ainda maior do que o valor já recuperado.

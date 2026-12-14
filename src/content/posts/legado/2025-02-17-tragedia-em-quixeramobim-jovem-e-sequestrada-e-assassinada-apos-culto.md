@@ -4,7 +4,7 @@ description: "A pacata cidade de Quixeramobim, no interior do Ceará, foi abalad
 date: 2025-02-17T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Natany-768x512.png
+image: /midia/legado/2025-02/natany-768x512.png
 ---
 
 A pacata cidade de Quixeramobim, no interior do Ceará, foi abalada por um crime que chocou a comunidade local. No domingo, 16 de fevereiro de 2025, a jovem Natany Alves, de apenas 20 anos, foi vítima de um sequestro enquanto participava de um culto em uma igreja evangélica. O incidente ocorreu quando Natany saiu momentaneamente da igreja para buscar um objeto em seu carro, estacionado na Rua Tabelião Miguel Câmara, no centro da cidade. Nesse momento, três homens a abordaram e a forçaram a entrar no veículo. Câmeras de segurança capturaram o momento exato em que um dos criminosos entrou pela porta do motorista, enquanto Natany tentou, sem sucesso, escapar pela porta do passageiro.

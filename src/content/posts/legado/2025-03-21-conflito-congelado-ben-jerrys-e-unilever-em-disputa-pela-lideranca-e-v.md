@@ -4,7 +4,7 @@ description: "A Ben & Jerry’s 🍦, icônica por seus sabores únicos 🎨 e e
 date: 2025-03-21T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/vecteezy_josh-steely-jerry-greenfield-of-ben-and-jerry-s-joey_21271330-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-josh-steely-jerry-greenfield-of-ben-and-jerry-s-joey-21271330-1024x683.jpg
 ---
 
 A Ben & Jerry’s 🍦, icônica por seus sabores únicos 🎨 e engajamento social 🌎, está no centro de uma disputa acirrada 🔥 com sua controladora, a Unilever. A polêmica intensificou-se com a demissão de David Stever 👨‍💼, CEO da marca desde maio de 2023, sem aprovação do conselho independente ⚖️ da empresa. Essa ação é vista como uma violação do acordo de fusão 📜 de 2000, que garante autonomia à Ben & Jerry’s em sua missão social ✊.

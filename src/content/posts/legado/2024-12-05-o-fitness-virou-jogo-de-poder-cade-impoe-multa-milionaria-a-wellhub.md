@@ -4,7 +4,7 @@ description: "A disputa pelo mercado fitness no Brasil está pegando fogo! O Con
 date: 2024-12-05T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-05-11.39.23-A-minimalist-digital-illustration-representing-the-competition-in-the-fitness-platform-market.-The-image-shows-simple-gym-icons-such-as-dumbbells-and--768x439.webp
+image: /midia/legado/2024-12/dalle-2024-12-05-11-39-23-a-minimalist-digital-illustration-representing-the-com.webp
 ---
 
 A disputa pelo mercado fitness no Brasil está pegando fogo! O Conselho Administrativo de Defesa Econômica (Cade) multou a Wellhub (antiga Gympass) em R$ 3 milhões por violar um Termo de Compromisso de Cessação (TCC) que limitava os contratos de exclusividade a 20% da base de academias em cada região. Apesar de alegar cumprimento rigoroso das regras, novas denúncias reacenderam as investigações.

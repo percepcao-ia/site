@@ -4,7 +4,7 @@ description: "Em meio à escalada dos preços dos alimentos, o presidente Luiz I
 date: 2025-02-06T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Facebook.jpg
+image: /midia/legado/2025-02/facebook.jpg
 ---
 
 Em meio à escalada dos preços dos alimentos, o presidente Luiz Inácio Lula da Silva propôs uma abordagem direta: que os brasileiros evitem comprar produtos com valores elevados, pressionando assim os comerciantes a reduzirem os preços. “Se todo mundo tivesse a consciência e não comprasse aquilo que está caro, quem está vendendo vai ter que baixar para vender, senão vai estragar”, afirmou Lula em entrevista recente. A ideia é que, ao substituir itens caros por alternativas mais acessíveis ou postergar a compra, o consumidor force uma queda nos preços.

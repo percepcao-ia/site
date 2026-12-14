@@ -4,7 +4,7 @@ description: "🌡️ Alerta de Calor Extremo no Brasil! 🌡️ Você está pre
 date: 2025-02-11T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_silhouette-of-the-tree-and-the-sun-in-a-light-orange-yellow_16739795-1024x678.jpg
+image: /midia/legado/2025-02/vecteezy-silhouette-of-the-tree-and-the-sun-in-a-light-orange-yellow-16739795-10.jpg
 ---
 
 🌡️ Alerta de Calor Extremo no Brasil! 🌡️

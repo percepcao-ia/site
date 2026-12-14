@@ -4,7 +4,7 @@ description: "📊 O cenário econômico brasileiro para 2025 tem sido objeto de
 date: 2025-03-24T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Divulgacao-BC-768x512.jpg
+image: /midia/legado/2025-03/divulgacao-bc-768x512.jpg
 ---
 
 📊 O cenário econômico brasileiro para 2025 tem sido objeto de constantes análises e ajustes por parte dos especialistas. 🏦 O Boletim Focus, divulgado pelo Banco Central, revelou uma leve redução na projeção da inflação, passando de 5,66% para 5,65%. 🔽 Essa queda, embora sutil, marca a segunda semana consecutiva de ajuste. 📉 No entanto, a taxa ainda supera o teto da meta de 4,5%, mostrando desafios no controle dos preços.

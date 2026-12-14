@@ -4,7 +4,7 @@ description: "Em uma decisão surpreendente, o governo russo impôs ao Google um
 date: 2024-11-04T09:05:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2024-11/DALL·E-2024-11-04-16.36.18-Digital-artwork-of-a-symbolic-face-off-between-Russia-and-Google-in-a-blog-style-format-split-down-the-middle-with-distinct-contrasting-elements.-On--1024x585.webp
+image: /midia/legado/2024-11/dalle-2024-11-04-16-36-18-digital-artwork-of-a-symbolic-face-off-between-russia.webp
 ---
 
 Em uma decisão surpreendente, o governo russo impôs ao Google uma multa de 20 septiliões de dólares, quantia que ultrapassa o Produto Interno Bruto (PIB) de todo o mundo. A penalidade é uma resposta ao bloqueio de canais de mídia russos no YouTube, plataforma de vídeos de propriedade do Google. Segundo as autoridades russas, o bloqueio de conteúdo violaria as leis locais de liberdade de expressão e transparência de informações, principalmente em canais ligados ao governo, que foram removidos da plataforma sob justificativa de violação das políticas do YouTube.

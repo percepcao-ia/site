@@ -4,7 +4,7 @@ description: "A DeepSeek, uma startup chinesa de inteligência artificial, lanç
 date: 2025-01-29T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Deep-1-1024x768.png
+image: /midia/legado/2025-01/deep-1-1024x768.png
 ---
 
 A DeepSeek, uma startup chinesa de inteligência artificial, lançou recentemente um aplicativo revolucionário que rapidamente superou o ChatGPT como o app gratuito mais baixado na App Store dos EUA. No entanto, na Itália, o aplicativo foi removido das lojas da Apple e do Google após questionamentos do Garante, a Autoridade de Proteção de Dados Pessoais italiana, sobre a coleta e uso de dados pessoais dos usuários. O órgão solicitou esclarecimentos sobre quais dados são coletados, suas fontes, finalidades e se são armazenados em servidores na China. A DeepSeek tem 20 dias para responder, mas ainda não se pronunciou oficialmente.

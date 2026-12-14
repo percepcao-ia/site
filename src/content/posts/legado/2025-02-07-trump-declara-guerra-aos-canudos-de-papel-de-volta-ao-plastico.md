@@ -4,7 +4,7 @@ description: "Em uma reviravolta surpreendente, o presidente dos Estados Unidos,
 date: 2025-02-07T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_ai-generated-sustainable-paper-straw_35278913-768x578.jpg
+image: /midia/legado/2025-02/vecteezy-ai-generated-sustainable-paper-straw-35278913-768x578.jpg
 ---
 
 Em uma reviravolta surpreendente, o presidente dos Estados Unidos, Donald Trump, anunciou nesta sexta-feira, 7 de fevereiro de 2025, que assinará uma ordem executiva na próxima semana para reverter a iniciativa do governo Biden que incentivava o uso de canudos de papel. Trump classificou a medida anterior como “ridícula” e afirmou: “De volta ao plástico!”. Essa decisão promete reacender debates acalorados sobre o uso de plásticos descartáveis e suas implicações ambientais.

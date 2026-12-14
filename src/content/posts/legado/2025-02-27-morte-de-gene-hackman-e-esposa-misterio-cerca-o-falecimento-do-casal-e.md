@@ -4,7 +4,7 @@ description: "O universo cinematográfico enfrenta uma perda irreparável com o 
 date: 2025-02-27T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Caso-768x586.jpg
+image: /midia/legado/2025-02/caso-768x586.jpg
 ---
 
 O universo cinematográfico enfrenta uma perda irreparável com o falecimento do aclamado ator Gene Hackman, de 95 anos, e sua esposa, a pianista Betsy Arakawa, de 63 anos. O casal foi encontrado morto em sua residência em Santa Fé, Novo México, na última quinta-feira (27). O xerife Adan Mendoza, responsável pela investigação, afirmou que nenhuma hipótese foi descartada, abrangendo desde duplo homicídio até causas naturais. Curiosamente, dois cães da família sobreviveram e foram resgatados pelas autoridades.

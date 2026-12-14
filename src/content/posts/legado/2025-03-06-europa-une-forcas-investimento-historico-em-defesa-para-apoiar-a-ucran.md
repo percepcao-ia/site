@@ -4,7 +4,7 @@ description: "Em um momento que redefine a segurança europeia, os líderes da U
 date: 2025-03-06T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Thierry-Monasse-768x512.jpg
+image: /midia/legado/2025-03/thierry-monasse-768x512.jpg
 ---
 
 Em um momento que redefine a segurança europeia, os líderes da União Europeia se reuniram em uma cúpula extraordinária em Bruxelas e concordaram em um plano ambicioso de €800 bilhões para reforçar a defesa do continente. Esta decisão surge após a suspensão da ajuda militar dos Estados Unidos à Ucrânia pelo presidente Donald Trump, destacando a necessidade urgente de a Europa assumir um papel mais ativo em sua própria segurança. Ursula von der Leyen, presidente da Comissão Europeia, classificou essa iniciativa como um “marco histórico” para a Europa e para a Ucrânia.

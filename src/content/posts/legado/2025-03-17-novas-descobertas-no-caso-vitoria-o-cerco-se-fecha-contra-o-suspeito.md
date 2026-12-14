@@ -4,7 +4,7 @@ description: "As investigações sobre o assassinato de Vitória Regina de Souza
 date: 2025-03-17T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Vitoria-3.jpg
+image: /midia/legado/2025-03/vitoria-3.jpg
 ---
 
 As investigações sobre o assassinato de Vitória Regina de Souza avançam, e novos indícios reforçam a suspeita contra Maicol Antonio Sales dos Santos. Exames periciais revelaram fios de cabelo e manchas suspeitas de sangue no carro do investigado, que agora passam por análise de DNA. Além disso, registros telefônicos indicam que Maicol monitorava Vitória em tempo real no dia do crime, acessando postagens dela minutos antes de seu desaparecimento.

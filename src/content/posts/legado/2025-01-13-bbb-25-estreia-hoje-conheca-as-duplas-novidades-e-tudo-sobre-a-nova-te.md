@@ -4,7 +4,7 @@ description: "Prepare-se para a estreia do ‘Big Brother Brasil 25’ hoje, 13 
 date: 2025-01-13T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Foto-Globo_Fabio-Rocha.jpg
+image: /midia/legado/2025-01/foto-globo-fabio-rocha.jpg
 ---
 
 Prepare-se para a estreia do ‘Big Brother Brasil 25’ hoje, 13 de janeiro de 2025, às 22h30 na TV Globo. Esta edição promete revolucionar o reality com uma dinâmica inédita: os participantes competirão em duplas, formadas por familiares, amigos ou casais, trazendo uma nova camada de estratégia e emoção ao jogo.

@@ -4,7 +4,7 @@ description: "Imagine poder acessar crédito consignado com condições mais fav
 date: 2025-01-29T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_ternopil-ukraine-may-20-2022-comprovante-de-arrecadacao_13251223-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-ternopil-ukraine-may-20-2022-comprovante-de-arrecadacao-13251223-768x51.jpg
 ---
 
 Imagine poder acessar crédito consignado com condições mais favoráveis, utilizando o saldo do seu FGTS como garantia. Essa é a proposta que o governo federal, liderado pelo presidente Luiz Inácio Lula da Silva, está prestes a apresentar aos principais bancos do país, incluindo Banco do Brasil, Caixa Econômica Federal, Santander, Itaú e Bradesco. O objetivo é ampliar o acesso ao crédito para trabalhadores da iniciativa privada, oferecendo taxas de juros mais atrativas e condições facilitadas.

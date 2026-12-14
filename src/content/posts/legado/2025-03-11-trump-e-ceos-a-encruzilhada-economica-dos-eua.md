@@ -4,7 +4,7 @@ description: "Nesta terça-feira, 11 de março de 2025, Donald Trump 🇺🇸 se
 date: 2025-03-11T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Kenny-Holston_Pool-Reuters.jpg
+image: /midia/legado/2025-03/kenny-holston-pool-reuters.jpg
 ---
 
 Nesta terça-feira, 11 de março de 2025, Donald Trump 🇺🇸 se reúne com mais de 100 CEOs das maiores empresas dos EUA na Business Roundtable, em Washington.

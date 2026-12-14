@@ -4,7 +4,7 @@ description: "O mundo do rap 🎤 foi surpreendido na manhã desta quarta-feira 
 date: 2025-02-26T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Oruam-1-768x505.jpg
+image: /midia/legado/2025-02/oruam-1-768x505.jpg
 ---
 
 O mundo do rap 🎤 foi surpreendido na manhã desta quarta-feira (26), com a prisão em flagrante de Oruam 🚔. O rapper foi detido em sua casa no Rio de Janeiro 🏠 por esconder um foragido da Justiça ⚖️, identificado como Yuri Pereira Gonçalves. O homem tinha um mandado de prisão por envolvimento com organização criminosa, e a operação foi realizada pela Delegacia de Repressão a Entorpecentes (DRE).

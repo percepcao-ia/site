@@ -4,7 +4,7 @@ description: "A expectativa é alta para o julgamento que se inicia nesta terça
 date: 2025-03-24T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/STF-1-1024x683.jpg
+image: /midia/legado/2025-03/stf-1-1024x683.jpg
 ---
 
 A expectativa é alta para o julgamento que se inicia nesta terça-feira (25), quando a Primeira Turma do STF decidirá se aceita a denúncia contra o ex-presidente Jair Bolsonaro e sete de seus aliados. A PGR acusa esse grupo de tentar subverter a ordem democrática após as eleições de 2022.​

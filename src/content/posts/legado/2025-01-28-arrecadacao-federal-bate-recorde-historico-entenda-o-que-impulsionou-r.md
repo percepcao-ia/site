@@ -4,7 +4,7 @@ description: "Em 2024, a arrecadação de tributos federais no Brasil alcançou 
 date: 2025-01-28T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_stock-market-investment-trading-financial-coin-and-brazil_51019093-1024x683.jpg
+image: /midia/legado/2025-01/vecteezy-stock-market-investment-trading-financial-coin-and-brazil-51019093-1024.jpg
 ---
 
 Em 2024, a arrecadação de tributos federais no Brasil alcançou o maior patamar da história: R$ 2,709 trilhões. O crescimento de 9,5% em relação ao ano anterior, descontando a inflação, reflete um aquecimento econômico significativo, com o PIB crescendo 3,5% no período. Esse desempenho impressionante foi impulsionado pelo aumento na produção industrial, no consumo de bens e serviços, na massa salarial e nas importações.

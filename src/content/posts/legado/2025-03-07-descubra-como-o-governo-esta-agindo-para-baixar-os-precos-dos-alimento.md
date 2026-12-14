@@ -4,7 +4,7 @@ description: "Você já imaginou ir ao supermercado e gastar menos na compra do 
 date: 2025-03-07T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Cadu-Gomes-VPR-768x511.jpg
+image: /midia/legado/2025-03/cadu-gomes-vpr-768x511.jpg
 ---
 
 Você já imaginou ir ao supermercado e gastar menos na compra do mês? 🛍️💰 Em 6 de março de 2025, o governo federal anunciou um conjunto de medidas estratégicas para conter a escalada dos preços dos alimentos, garantindo mais acessibilidade para os brasileiros. A principal ação envolve a eliminação das alíquotas de importação de nove produtos essenciais 🍽️📉.

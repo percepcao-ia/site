@@ -4,7 +4,7 @@ description: "Em 2024, o Brasil destacou-se no cenário global de Inteligência 
 date: 2025-01-17T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/DALL·E-2025-01-17-16.21.24-A-minimalistic-digital-art-piece-representing-Brazils-leadership-in-artificial-intelligence-usage.-The-image-features-a-modern-sleek-map-of-Brazil-w-768x439.webp
+image: /midia/legado/2025-01/dalle-2025-01-17-16-21-24-a-minimalistic-digital-art-piece-representing-brazils.webp
 ---
 
 Em 2024, o Brasil destacou-se no cenário global de Inteligência Artificial (IA), com 54% dos brasileiros utilizando IA generativa, superando a média mundial de 48%.

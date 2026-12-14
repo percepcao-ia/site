@@ -4,7 +4,7 @@ description: "A tranquilidade dos moradores do Itaim Bibi foi abalada recentemen
 date: 2025-02-18T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Mainha.jpg
+image: /midia/legado/2025-02/mainha.jpg
 ---
 
 A tranquilidade dos moradores do Itaim Bibi foi abalada recentemente por uma série de assaltos violentos, culminando no assassinato do ciclista Vitor Medrado, de 46 anos, em frente ao Parque do Povo na última quinta-feira (13). Em resposta, a Polícia Civil de São Paulo intensificou as investigações e, nesta terça-feira (18), prendeu Suedna Barbosa Carneiro, de 41 anos, conhecida como “Mainha do Crime”, apontada como a líder da quadrilha responsável por esses delitos.

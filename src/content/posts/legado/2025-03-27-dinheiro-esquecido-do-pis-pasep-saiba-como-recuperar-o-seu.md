@@ -4,7 +4,7 @@ description: "Imagine descobrir que você tem uma quantia esquecida esperando pa
 date: 2025-03-27T09:05:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-03/vecteezy_cassilandia-mato-grosso-do-sul-brazil-2021-new-two_3751629-1-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-cassilandia-mato-grosso-do-sul-brazil-2021-new-two-3751629-1-1024x683.jpg
 ---
 
 Imagine descobrir que você tem uma quantia esquecida esperando para ser resgatada! Pois é exatamente isso que está acontecendo com milhões de brasileiros. A partir desta sexta-feira, 28 de março de 2025, o governo inicia o pagamento dos valores remanescentes das cotas do extinto Fundo PIS/Pasep. Ao todo, cerca de 10,5 milhões de pessoas têm direito a sacar parte dos R$ 26 bilhões disponíveis. O valor médio por beneficiário é de R$ 2.800, variando conforme o tempo de serviço e a remuneração recebida entre 1971 e 1988.

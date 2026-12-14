@@ -4,7 +4,7 @@ description: "A madrugada de 18 de março de 2025 marcou uma nova e trágica esc
 date: 2025-03-18T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/Omar-AL-AFP-768x432.jpg
+image: /midia/legado/2025-03/omar-al-afp-768x432.jpg
 ---
 
 A madrugada de 18 de março de 2025 marcou uma nova e trágica escalada no conflito entre Israel e o Hamas. Após quase dois meses de um cessar-fogo frágil, forças israelenses lançaram uma ofensiva massiva sobre a Faixa de Gaza, resultando em mais de 400 mortos e aproximadamente 660 feridos, segundo o Ministério da Saúde palestino.

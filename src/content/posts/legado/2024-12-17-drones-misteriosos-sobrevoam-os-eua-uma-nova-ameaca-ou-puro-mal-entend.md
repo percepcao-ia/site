@@ -4,7 +4,7 @@ description: "Nos últimos dias, uma onda de avistamentos de drones não identif
 date: 2024-12-17T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Brian-Glenn_TMX_AP_via_CNN-Newsource-768x428.jpg
+image: /midia/legado/2024-12/brian-glenn-tmx-ap-via-cnn-newsource-768x428.jpg
 ---
 
 Nos últimos dias, uma onda de avistamentos de drones não identificados tem deixado os Estados Unidos em alerta. De Nova York ao Colorado, pelo menos oito estados já relataram casos que variam entre voos sobre bairros residenciais e aproximações perigosas em infraestruturas sensíveis, como bases militares e aeroportos. Em um dos episódios mais preocupantes, um aeroporto em Nova York precisou interromper temporariamente suas atividades, reacendendo questionamentos sobre a segurança aérea.

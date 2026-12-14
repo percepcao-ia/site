@@ -4,7 +4,7 @@ description: "Imagine encontrar um dos cinco baús de tesouro escondidos por Jon
 date: 2024-12-06T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_the-pirates-treasure-in-the-cave-with_23291581-768x384.jpg
+image: /midia/legado/2024-12/vecteezy-the-pirates-treasure-in-the-cave-with-23291581-768x384.jpg
 ---
 
 Imagine encontrar um dos cinco baús de tesouro escondidos por Jon Collins-Black, milionário americano que fez fortuna com Bitcoin. Inspirado pela famosa caça ao tesouro de Forrest Fenn, Collins-Black lançou um desafio emocionante em todo o território dos EUA. Esses baús, avaliados em mais de US$ 2 milhões, guardam itens incríveis: um broche de diamantes e safiras que pertenceu a Jacqueline Kennedy, estatuetas raras de Pokémon, um bitcoin avaliado em US$ 100 mil, e até artefatos históricos e joias preciosas.

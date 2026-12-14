@@ -4,7 +4,7 @@ description: "A Meta, gigante tecnológica liderada por Mark Zuckerberg, surpree
 date: 2025-01-10T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Meta-1024x576.jpg
+image: /midia/legado/2025-01/meta-1024x576.jpg
 ---
 
 A Meta, gigante tecnológica liderada por Mark Zuckerberg, surpreendeu o mundo ao anunciar, em 10 de janeiro de 2025, o encerramento imediato de seus principais programas de Diversidade, Equidade e Inclusão (DEI). Essa decisão abrupta inclui o fim de iniciativas de contratação, treinamento e seleção de fornecedores voltadas para a diversidade. Em um memorando interno, Janelle Gale, vice-presidente de recursos humanos, justificou a medida citando mudanças no cenário legal e político dos Estados Unidos, além de controvérsias em torno do termo ‘DEI’.

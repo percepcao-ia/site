@@ -4,7 +4,7 @@ description: "O futebol, paixão que une multidões, enfrenta desafios significa
 date: 2025-03-25T09:05:00-03:00
 category: Esportes
 legacy: true
-image: /midia/legado/2025-03/vecteezy_football-cup-competition-between-the-national-argentine-and_15604193-1024x683.jpg
+image: /midia/legado/2025-03/vecteezy-football-cup-competition-between-the-national-argentine-and-15604193-10.jpg
 ---
 
 O futebol, paixão que une multidões, enfrenta desafios significativos relacionados ao racismo e à discriminação. Recentemente, a Associação do Futebol Argentino (AFA) tomou uma iniciativa louvável ao lançar uma campanha antirracista antes do aguardado confronto entre Brasil e Argentina, em Buenos Aires. A mensagem, direcionada a todos os torcedores e à sociedade em geral, buscava conscientizar sobre a importância do respeito mútuo e da erradicação de atitudes preconceituosas nos estádios.

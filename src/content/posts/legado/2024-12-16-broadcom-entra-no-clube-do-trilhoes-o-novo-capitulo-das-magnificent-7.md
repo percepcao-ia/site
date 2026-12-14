@@ -4,7 +4,7 @@ description: "A Broadcom Inc., gigante dos semicondutores, acaba de entrar para 
 date: 2024-12-16T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Reuters-768x511.png
+image: /midia/legado/2024-12/reuters-768x511.png
 ---
 
 A Broadcom Inc., gigante dos semicondutores, acaba de entrar para o seleto clube das empresas que valem mais de 1 trilhão de dólares, desafiando a hegemonia das “Magnificent 7”. Com um crescimento de 220% na receita proveniente de inteligência artificial (IA) no último ano, a Broadcom aproveita o boom da demanda por chips de alta performance. Suas ações subiram 96% desde junho de 2024, acumulando um impressionante salto de 78% no último ano.

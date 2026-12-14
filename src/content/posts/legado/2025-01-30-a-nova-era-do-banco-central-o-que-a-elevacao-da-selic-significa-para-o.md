@@ -4,7 +4,7 @@ description: "Em uma decisão que promete impactar diretamente a vida dos brasil
 date: 2025-01-30T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Canal-Gov.jpg
+image: /midia/legado/2025-01/canal-gov.jpg
 ---
 
 Em uma decisão que promete impactar diretamente a vida dos brasileiros, o Banco Central, sob a nova liderança de Gabriel Galípolo, elevou a taxa Selic para 13,25% em 29 de janeiro de 2025. O presidente Luiz Inácio Lula da Silva afirmou que essa medida já era esperada, destacando a competência de Galípolo à frente da instituição. Mas o que essa mudança significa para você?

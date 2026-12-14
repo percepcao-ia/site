@@ -4,7 +4,7 @@ description: "A partir de hoje, 3 de fevereiro de 2025, o Banco Central implemen
 date: 2025-02-03T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_men-pay-annual-life-insurance-money-through-bank_20808999-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-men-pay-annual-life-insurance-money-through-bank-20808999-768x512.jpg
 ---
 
 A partir de hoje, 3 de fevereiro de 2025, o Banco Central implementa novas regras que revolucionam o pagamento de boletos no Brasil. Agora, é possível quitar seus boletos utilizando o Pix, através de um QR Code específico inserido no próprio documento. Essa inovação promete trazer mais agilidade, segurança e praticidade às transações financeiras do dia a dia.

@@ -4,7 +4,7 @@ description: "Em uma noite histórica no Caesars Superdome, em Nova Orleans, o P
 date: 2025-02-10T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Eggles-768x512.jpg
+image: /midia/legado/2025-02/eggles-768x512.jpg
 ---
 
 Em uma noite histórica no Caesars Superdome, em Nova Orleans, o Philadelphia Eagles brilhou intensamente ao derrotar o Kansas City Chiefs por 40 a 22, conquistando seu segundo título de Super Bowl e impedindo o tão aguardado tricampeonato consecutivo dos Chiefs. O quarterback Jalen Hurts liderou a equipe com maestria, acumulando 221 jardas aéreas, dois touchdowns e uma corrida para touchdown, sendo eleito o MVP da partida.

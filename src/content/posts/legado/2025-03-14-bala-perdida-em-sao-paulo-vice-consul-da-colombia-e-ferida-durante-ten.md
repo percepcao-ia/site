@@ -4,7 +4,7 @@ description: "Imagine caminhar pelas ruas de uma cidade vibrante como São Paulo
 date: 2025-03-14T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Imagem_USCPlay.jpg
+image: /midia/legado/2025-03/imagem-uscplay.jpg
 ---
 
 Imagine caminhar pelas ruas de uma cidade vibrante como São Paulo e, de repente, ser inesperadamente envolvido em um tiroteio. Foi exatamente isso que aconteceu com Claudia Ortiz Vaca, vice-cônsul da Colômbia, na manhã desta sexta-feira (14), na movimentada Avenida Nove de Julho.

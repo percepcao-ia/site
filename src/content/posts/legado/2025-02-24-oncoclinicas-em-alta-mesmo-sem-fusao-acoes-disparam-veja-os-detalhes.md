@@ -4,7 +4,7 @@ description: "Uma reviravolta inesperada no setor de saúde 💉! A Dasa e a Ami
 date: 2025-02-24T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Onco-768x464.jpg
+image: /midia/legado/2025-02/onco-768x464.jpg
 ---
 
 Uma reviravolta inesperada no setor de saúde 💉! A Dasa e a Amil desistiram da fusão com a Oncoclínicas (ONCO3), e o motivo principal está no alto endividamento da companhia, que gira em torno de R$ 6 bilhões 💰. O atual cenário de juros elevados também pesou na decisão. No entanto, isso abriu espaço para um novo protagonista: Nelson Tanure, empresário conhecido por sua postura ativa em empresas nas quais é acionista. Será que ele trará mudanças para a Oncoclínicas? 🤔

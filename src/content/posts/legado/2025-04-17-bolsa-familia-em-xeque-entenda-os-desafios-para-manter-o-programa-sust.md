@@ -4,7 +4,7 @@ description: "O Bolsa Família, um dos pilares da assistência social no Brasil 
 date: 2025-04-17T09:01:00-03:00
 category: Economia
 legacy: true
-image: /midia/legado/2025-04/Bolsa-Familia-768x512.png
+image: /midia/legado/2025-04/bolsa-familia-768x512.png
 ---
 
 O Bolsa Família, um dos pilares da assistência social no Brasil 🇧🇷, está passando por um momento de alerta. Embora essencial para milhões de brasileiros, especialistas estão preocupados com sua sustentabilidade a longo prazo. O problema? O crescimento contínuo dos gastos obrigatórios e a falta de controle mais rígido podem comprometer o orçamento federal nos próximos anos 🧮.

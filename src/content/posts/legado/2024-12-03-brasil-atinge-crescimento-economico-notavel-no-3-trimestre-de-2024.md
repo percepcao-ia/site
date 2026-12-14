@@ -4,7 +4,7 @@ description: "O PIB brasileiro cresceu 0,9% no terceiro trimestre de 2024, igual
 date: 2024-12-03T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_bangkok-thailand-december-10-2023-brazil-map-in-world-map_39855246-768x512.jpg
+image: /midia/legado/2024-12/vecteezy-bangkok-thailand-december-10-2023-brazil-map-in-world-map-39855246-768x.jpg
 ---
 
 O PIB brasileiro cresceu 0,9% no terceiro trimestre de 2024, igualando o desempenho da China e ficando atrás apenas da Indonésia (1,5%) e do México (1,1%) no G20. Esse avanço reflete a expansão dos setores de serviços (+0,9%) e indústria (+0,6%), enquanto a agropecuária apresentou retração de 0,9%.

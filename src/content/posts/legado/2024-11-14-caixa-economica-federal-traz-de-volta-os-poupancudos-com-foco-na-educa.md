@@ -4,7 +4,7 @@ description: "A Caixa Econômica Federal relançou os icônicos “Poupançudos�
 date: 2024-11-14T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Ponpancudos.jpg
+image: /midia/legado/2024-11/ponpancudos.jpg
 ---
 
 A Caixa Econômica Federal relançou os icônicos “Poupançudos”, mascotes criados em 2006, com uma campanha direcionada à educação financeira de crianças e adolescentes. A estratégia visa reaproximar o público jovem do hábito de poupar, enquanto moderniza a abordagem com personagens mais inclusivos e representativos.

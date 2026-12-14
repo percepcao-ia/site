@@ -4,7 +4,7 @@ description: "No coração da pacata Veldhoven, na Holanda, uma empresa de 46 mi
 date: 2025-03-18T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-03/ASML.jpg
+image: /midia/legado/2025-03/asml.jpg
 ---
 
 No coração da pacata Veldhoven, na Holanda, uma empresa de 46 mil habitantes, a ASML, emergiu como protagonista silenciosa da revolução tecnológica que vivemos. 🏙️ Fundada em 1984 como uma joint venture entre a Philips e a ASM International, a ASML trilhou um caminho de inovação que a posicionou como líder incontestável na fabricação de máquinas de litografia ultravioleta extrema (EUV). 🛠️ Essas máquinas são essenciais para a produção dos chips semicondutores mais avançados, componentes fundamentais em dispositivos que vão desde eletrodomésticos inteligentes até veículos autônomos e, principalmente, no desenvolvimento da inteligência artificial. 🚗💡

@@ -4,7 +4,7 @@ description: "A batalha legal entre a plataforma de vídeos Rumble, o grupo de m
 date: 2025-02-27T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Moraes-1.jpg
+image: /midia/legado/2025-02/moraes-1.jpg
 ---
 
 A batalha legal entre a plataforma de vídeos Rumble, o grupo de mídia de Donald Trump e o Supremo Tribunal Federal (STF) do Brasil acaba de ganhar um novo capítulo, com um triunfo inusitado para as plataformas digitais americanas. 🌍 Em uma decisão surpreendente, o Tribunal Distrital dos EUA para o Distrito Central da Flórida declarou que as ordens do ministro Alexandre de Moraes, do STF, não possuem jurisdição sobre empresas americanas e, portanto, a plataforma Rumble não está obrigada a seguir suas determinações. ⚖️

@@ -4,7 +4,7 @@ description: "magine uma solução que transforme uma viagem de uma hora em apen
 date: 2025-02-26T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Santos-768x440.png
+image: /midia/legado/2025-02/santos-768x440.png
 ---
 
 magine uma solução que transforme uma viagem de uma hora em apenas dois minutos! 🚗💨 Essa é a promessa do novo túnel que conectará Santos ao Guarujá 🌉, uma obra aguardada há décadas pelos moradores da Baixada Santista 🏙️. Hoje, 26 de fevereiro de 2025, o Tribunal de Contas da União (TCU) aprovou ✅ o convênio firmado entre o presidente Lula 🇧🇷 e o governador de São Paulo, Tarcísio de Freitas 🤝, permitindo o avanço deste projeto tão esperado.

@@ -4,7 +4,7 @@ description: "🎄💸 Nos últimos quatro anos, o custo da ceia de Natal no Bra
 date: 2024-12-23T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_close-up-of-man-slicing-roasted-chicken_4623743-768x512.jpg
+image: /midia/legado/2024-12/vecteezy-close-up-of-man-slicing-roasted-chicken-4623743-768x512.jpg
 ---
 
 🎄💸

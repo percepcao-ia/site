@@ -4,7 +4,7 @@ description: "Um trem de carga descarrilou na madrugada desta quarta-feira (18) 
 date: 2024-12-18T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Descarrilhamento-768x432.jpg
+image: /midia/legado/2024-12/descarrilhamento-768x432.jpg
 ---
 
 Um trem de carga descarrilou na madrugada desta quarta-feira (18) próximo à estação Brás, paralisando parcialmente a circulação das linhas 11-Coral e 12-Safira da CPTM. O incidente bloqueou três vias e gerou superlotação em plataformas, forçando muitos passageiros a adiarem seus compromissos.

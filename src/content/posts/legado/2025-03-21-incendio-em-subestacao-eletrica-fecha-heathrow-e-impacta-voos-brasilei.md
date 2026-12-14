@@ -4,7 +4,7 @@ description: "Nesta sexta-feira (21), um incêndio de grandes proporções 🔥 
 date: 2025-03-21T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_airplane-in-sky-background-illustration_23570267-768x430.jpg
+image: /midia/legado/2025-03/vecteezy-airplane-in-sky-background-illustration-23570267-768x430.jpg
 ---
 
 Nesta sexta-feira (21), um incêndio de grandes proporções 🔥 atingiu uma subestação elétrica em Hayes, oeste de Londres, provocando um apagão ⚡ que paralisou totalmente o Aeroporto de Heathrow ✈️.

@@ -4,7 +4,7 @@ description: "🌍 Europa busca redefinir alianças diante da nova política ext
 date: 2025-02-24T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_europe-flags-detail_6180860-768x509.jpg
+image: /midia/legado/2025-02/vecteezy-europe-flags-detail-6180860-768x509.jpg
 ---
 
 🌍 Europa busca redefinir alianças diante da nova política externa dos EUA 🌍

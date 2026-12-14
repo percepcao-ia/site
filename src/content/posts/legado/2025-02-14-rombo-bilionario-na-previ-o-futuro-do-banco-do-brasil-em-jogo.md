@@ -4,7 +4,7 @@ description: "😱 Você sabia que a Previ, o fundo de pensão dos funcionários
 date: 2025-02-14T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/BB-1024x612.jpg
+image: /midia/legado/2025-02/bb-1024x612.jpg
 ---
 
 😱 Você sabia que a Previ, o fundo de pensão dos funcionários do Banco do Brasil, registrou um déficit de R$ 14 bilhões em 2024? 💸 Esse rombo pode ter impacto direto no desempenho do Banco do Brasil, uma das maiores instituições financeiras do país, conhecida pela sua forte distribuição de dividendos na B3. 📉

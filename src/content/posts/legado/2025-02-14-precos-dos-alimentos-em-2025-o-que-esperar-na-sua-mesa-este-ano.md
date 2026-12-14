@@ -4,7 +4,7 @@ description: "Você está preparado para as mudanças nos preços dos alimentos 
 date: 2025-02-14T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_grilled-meat-on-a-wooden-table_23809403-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-grilled-meat-on-a-wooden-table-23809403-768x512.jpg
 ---
 
 Você está preparado para as mudanças nos preços dos alimentos em 2025? 🍽️ O Ministério da Fazenda revelou boas notícias: a previsão é de uma desaceleração nos preços de itens essenciais como carnes 🥩, arroz 🍚 e feijão 🥄 até o final deste ano. Isso se deve, principalmente, a um cenário favorável de clima 🌱 e uma produção agrícola robusta, que deve equilibrar a oferta e a demanda desses produtos. ✅

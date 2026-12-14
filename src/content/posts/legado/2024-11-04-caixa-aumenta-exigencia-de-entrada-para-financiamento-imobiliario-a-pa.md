@@ -4,7 +4,7 @@ description: "A Caixa Econômica Federal anunciou mudanças significativas nas r
 date: 2024-11-04T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Caixa-768x458.jpg
+image: /midia/legado/2024-11/caixa-768x458.jpg
 ---
 
 A Caixa Econômica Federal anunciou mudanças significativas nas regras para financiamento imobiliário, que entram em vigor nesta sexta-feira (1º). Agora, para quem deseja adquirir imóveis financiados, será necessário um valor de entrada maior. A medida visa reduzir os riscos de inadimplência e ajustar as políticas do banco em resposta às condições econômicas atuais, como a alta da inflação e dos juros, que impactam diretamente o setor imobiliário e a capacidade de pagamento dos consumidores.

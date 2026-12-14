@@ -4,7 +4,7 @@ description: "A Polícia Federal (PF) indiciou um homem conhecido como “Colôm
 date: 2024-11-04T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Foto_Rede-Amazonica.jpg
+image: /midia/legado/2024-11/foto-rede-amazonica.jpg
 ---
 
 A Polícia Federal (PF) indiciou um homem conhecido como “Colômbia” como o mandante das mortes do indigenista Bruno Pereira e do jornalista britânico Dom Phillips, assassinados na Amazônia em 2022. O relatório da PF, encaminhado à Justiça, aponta “Colômbia” como o financiador de uma organização criminosa local, responsável pelo fornecimento dos cartuchos utilizados nas execuções e pela coordenação na ocultação dos corpos das vítimas. Além dele, outras oito pessoas foram indiciadas por envolvimento no crime, incluindo suspeitos de participação direta nas execuções e na tentativa de apagar evidências.

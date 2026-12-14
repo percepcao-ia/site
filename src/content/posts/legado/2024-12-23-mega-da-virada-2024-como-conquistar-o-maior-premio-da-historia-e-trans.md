@@ -4,7 +4,7 @@ description: "Imagine começar 2025 com R$ 600 milhões na conta! A Mega da Vira
 date: 2024-12-23T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Mega-Virada.jpg
+image: /midia/legado/2024-12/mega-virada.jpg
 ---
 
 Imagine começar 2025 com R$ 600 milhões na conta! A Mega da Virada deste ano promete o maior prêmio da história, e você pode ser o próximo milionário. As apostas já estão abertas e podem ser feitas até as 18h do dia 31 de dezembro. O sorteio ocorrerá às 20h do mesmo dia, com transmissão ao vivo pela TV Globo e pelo canal da Caixa no YouTube.

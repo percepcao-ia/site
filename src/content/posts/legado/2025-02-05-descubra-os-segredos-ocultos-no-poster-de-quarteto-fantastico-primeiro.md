@@ -4,7 +4,7 @@ description: "A Marvel Studios recentemente revelou o pôster de “Quarteto Fan
 date: 2025-02-05T09:04:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Quarteto.jpg
+image: /midia/legado/2025-02/quarteto.jpg
 ---
 
 A Marvel Studios recentemente revelou o pôster de “Quarteto Fantástico: Primeiros Passos”, gerando uma onda de discussões nas redes sociais. Observadores atentos identificaram detalhes intrigantes, como rostos duplicados e personagens com apenas quatro dedos, levantando suspeitas sobre o uso de inteligência artificial (IA) na criação da arte. Diante da controvérsia, um porta-voz da Marvel negou categoricamente a utilização de IA no desenvolvimento do pôster.

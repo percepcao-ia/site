@@ -4,7 +4,7 @@ description: "Em uma reviravolta diplomática, os Estados Unidos e a Rússia rea
 date: 2025-02-18T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Spencer-Plat_Getty-Via-AFP.jpg
+image: /midia/legado/2025-02/spencer-plat-getty-via-afp.jpg
 ---
 
 Em uma reviravolta diplomática, os Estados Unidos e a Rússia realizaram, nesta terça-feira (18/02/2025), uma reunião em Riade, Arábia Saudita, com o objetivo de negociar o fim da guerra na Ucrânia. O encontro, que contou com a presença do secretário de Estado dos EUA, Marco Rubio, e do ministro das Relações Exteriores da Rússia, Sergei Lavrov, resultou na decisão de formar equipes de alto nível para trabalhar em um acordo de paz e explorar oportunidades econômicas no período pós-conflito. Notavelmente, representantes ucranianos e europeus não foram incluídos nas discussões, o que gerou críticas e apreensão por parte desses atores.

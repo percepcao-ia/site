@@ -4,7 +4,7 @@ description: "O cenário comercial internacional está prestes a sofrer uma revi
 date: 2025-04-01T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-04/EFE-768x432.jpg
+image: /midia/legado/2025-04/efe-768x432.jpg
 ---
 
 O cenário comercial internacional está prestes a sofrer uma reviravolta significativa com o anúncio iminente do presidente dos Estados Unidos, Donald Trump, sobre a implementação de tarifas recíprocas.

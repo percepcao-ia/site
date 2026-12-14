@@ -4,7 +4,7 @@ description: "Imagine o impacto de uma das plataformas mais populares do mundo n
 date: 2025-01-14T09:05:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/DALL·E-2025-01-14-15.39.10-A-clean-and-modern-16_9-minimalistic-illustration.-The-background-features-the-United-States-flag-subtly-blended-while-the-TikTok-logo-is-prominently-1024x585.webp
+image: /midia/legado/2025-01/dalle-2025-01-14-15-39-10-a-clean-and-modern-16-9-minimalistic-illustration-the.webp
 ---
 
 Imagine o impacto de uma das plataformas mais populares do mundo nas mãos de Elon Musk! Autoridades chinesas estão debatendo a venda das operações do TikTok nos Estados Unidos para o magnata, caso a empresa não consiga evitar a proibição iminente no país.

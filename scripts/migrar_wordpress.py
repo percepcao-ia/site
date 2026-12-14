@@ -117,7 +117,9 @@ def main():
             first = first or slug
             image = None
             if s["img"] and not a.sem_imagens:
-                name = s["img"].split("?")[0].rsplit("/", 1)[-1]
+                orig = s["img"].split("?")[0].rsplit("/", 1)[-1]
+                stem, _, ext = orig.rpartition(".")
+                name = f"{slugify(stem, 80) or 'imagem'}.{ext.lower()}"  # nome ASCII curto
                 dest = MEDIA / date[:7] / name
                 if not dest.exists():
                     try:

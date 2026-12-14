@@ -4,7 +4,7 @@ description: "Nesta terça-feira, 18 de fevereiro de 2025, os Estúdios Globo, l
 date: 2025-02-18T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Globo-768x424.jpg
+image: /midia/legado/2025-02/globo-768x424.jpg
 ---
 
 Nesta terça-feira, 18 de fevereiro de 2025, os Estúdios Globo, localizados na Zona Oeste do Rio de Janeiro, foram palco de um incêndio que destruiu parte da cidade cenográfica destinada à nova novela das 19h, “Dona de Mim”. O incidente ocorreu durante a tarde, momento em que diversos profissionais estavam no local, incluindo atores, produtores e técnicos. As chamas se alastraram rapidamente, causando apreensão e levando à evacuação imediata da área afetada. Felizmente, não houve registro de feridos.

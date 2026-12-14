@@ -4,7 +4,7 @@ description: "Nesta quinta-feira (12/12/2024), a Stanley, renomada marca de garr
 date: 2024-12-12T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Stalley.jpg
+image: /midia/legado/2024-12/stalley.jpg
 ---
 
 Nesta quinta-feira (12/12/2024), a Stanley, renomada marca de garrafas térmicas, anunciou a retirada de 2,6 milhões de produtos do mercado após 38 casos de queimaduras serem relatados. A Comissão de Segurança de Produtos de Consumo dos EUA identificou falhas nas roscas das tampas dos modelos Switchback e Trigger Action, alertando para o risco de vazamentos de líquidos quentes. Desde o início do ano, a Stanley recebeu 91 reclamações semelhantes globalmente.

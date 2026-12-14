@@ -4,7 +4,7 @@ description: "Em uma reviravolta surpreendente, o presidente dos Estados Unidos,
 date: 2025-01-21T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/DALL·E-2025-01-21-10.37.04-A-simple-16_9-illustration-showing-the-TikTok-logo-alongside-the-American-flag.-Overlaying-them-is-a-bold-red-prohibition-symbol-circle-with-a-diagon-768x439.webp
+image: /midia/legado/2025-01/dalle-2025-01-21-10-37-04-a-simple-16-9-illustration-showing-the-tiktok-logo-alo.webp
 ---
 
 Em uma reviravolta surpreendente, o presidente dos Estados Unidos, Donald Trump, assinou uma ordem executiva em 20 de janeiro de 2025, adiando por 75 dias a proibição do TikTok no país. Essa decisão oferece à ByteDance, empresa chinesa proprietária do aplicativo, uma janela adicional para negociar uma solução que atenda às preocupações de segurança nacional levantadas pelo governo americano. Trump sugeriu que uma joint venture com 50% de participação americana seria o caminho ideal para manter o TikTok operando nos EUA, enfatizando que, sem sua aprovação, “não há TikTok”.

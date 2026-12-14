@@ -4,7 +4,7 @@ description: "A Eletrobras e a TIM Brasil firmaram um acordo estratégico para e
 date: 2024-11-18T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Tim-e-eletrobras.jpg
+image: /midia/legado/2024-11/tim-e-eletrobras.jpg
 ---
 
 A Eletrobras e a TIM Brasil firmaram um acordo estratégico para expandir o mercado livre de energia e explorar tecnologias inovadoras, como 5G e IoT. A parceria visa democratizar o acesso à energia renovável, permitindo que empresas de pequeno porte, como farmácias e supermercados, negociem diretamente com fornecedores. Em 2024, mais de 150 mil consumidores migraram para o mercado livre, e a previsão é que até 2030, 80 milhões de brasileiros façam parte deste sistema.

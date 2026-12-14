@@ -4,7 +4,7 @@ description: "Em um avanço crucial no caso que comoveu a comunidade ciclista e 
 date: 2025-03-19T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Reproducao-Globo_G1.jpg
+image: /midia/legado/2025-03/reproducao-globo-g1.jpg
 ---
 
 Em um avanço crucial no caso que comoveu a comunidade ciclista e a população de São Paulo, a Polícia Civil prendeu nesta quarta-feira (19) Jeferson de Souza Jesus, de 28 anos, conhecido como “Gordo da Paraisópolis”. Ele é apontado como o piloto da moto envolvida no latrocínio do ciclista Vitor Medrado, ocorrido em 13 de fevereiro em frente ao Parque do Povo, no Itaim Bibi. Na ocasião, Vitor, de 46 anos, foi abordado pelos criminosos, que o balearam antes de roubar seu celular, em um crime que chocou a cidade.

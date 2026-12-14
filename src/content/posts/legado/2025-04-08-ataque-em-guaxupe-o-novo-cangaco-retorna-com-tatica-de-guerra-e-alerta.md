@@ -4,7 +4,7 @@ description: "Na madrugada de 8 de abril de 2025, Guaxupé (MG), cidade tranquil
 date: 2025-04-08T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-04/Tv-Globo.jpg
+image: /midia/legado/2025-04/tv-globo.jpg
 ---
 
 Na madrugada de 8 de abril de 2025, Guaxupé (MG), cidade tranquila no sul de Minas, foi palco de uma ação ousada e altamente coordenada: criminosos fortemente armados atacaram simultaneamente o quartel da Polícia Militar e a agência da Caixa Econômica Federal. A operação, no estilo conhecido como “novo cangaço”, envolveu explosões, tiroteios 💥 e fuga estratégica, gerando medo na população e um forte aparato de resposta das forças de segurança 🚨.

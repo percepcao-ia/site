@@ -4,7 +4,7 @@ description: "Hoje, 14 de março de 2025, começa uma mudança importante para o
 date: 2025-03-14T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_the-raw-steak-on-the-black-background-with_22865553-768x512.jpg
+image: /midia/legado/2025-03/vecteezy-the-raw-steak-on-the-black-background-with-22865553-768x512.jpg
 ---
 
 Hoje, 14 de março de 2025, começa uma mudança importante para o bolso dos brasileiros! O governo federal eliminou os impostos de importação para alimentos essenciais, tornando-os mais acessíveis 🎉🛒.

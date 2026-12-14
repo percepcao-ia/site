@@ -4,7 +4,7 @@ description: "A COP29, sediada em Baku, Azerbaijão, concentra as atenções glo
 date: 2024-11-11T09:06:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Foto_TOFIK-BABAYEV_AFP.jpg
+image: /midia/legado/2024-11/foto-tofik-babayev-afp.jpg
 ---
 
 A COP29, sediada em Baku, Azerbaijão, concentra as atenções globais em temas cruciais para o futuro climático, buscando avanços em financiamentos e justiça climática. Líderes de diversos países se reúnem com o objetivo de definir novos mecanismos de financiamento que atendam às necessidades crescentes das nações em desenvolvimento. O desafio financeiro para o clima é imenso: estima-se que sejam necessários US$ 10 trilhões anuais até 2050 para mitigar os efeitos do aquecimento global, mas os recursos atuais estão longe dessa meta.

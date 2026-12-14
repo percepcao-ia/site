@@ -4,7 +4,7 @@ description: "Desde a posse de Donald Trump como presidente dos Estados Unidos e
 date: 2025-01-22T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/vecteezy_kharkov-ukraine-october-29-2021-iphone-12-pro-with-meta_13424010-1024x683.jpg
+image: /midia/legado/2025-01/vecteezy-kharkov-ukraine-october-29-2021-iphone-12-pro-with-meta-13424010-1024x6.jpg
 ---
 
 Desde a posse de Donald Trump como presidente dos Estados Unidos em 20 de janeiro de 2025, muitos usuários do Instagram e Facebook têm notado que estão seguindo automaticamente as contas oficiais do presidente (@POTUS), do vice-presidente JD Vance (@VP) e da primeira-dama Melania Trump (@FLOTUS). Essa situação gerou desconforto e questionamentos sobre uma possível imposição por parte da Meta. Celebridades como Demi Lovato expressaram frustração ao perceber que estavam seguindo essas contas sem consentimento prévio.

@@ -4,7 +4,7 @@ description: "A expressão “brain rot” (ou “cérebro podre”) foi eleita 
 date: 2024-12-02T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/DALL·E-2024-12-02-14.10.29-A-conceptual-digital-artwork-representing-the-concept-of-brain-rot.-The-scene-shows-a-human-brain-in-a-virtual-environment-decaying-with-digital-gl-768x439.webp
+image: /midia/legado/2024-12/dalle-2024-12-02-14-10-29-a-conceptual-digital-artwork-representing-the-concept.webp
 ---
 
 A expressão “brain rot” (ou “cérebro podre”) foi eleita pelo Dicionário Oxford como a palavra do ano de 2024. Com origem em 1854 no livro “Walden”, de Henry David Thoreau, o termo define a deterioração mental causada pelo consumo excessivo de conteúdos superficiais, como aqueles amplamente disseminados nas redes sociais. Em 2024, o termo ganhou relevância, com buscas crescendo 230% em relação ao ano anterior, impulsionadas pela preocupação com o impacto psicológico da hiperconexão.

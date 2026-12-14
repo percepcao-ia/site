@@ -4,7 +4,7 @@ description: "A Coca-Cola Brasil anunciou, em 13 de dezembro de 2024, um investi
 date: 2024-12-18T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/vecteezy_mountain-dew-code-red_30625086-1024x683.jpg
+image: /midia/legado/2024-12/vecteezy-mountain-dew-code-red-30625086-1024x683.jpg
 ---
 
 A Coca-Cola Brasil anunciou, em 13 de dezembro de 2024, um investimento de R$ 550 milhões na ampliação da fábrica de concentrados Recofarma, em Manaus, consolidando-a como a quarta maior operação da empresa no mundo.

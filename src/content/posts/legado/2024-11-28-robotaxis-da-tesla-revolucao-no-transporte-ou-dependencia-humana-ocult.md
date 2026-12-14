@@ -4,7 +4,7 @@ description: "Enquanto o mundo olha para a Tesla como sinônimo de inovação, s
 date: 2024-11-28T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2024-11/Tesla.jpg
+image: /midia/legado/2024-11/tesla.jpg
 ---
 
 Enquanto o mundo olha para a Tesla como sinônimo de inovação, seus robotáxis estão no centro de um debate. A promessa de veículos completamente autônomos parece distante, já que a empresa agora busca gamers e especialistas em teleoperação para dirigir remotamente seus veículos e humanoides. Essa decisão reflete uma abordagem híbrida para lidar com situações complexas enquanto a Inteligência Artificial (IA) ainda não alcança sua eficiência máxima.

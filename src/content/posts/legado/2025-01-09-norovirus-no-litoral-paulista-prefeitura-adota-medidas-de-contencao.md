@@ -4,7 +4,7 @@ description: "O surto de norovírus que atinge o litoral de São Paulo, com mais
 date: 2025-01-09T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Guaruja-768x406.jpg
+image: /midia/legado/2025-01/guaruja-768x406.jpg
 ---
 
 O surto de norovírus que atinge o litoral de São Paulo, com mais de 11 mil casos registrados, levou as prefeituras locais a intensificar ações de combate. Medidas incluem campanhas de conscientização sobre higiene, reforço na limpeza de áreas públicas e fiscalização de quiosques e lanchonetes para garantir a segurança alimentar.

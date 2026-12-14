@@ -4,7 +4,7 @@ description: "No dia 24 de novembro de 2024, cosmonautas russos enfrentaram um m
 date: 2024-11-28T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/DALL·E-2024-11-28-15.41.32-Uma-representacao-realista-da-Estacao-Espacial-Internacional-em-orbita-da-Terra-destacando-um-modulo-sendo-inspecionado-por-cosmonautas-com-elemento-1024x585.webp
+image: /midia/legado/2024-11/dalle-2024-11-28-15-41-32-uma-representacao-realista-da-estacao-espacial-interna.webp
 ---
 
 No dia 24 de novembro de 2024, cosmonautas russos enfrentaram um mistério inusitado na Estação Espacial Internacional (ISS): um odor incomum e gotículas detectadas na cápsula de carga Progress 90, recém-acoplada à estação. O evento gerou um bloqueio temporário do módulo Poisk e ativação de purificadores de ar. Segundo a NASA, a origem provável foi a liberação de gases de materiais internos, fenômeno conhecido como desgaseificação, amplificado pelas extremas condições espaciais.

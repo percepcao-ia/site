@@ -4,7 +4,7 @@ description: "Após dias de tensão, o dólar surpreendeu e fechou a R$ 5,98 nes
 date: 2024-11-29T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/vecteezy_financial-stock-exchange-forex-market-and-us-dollar_3733248-768x512.jpg
+image: /midia/legado/2024-11/vecteezy-financial-stock-exchange-forex-market-and-us-dollar-3733248-768x512.jpg
 ---
 
 Após dias de tensão, o dólar surpreendeu e fechou a R$ 5,98 nesta sexta-feira (29), marcando uma queda de 0,5%. O movimento foi impulsionado por declarações dos presidentes da Câmara, Arthur Lira, e do Senado, Rodrigo Pacheco, que adiaram para 2025 as discussões sobre mudanças na tabela do Imposto de Renda. A divisa, que chegou a atingir R$ 6,10 pela manhã, refletia o nervosismo do mercado diante do anúncio de isenção de IR para salários de até R$ 5 mil, que deve impactar as contas públicas em R$ 35 bilhões a partir de 2026, caso aprovada pelo Congresso.

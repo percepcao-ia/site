@@ -4,7 +4,7 @@ description: "Você já imaginou Xuxa, a eterna Rainha dos Baixinhos, de cabeça
 date: 2025-01-30T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Xuxa-Bruno-Rangel.jpg
+image: /midia/legado/2025-01/xuxa-bruno-rangel.jpg
 ---
 
 Você já imaginou Xuxa, a eterna Rainha dos Baixinhos, de cabeça raspada? Recentemente, a apresentadora compartilhou seu diagnóstico de alopecia androgenética, uma condição genética que provoca a queda progressiva dos cabelos. Aos 61 anos, Xuxa considera raspar completamente a cabeça, buscando libertar-se dos tratamentos contínuos e das expectativas alheias. “Minha vontade é passar máquina zero”, revelou durante sua participação no programa “Casa de Verão” com Eliana. Essa decisão permitiria que ela interrompesse o uso de medicamentos para conter a queda capilar, além de promover uma reflexão sobre os padrões de beleza impostos pela sociedade.

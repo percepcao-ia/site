@@ -4,7 +4,7 @@ description: "Já pensou em acessar o Word, Excel e PowerPoint sem pagar nada? �
 date: 2025-02-27T09:01:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/vecteezy_belgrade-serbia-march-9-2020-microsoft-website-on-the_4368234-768x512.jpg
+image: /midia/legado/2025-02/vecteezy-belgrade-serbia-march-9-2020-microsoft-website-on-the-4368234-768x512.jpg
 ---
 
 Já pensou em acessar o Word, Excel e PowerPoint sem pagar nada? 💰 A Microsoft está tornando isso realidade ao testar uma versão gratuita do Office para Windows, financiada por anúncios. 📢 Tradicionalmente, o uso completo do Office exige uma assinatura do Microsoft 365, mas essa nova proposta busca tornar essas ferramentas mais acessíveis a todos. 🖥️

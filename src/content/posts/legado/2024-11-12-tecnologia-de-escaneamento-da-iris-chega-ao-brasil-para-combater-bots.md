@@ -4,7 +4,7 @@ description: "Image : Juan Mabromata | AFP via Getty Images O projeto â€œWorldâ€
 date: 2024-11-12T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/Wordcoin.jpg
+image: /midia/legado/2024-11/wordcoin.jpg
 ---
 
 Image : Juan Mabromata | AFP via Getty Images

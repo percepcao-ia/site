@@ -4,7 +4,7 @@ description: "Você está preparado para o impacto no seu bolso? 💸 Em janeiro
 date: 2025-02-13T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_the-hand-of-the-banker-holds-the-house-key-home-and-land_18974193-1024x683.jpg
+image: /midia/legado/2025-02/vecteezy-the-hand-of-the-banker-holds-the-house-key-home-and-land-18974193-1024x.jpg
 ---
 
 Você está preparado para o impacto no seu bolso? 💸 Em janeiro de 2025, os aluguéis residenciais no Brasil registraram um aumento de 0,96%, mais que o triplo da inflação oficial do período, que foi de 0,16%, segundo o IPCA. Esse dado, fornecido pelo Índice FipeZAP de Locação Residencial, revela uma tendência que afeta diretamente quem mora de aluguel. 🏠📊

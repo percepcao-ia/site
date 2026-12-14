@@ -4,7 +4,7 @@ description: "A Prefeitura de São Paulo decidiu endurecer as regras 🎭🚫 e 
 date: 2025-02-11T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Oruam-768x431.jpg
+image: /midia/legado/2025-02/oruam-768x431.jpg
 ---
 
 A Prefeitura de São Paulo decidiu endurecer as regras 🎭🚫 e impedir que artistas que fazem apologia ao crime, tráfico de drogas e uso de entorpecentes recebam dinheiro público! 💰❌ O prefeito Ricardo Nunes deixou claro que não permitirá que esses artistas participem de editais municipais. 🏛️ “Apologia ao crime na cidade de São Paulo não irá acontecer”, afirmou.

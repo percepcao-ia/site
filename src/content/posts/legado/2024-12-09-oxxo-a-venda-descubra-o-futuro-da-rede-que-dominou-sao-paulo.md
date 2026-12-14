@@ -4,7 +4,7 @@ description: "A Oxxo, famosa rede de conveniência do Grupo Nós (Raízen e Fems
 date: 2024-12-09T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/OXXO.jpg
+image: /midia/legado/2024-12/oxxo.jpg
 ---
 
 A Oxxo, famosa rede de conveniência do Grupo Nós (Raízen e Femsa), já soma mais de 500 lojas em 26 cidades paulistas desde sua estreia no Brasil em 2020. Contudo, rumores indicam que a Raízen pode vender sua participação na joint venture avaliada em R$ 1,12 bilhão. Essa especulação ganha força com a recente intenção da Raízen de vender ativos não estratégicos, como usinas de energia, para reduzir sua dívida.

@@ -4,7 +4,7 @@ description: "Uma revelação que pode mudar tudo! 😱 No dia 23 de fevereiro d
 date: 2025-02-24T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/EBC-768x482.jpg
+image: /midia/legado/2025-02/ebc-768x482.jpg
 ---
 
 Uma revelação que pode mudar tudo! 😱 No dia 23 de fevereiro de 2025, a Polícia Federal (PF) divulgou um áudio inédito que coloca ainda mais suspeitas sobre os bastidores do governo Bolsonaro 🏛️. Na gravação, o general da reserva Mário Fernandes afirma que a polêmica minuta golpista foi realmente despachada 📜 com o ex-presidente, quando ele ainda estava no cargo.

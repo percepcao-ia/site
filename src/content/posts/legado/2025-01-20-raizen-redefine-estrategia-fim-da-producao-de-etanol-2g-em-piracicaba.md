@@ -4,7 +4,7 @@ description: "A Raízen, líder global na produção de etanol, anunciou que, a 
 date: 2025-01-20T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Raizen-768x432.jpg
+image: /midia/legado/2025-01/raizen-768x432.jpg
 ---
 
 A Raízen, líder global na produção de etanol, anunciou que, a partir de 1º de abril de 2025, encerrará a produção de etanol de segunda geração (E2G) em sua planta pioneira em Piracicaba (SP). Inaugurada em 2015, essa unidade será transformada em um centro dedicado a testes e desenvolvimentos futuros do biocombustível, refletindo o compromisso da empresa com a inovação contínua.

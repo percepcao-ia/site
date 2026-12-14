@@ -4,7 +4,7 @@ description: "Imagine uma sequência impressionante: pela 12ª sessão consecuti
 date: 2025-02-04T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_billie-dollar-money-background_5224362-768x513.jpg
+image: /midia/legado/2025-02/vecteezy-billie-dollar-money-background-5224362-768x513.jpg
 ---
 
 Imagine uma sequência impressionante: pela 12ª sessão consecutiva, o dólar norte-americano registra queda, fechando hoje, 4 de fevereiro de 2025, cotado a R$ 5,77. O que está impulsionando essa maré descendente? E como isso afeta o seu bolso e investimentos?

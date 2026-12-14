@@ -4,7 +4,7 @@ description: "Após uma recuperação bem-sucedida de uma cirurgia de emergênci
 date: 2024-12-19T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Foto_Ricardo-Stuckert-PR.jpg
+image: /midia/legado/2024-12/foto-ricardo-stuckert-pr.jpg
 ---
 
 Após uma recuperação bem-sucedida de uma cirurgia de emergência para drenar um hematoma na cabeça, o presidente Luiz Inácio Lula da Silva, de 79 anos, retorna às suas funções presidenciais nesta sexta-feira, 20 de dezembro de 2024.

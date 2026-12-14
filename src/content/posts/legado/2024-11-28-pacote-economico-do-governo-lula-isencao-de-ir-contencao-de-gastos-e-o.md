@@ -4,7 +4,7 @@ description: "O governo federal, liderado pelo presidente Luiz Inácio Lula da S
 date: 2024-11-28T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/vecteezy_stock-market-investment-trading-financial-coin-and-brazil_51019093-768x512.jpg
+image: /midia/legado/2024-11/vecteezy-stock-market-investment-trading-financial-coin-and-brazil-51019093-768x.jpg
 ---
 
 O governo federal, liderado pelo presidente Luiz Inácio Lula da Silva, apresentou um ousado pacote econômico nesta quarta-feira (27/11/2024), visando economizar R$ 70 bilhões até 2026. Chamado de “contenção de gastos”, o plano contempla mudanças significativas na tabela do Imposto de Renda (IR), que promete isenção para salários de até R$ 5 mil, além de ajustes em áreas como aposentadorias militares e o Fundo Constitucional do Distrito Federal. A medida, segundo o ministro da Fazenda, Fernando Haddad, tem como objetivo garantir “neutralidade tributária” e promover sustentabilidade fiscal.

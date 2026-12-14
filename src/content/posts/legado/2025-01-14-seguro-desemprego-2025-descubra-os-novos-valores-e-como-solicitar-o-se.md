@@ -4,7 +4,7 @@ description: "O Ministério do Trabalho e Emprego (MTE) atualizou o seguro-desem
 date: 2025-01-14T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_ternopil-ukraine-july-7-2023-brazilian-work-permit_43851978-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-ternopil-ukraine-july-7-2023-brazilian-work-permit-43851978-768x512.jpg
 ---
 
 O Ministério do Trabalho e Emprego (MTE) atualizou o seguro-desemprego para 2025, assegurando que os trabalhadores brasileiros mantenham seu poder de compra. A partir de 11 de janeiro de 2025, o benefício mínimo corresponde ao novo salário mínimo de R$ 1.518,00, enquanto o teto foi reajustado para R$ 2.424,11, aplicável a quem possuía salário médio acima de R$ 3.564,96.

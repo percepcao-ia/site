@@ -4,7 +4,7 @@ description: "Você sabia que uma decisão internacional pode transformar o cen�
 date: 2025-02-11T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/vecteezy_percentage-sign-print-screen-on-wooden-cube-block-which-lay_6969762-768x494.jpg
+image: /midia/legado/2025-02/vecteezy-percentage-sign-print-screen-on-wooden-cube-block-which-lay-6969762-768.jpg
 ---
 
 Você sabia que uma decisão internacional pode transformar o cenário econômico do Brasil? 🌍 Hoje, 11 de fevereiro de 2025, o presidente dos Estados Unidos, Donald Trump, anunciou uma tarifa de 25% sobre as importações de aço e alumínio, com vigência a partir de 4 de março. 🛡️

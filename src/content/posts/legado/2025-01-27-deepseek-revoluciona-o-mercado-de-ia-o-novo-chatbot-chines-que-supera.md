@@ -4,7 +4,7 @@ description: "Imagine um mundo onde uma startup chinesa desafia os titãs da tec
 date: 2025-01-27T09:02:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-01/Deepseek-768x413.jpg
+image: /midia/legado/2025-01/deepseek-768x413.jpg
 ---
 
 Imagine um mundo onde uma startup chinesa desafia os titãs da tecnologia ocidental com uma inovação surpreendente. Na última semana, a DeepSeek lançou o DeepSeek R1, um chatbot de inteligência artificial que não apenas rivaliza, mas em alguns aspectos supera os modelos da OpenAI. O mais impressionante? Eles alcançaram esse feito utilizando recursos significativamente menores e chips menos avançados. Desde o seu lançamento, os modelos R1 e V3 conquistaram uma legião de usuários, levando a DeepSeek ao topo da Apple App Store e dominando os rankings de chatbots de IA.

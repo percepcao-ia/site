@@ -4,7 +4,7 @@ description: "No Grammy 2025, realizado em 2 de fevereiro, Kanye West e sua espo
 date: 2025-02-03T09:03:00-03:00
 category: Mundo
 legacy: true
-image: /midia/legado/2025-02/Kanye.jpg
+image: /midia/legado/2025-02/kanye.jpg
 ---
 
 No Grammy 2025, realizado em 2 de fevereiro, Kanye West e sua esposa, Bianca Censori, protagonizaram um momento que deixou todos boquiabertos. Antes de sua aparição no tapete vermelho, o casal realizou um ensaio fotográfico em casa, exibindo os trajes que causariam alvoroço na cerimônia. Bianca, de 30 anos, inicialmente chegou ao evento vestindo um casaco preto longo.

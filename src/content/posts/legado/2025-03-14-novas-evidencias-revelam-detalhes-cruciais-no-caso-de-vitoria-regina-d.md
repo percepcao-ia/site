@@ -4,7 +4,7 @@ description: "O caso de Vitória Regina de Sousa, jovem de 17 anos encontrada mo
 date: 2025-03-14T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Vitoria-2.jpg
+image: /midia/legado/2025-03/vitoria-2.jpg
 ---
 
 O caso de Vitória Regina de Sousa, jovem de 17 anos encontrada morta em Cajamar, São Paulo, teve avanços significativos nas investigações. A Polícia Civil, com o auxílio do software israelense Cellebrite, conseguiu acessar o celular de Maicol Antônio Sales dos Santos, um dos principais suspeitos. Nesse dispositivo, foram recuperadas várias fotos de Vitória, além de imagens de outras jovens com traços físicos semelhantes, indicando uma possível obsessão do suspeito pela vítima.

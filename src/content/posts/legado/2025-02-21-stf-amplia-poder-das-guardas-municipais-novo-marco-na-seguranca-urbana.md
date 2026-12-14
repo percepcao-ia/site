@@ -4,7 +4,7 @@ description: "📅 No dia 20 de fevereiro de 2025, o Supremo Tribunal Federal (S
 date: 2025-02-21T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/GCM_EBC-1024x614.jpg
+image: /midia/legado/2025-02/gcm-ebc-1024x614.jpg
 ---
 
 📅 No dia 20 de fevereiro de 2025, o Supremo Tribunal Federal (STF) proferiu uma decisão que redefine o papel das guardas municipais no Brasil, autorizando-as a realizar policiamento ostensivo 🚔 e prisões em flagrante.

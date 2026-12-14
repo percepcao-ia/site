@@ -4,7 +4,7 @@ description: "Você já parou para pensar como a Bombril, sinônimo de limpeza n
 date: 2025-02-12T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-02/Bombril-768x409.jpg
+image: /midia/legado/2025-02/bombril-768x409.jpg
 ---
 
 Você já parou para pensar como a Bombril, sinônimo de limpeza nos lares brasileiros , chegou à situação atual? Em 10 de fevereiro de 2025, a empresa solicitou recuperação judicial devido a dívidas tributárias que totalizam R$ 2,3 bilhões 💰, resultado de autuações da Receita Federal por suposta falta de recolhimento de tributos entre 1998 e 2001.

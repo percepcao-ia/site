@@ -4,7 +4,7 @@ description: "Em uma operação impactante realizada hoje, 16 de janeiro de 2025
 date: 2025-01-16T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Foto-da-Policia-Civil.jpg
+image: /midia/legado/2025-01/foto-da-policia-civil.jpg
 ---
 
 Em uma operação impactante realizada hoje, 16 de janeiro de 2025, a Corregedoria da Polícia Militar de São Paulo prendeu 14 policiais militares suspeitos de envolvimento com o Primeiro Comando da Capital (PCC). Entre os detidos está Denis Antonio Martins, acusado de executar o empresário e delator Vinícius Gritzbach no Aeroporto Internacional de Guarulhos em novembro de 2024.

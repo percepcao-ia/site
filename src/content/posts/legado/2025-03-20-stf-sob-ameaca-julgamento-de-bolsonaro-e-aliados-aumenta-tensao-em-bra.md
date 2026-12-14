@@ -4,7 +4,7 @@ description: "Em meio a um clima de apreensão e tensão, o Supremo Tribunal Fed
 date: 2025-03-20T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/STF-768x516.jpg
+image: /midia/legado/2025-03/stf-768x516.jpg
 ---
 
 Em meio a um clima de apreensão e tensão, o Supremo Tribunal Federal (STF) se prepara para um julgamento que pode redefinir os rumos da política brasileira. Nos dias 25 e 26 de março de 2025, a Corte analisará a denúncia apresentada pela Procuradoria-Geral da República (PGR) contra o ex-presidente Jair Bolsonaro e sete de seus aliados mais próximos. As acusações envolvem tentativa de golpe de Estado, formação de organização criminosa e danos ao patrimônio público, relacionados a supostas ações para invalidar as eleições de 2022.

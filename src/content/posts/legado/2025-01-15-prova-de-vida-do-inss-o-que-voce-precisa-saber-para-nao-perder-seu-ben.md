@@ -4,7 +4,7 @@ description: "Aos beneficiários do INSS: a prova de vida continua obrigatória 
 date: 2025-01-15T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Previdencia-social-768x384.jpg
+image: /midia/legado/2025-01/previdencia-social-768x384.jpg
 ---
 
 Aos beneficiários do INSS: a prova de vida continua obrigatória em 2025! Embora circulassem informações sobre a suspensão deste procedimento, o INSS esclarece que ele permanece essencial para a manutenção dos benefícios.

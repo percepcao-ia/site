@@ -4,7 +4,7 @@ description: "No coração do Rio de Janeiro, um cenário inusitado contrastava 
 date: 2025-03-11T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/RIO-768x380.jpg
+image: /midia/legado/2025-03/rio-768x380.jpg
 ---
 
 No coração do Rio de Janeiro, um cenário inusitado contrastava com a realidade das comunidades locais: um “resort” de luxo 💰 erguido pelo traficante Álvaro Malaquias Santa Rosa, o Peixão 🦈, líder do Terceiro Comando Puro (TCP).

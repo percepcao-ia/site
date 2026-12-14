@@ -4,7 +4,7 @@ description: "O Banco Central do Brasil surpreendeu o mercado ao elevar a taxa S
 date: 2024-12-11T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/01_Brasilia02POSP-768x512.jpg
+image: /midia/legado/2024-12/01-brasilia02posp-768x512.jpg
 ---
 
 O Banco Central do Brasil surpreendeu o mercado ao elevar a taxa Selic para 12,25% na última reunião de 2024. Essa alta de 1 ponto percentual, maior desde fevereiro de 2022, reflete a piora das expectativas inflacionárias após o pacote fiscal e a reforma do Imposto de Renda. Com o dólar acima de R$ 6 e projeções de inflação ultrapassando o teto da meta, o Copom reforçou seu compromisso com uma política monetária mais rigorosa para conter a alta dos preços.

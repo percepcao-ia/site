@@ -4,7 +4,7 @@ description: "Nesta sexta-feira, 17 de janeiro de 2025, o mercado financeiro bra
 date: 2025-01-17T09:02:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_stock-market-chart-on-monitor-laptop-computer-and-dollar_2418534-768x512.jpg
+image: /midia/legado/2025-01/vecteezy-stock-market-chart-on-monitor-laptop-computer-and-dollar-2418534-768x51.jpg
 ---
 
 Nesta sexta-feira, 17 de janeiro de 2025, o mercado financeiro brasileiro apresenta movimentos significativos que merecem sua atenção. O Ibovespa, principal índice da bolsa de valores, registra uma alta de 0,98%, alcançando 122.427,97 pontos às 13h00. Paralelamente, o dólar comercial recua 0,2%, sendo cotado a R$ 6,0362 no mesmo horário. Essas oscilações refletem a expectativa dos investidores em relação à posse iminente do presidente eleito dos Estados Unidos, Donald Trump, marcada para a próxima segunda-feira, 20 de janeiro, e às declarações aguardadas do ministro da Fazenda brasileiro, Fernando Haddad, em entrevista à CNN nesta tarde.

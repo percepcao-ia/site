@@ -4,7 +4,7 @@ description: "A prévia da inflação de novembro, medida pelo IPCA-15, subiu 0,
 date: 2024-11-26T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-11/vecteezy_business-finance-investments-economy-saving-money-stack-coin_10746065-768x513.jpg
+image: /midia/legado/2024-11/vecteezy-business-finance-investments-economy-saving-money-stack-coin-10746065-7.jpg
 ---
 
 A prévia da inflação de novembro, medida pelo IPCA-15, subiu 0,62%, superando a projeção de 0,48% esperada por economistas. Esse avanço é impulsionado pelo aumento de preços de alimentos, como óleo de soja (+8,38%), tomate (+8,15%) e carnes (+7,54%), enquanto os custos de energia elétrica desaceleraram. No acumulado de 12 meses, a inflação atinge 4,77%, acima do teto da meta para 2024. A alta também reflete no transporte, com passagens aéreas subindo 22,56%, e no cigarro, devido ao aumento de impostos.

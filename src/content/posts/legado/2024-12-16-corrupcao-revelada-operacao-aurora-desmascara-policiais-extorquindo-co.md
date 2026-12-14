@@ -4,7 +4,7 @@ description: "A manhã de 16 de dezembro foi marcada pela Operação Aurora, que
 date: 2024-12-16T09:01:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2024-12/Rovena-Rosa_-Agencia-Brasil-768x508.jpg
+image: /midia/legado/2024-12/rovena-rosa-agencia-brasil-768x508.jpg
 ---
 
 A manhã de 16 de dezembro foi marcada pela Operação Aurora, que revelou um esquema criminoso envolvendo policiais no Brás, em São Paulo. Sete agentes, incluindo seis militares e uma civil, são acusados de extorquir comerciantes, muitos deles imigrantes, explorando irregularidades para cobrar valores abusivos. A ação cumpre 15 mandados de prisão preventiva e 20 de busca e apreensão, mirando também empresas e pessoas ligadas ao esquema.

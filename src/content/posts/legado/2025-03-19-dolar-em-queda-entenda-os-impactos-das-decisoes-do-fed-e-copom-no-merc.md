@@ -4,7 +4,7 @@ description: "💵 Em um cenário de expectativas e especulações, o dólar bra
 date: 2025-03-19T09:04:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/vecteezy_falling-money-dollars-background-economic-paper-buck-3d_23131663-768x432.jpg
+image: /midia/legado/2025-03/vecteezy-falling-money-dollars-background-economic-paper-buck-3d-23131663-768x43.jpg
 ---
 
 💵 Em um cenário de expectativas e especulações, o dólar brasileiro atingiu R$ 5,64 nesta quarta-feira (19), marcando sua sétima queda consecutiva e o menor patamar desde outubro de 2024.🌎 Esse movimento reflete a atenção dos investidores às recentes decisões de política monetária tanto nos Estados Unidos quanto no Brasil.🔍

@@ -4,7 +4,7 @@ description: "A partir de 2025, uma mudança significativa impactará o cotidian
 date: 2025-01-28T09:05:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/vecteezy_young-preschooler-using-smartphone-kids-using-digital_2601070-1024x683.jpg
+image: /midia/legado/2025-01/vecteezy-young-preschooler-using-smartphone-kids-using-digital-2601070-1024x683.jpg
 ---
 
 A partir de 2025, uma mudança significativa impactará o cotidiano escolar em São Paulo: o uso de celulares e dispositivos eletrônicos por estudantes estará proibido durante todo o período escolar, incluindo intervalos e atividades extracurriculares. Essa medida, sancionada pelo governador Tarcísio de Freitas em dezembro de 2024, visa aprimorar o aprendizado e a convivência nas instituições de ensino.

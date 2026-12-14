@@ -4,7 +4,7 @@ description: "Jair Bolsonaro, ex-presidente do Brasil, está em uma disputa lega
 date: 2025-01-14T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-01/Foto_Antonio-Augusto-1024x708.jpg
+image: /midia/legado/2025-01/foto-antonio-augusto-1024x708.jpg
 ---
 
 Jair Bolsonaro, ex-presidente do Brasil, está em uma disputa legal para obter a liberação de seu passaporte e viajar aos Estados Unidos para a posse de Donald Trump, marcada para o dia 20 de janeiro de 2025. O pedido chegou ao Supremo Tribunal Federal (STF), que, por meio do ministro Alexandre de Moraes, requisitou à defesa de Bolsonaro que apresentasse um “convite oficial” para o evento. A defesa do ex-presidente forneceu um e-mail recebido do “T47 Inaugural”, uma organização ligada ao cerimonial da posse de Trump, confirmando o convite. Este comitê privado, formado por aliados de Trump como Steve Witkoff e Kelly Loeffler, é responsável pela organização da cerimônia. No entanto, a autenticidade do convite foi questionada pelo STF, e a Procuradoria-Geral da República (PGR) também está analisando a situação.

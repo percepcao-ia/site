@@ -4,7 +4,7 @@ description: "Imagine estar mergulhando 🤿 em Ipanema e, de repente, se depara
 date: 2025-03-25T09:03:00-03:00
 category: Brasil
 legacy: true
-image: /midia/legado/2025-03/Macau-Dive_Instituto-Mar-Urbano.jpg
+image: /midia/legado/2025-03/macau-dive-instituto-mar-urbano.jpg
 ---
 
 Imagine estar mergulhando 🤿 em Ipanema e, de repente, se deparar com um tubarão-mako 🦈 deslizando graciosamente entre a Praia e as Ilhas Cagarras 🏝️. Foi exatamente isso que aconteceu no último domingo, 23 de março de 2025, quando uma equipe da Macau Dive/Instituto Mar Urbano fez um registro inédito desse animal em águas urbanas do Rio de Janeiro 🎥.
