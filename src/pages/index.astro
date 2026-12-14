@@ -15,7 +15,7 @@ const trending = today.map((p) => p.data.tags[0] ?? p.data.category);
     <>
       <div class="head">
         <h1>Panorama de hoje</h1>
-        <span>{fmt(lead.data.date, { weekday: 'long', day: 'numeric', month: 'long' })} · {today.length} assuntos que o Brasil está buscando</span>
+        <span>{fmt(lead.data.date, { weekday: 'long', day: 'numeric', month: 'long' })} · {today.length} {today.length === 1 ? "assunto" : "assuntos"} que o Brasil está buscando</span>
       </div>
       <div class="grid">
         <article class="lead">
