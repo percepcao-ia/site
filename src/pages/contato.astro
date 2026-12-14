@@ -1,4 +1,45 @@
 ---
 import Base from '../layouts/Base.astro';
+// Envio pelo FormSubmit: entrega no e-mail contato@percepcaoia.com.
+// Na 1ª mensagem o FormSubmit manda um e-mail de ativação para esse endereço.
+const DESTINO = 'https://formsubmit.co/contato@percepcaoia.com';
 ---
-<Base title="Contato"><article class="wrap" style="max-width:640px;padding-top:40px;line-height:1.7"><h1>Contato</h1><p>[Conteúdo a migrar da página atual do WordPress]</p></article></Base>
+<Base title="Fale Conosco">
+<article class="wrap contato-pg">
+  <h1>Fale Conosco</h1>
+  <p class="intro">Conte pra nós o que deseja que em breve retornaremos 🙂</p>
+  <div class="ok" id="ok" hidden>✅ Mensagem enviada! Em breve retornaremos.</div>
+  <form action={DESTINO} method="POST">
+    <input type="hidden" name="_subject" value="Fale Conosco | site Percepção I.A" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_next" value="https://site.percepcaoia.workers.dev/contato/?enviado=1" id="next" />
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+    <label>Nome<input type="text" name="Nome" placeholder="Digite seu nome" required /></label>
+    <label>E-mail<input type="email" name="email" placeholder="Digite seu e-mail" required /></label>
+    <label>WhatsApp<input type="tel" name="WhatsApp" placeholder="Digite um contato de WhatsApp" /></label>
+    <label>Mensagem<textarea name="Mensagem" rows="6" placeholder="Conte o que deseja :)" required></textarea></label>
+    <button type="submit">Enviar</button>
+    <p class="mini">Ao enviar, você concorda com a nossa <a href="/privacidade/">Política de Privacidade</a>. Se preferir, escreva para <a href="mailto:contato@percepcaoia.com">contato@percepcaoia.com</a>.</p>
+  </form>
+</article>
+<script is:inline>
+  document.getElementById('next').value = location.origin + '/contato/?enviado=1';
+  if (new URLSearchParams(location.search).has('enviado')) {
+    document.getElementById('ok').hidden = false;
+    document.querySelector('.contato-pg form').hidden = true;
+  }
+</script>
+</Base>
+<style>
+  .contato-pg{max-width:640px;padding-top:40px;padding-bottom:40px}
+  .contato-pg h1{font-family:Cardo,serif;line-height:1.15;font-weight:400;font-size:44px;margin:0 0 8px}
+  .contato-pg .intro{color:var(--p);margin:0 0 28px}
+  .contato-pg form{display:grid;gap:16px}
+  .contato-pg label{display:grid;gap:6px;font-size:14px;color:var(--mut)}
+  .contato-pg input,.contato-pg textarea{font:inherit;font-size:16px;color:#111;background:#fff;border:0;border-radius:8px;padding:12px 14px}
+  .contato-pg button{font:inherit;font-weight:600;font-size:16px;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:14px;cursor:pointer}
+  .contato-pg .mini{font-size:13px;color:var(--mut)}
+  .contato-pg a{color:var(--blue)}
+  .contato-pg .ok{background:#1f3a24;color:#d6ffd9;padding:16px;border-radius:8px}
+</style>
