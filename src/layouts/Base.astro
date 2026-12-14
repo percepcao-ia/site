@@ -1,0 +1,73 @@
+---
+import { CATS, slugify, SOCIAL } from '../lib';
+interface Props { title?: string; description?: string; image?: string; trending?: string[] }
+const { title, description = 'Os assuntos que o Brasil está buscando, resumidos todo dia.', image = '/marca/avatar.png', trending = [] } = Astro.props;
+const full = title ? `${title} | Percepção IA` : 'Percepção IA – Panorama de Notícias';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{full}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title="Percepção IA" href="/rss.xml" />
+  <meta property="og:title" content={full} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={new URL(image, Astro.site)} />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a href="/" aria-label="Página inicial"><img src="/marca/logo_dark.png" alt="Percepção IA" class="logo" /></a>
+      <nav class="nav">
+        <a href="/" class="on">Hoje</a>
+        {CATS.map((c) => <a href={`/categoria/${slugify(c)}/`}>{c}</a>)}
+      </nav>
+      <a class="btn" href={SOCIAL.instagram}>Seguir no Instagram</a>
+    </div>
+  </header>
+  {trending.length > 0 && (
+    <div class="trend"><div class="wrap trow"><b>EM ALTA AGORA</b>{trending.map((t) => <span>{t}</span>)}</div></div>
+  )}
+  <main class="wrap main"><slot /></main>
+  <footer class="foot">
+    <div class="wrap bar">
+      <img src="/marca/logo_dark.png" alt="Percepção IA" class="logo sm" />
+      <div class="links">
+        <a href={SOCIAL.tiktok}>TikTok</a><a href={SOCIAL.youtube}>YouTube</a><a href={SOCIAL.instagram}>Instagram</a>
+        <a href="/contato/">Contato</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Privacidade</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+<style is:global>
+  :root{--navy:#0A1430;--navy2:#14254A;--y:#FFC72C;--ink:#0A1430;--mut:#4A5A7A;--bg:#F4F6FA;--line:#E1E6F0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .top{background:var(--navy)}
+  .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+  .logo{height:52px;width:auto;display:block}.logo.sm{height:40px}
+  .nav{display:flex;flex-wrap:wrap;gap:22px;font-weight:600;font-size:15px}
+  .nav a{color:#E6EBF5}.nav a.on,.nav a:hover{color:var(--y)}
+  .btn{background:var(--y);color:var(--navy);font-weight:800;font-size:14px;padding:12px 18px;border-radius:10px;display:inline-flex;align-items:center;gap:8px}
+  .btn.ghost{background:transparent;border:2px solid var(--y);color:var(--y)}
+  .trend{background:var(--navy2);color:#B8C4DE;font-size:14px;font-weight:600}
+  .trow{display:flex;flex-wrap:wrap;gap:20px;padding-top:10px;padding-bottom:10px}.trow b{color:var(--y)}
+  .main{padding-top:36px;padding-bottom:64px}
+  .foot{background:var(--navy);color:#B8C4DE;font-size:14px}
+  .foot .links{display:flex;flex-wrap:wrap;gap:20px}
+  .tag{display:inline-block;background:var(--y);color:var(--navy);font-weight:800;font-size:12px;padding:5px 10px;border-radius:7px;letter-spacing:1px;text-transform:uppercase}
+  .kick{font-size:12px;font-weight:800;color:var(--mut);letter-spacing:1px;text-transform:uppercase}
+</style>

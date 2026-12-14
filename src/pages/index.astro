@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { fmt, postUrl } from '../lib';
+const posts = (await getCollection('posts')).sort((a, b) => +b.data.date - +a.data.date);
+const latest = posts[0];
+const dayKey = (d: Date) => d.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
+const today = latest ? posts.filter((p) => dayKey(p.data.date) === dayKey(latest.data.date)) : [];
+const [lead, ...rest] = today;
+const older = posts.filter((p) => !today.includes(p)).slice(0, 12);
+const trending = today.map((p) => p.data.tags[0] ?? p.data.category);
+---
+<Base trending={trending}>
+  {lead ? (
+    <>
+      <div class="head">
+        <h1>Panorama de hoje</h1>
+        <span>{fmt(lead.data.date, { weekday: 'long', day: 'numeric', month: 'long' })} · {today.length} assuntos que o Brasil está buscando</span>
+      </div>
+      <div class="grid">
+        <article class="lead">
+          {lead.data.image && <img src={lead.data.image} alt="" class="art" />}
+          <div class="lbody">
+            <span class="tag">{lead.data.category}</span>
+            <h2><a href={postUrl(lead.id)}>{lead.data.title}</a></h2>
+            <p>{lead.data.description}</p>
+            <div class="acts">
+              <a class="btn" href={postUrl(lead.id)}>Ler a matéria</a>
+              {lead.data.audio && <a class="btn ghost" href={postUrl(lead.id) + '#ouvir'}>▶ Ouvir em 1 minuto</a>}
+            </div>
+          </div>
+        </article>
+        <aside class="side">
+          <h3 class="kick">Também hoje</h3>
+          {rest.map((p, i) => (
+            <a class="item" href={postUrl(p.id)}><b>{i + 2}</b><span><span class="kick">{p.data.category}</span><span class="t">{p.data.title}</span></span></a>
+          ))}
+        </aside>
+      </div>
+    </>
+  ) : <h1>Em breve</h1>}
+  {older.length > 0 && (
+    <section class="old">
+      <h3>Edições anteriores</h3>
+      <div class="cards">
+        {older.map((p) => (
+          <a class="card" href={postUrl(p.id)}>
+            {p.data.image ? <img src={p.data.image} alt="" /> : <div class="ph" />}
+            <div class="cb"><span class="kick">{fmt(p.data.date)} · {p.data.category}</span><p>{p.data.title}</p></div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+  <section class="news">
+    <div><h3>Receba o panorama do dia</h3><p>Os assuntos mais buscados, resumidos em 1 minuto, todo dia às 9h.</p></div>
+    <a class="btn" href="https://www.instagram.com/percepcaoia">Seguir no Instagram</a>
+  </section>
+</Base>
+<style>
+  .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:20px}
+  .head h1{margin:0;font-size:34px;font-weight:900;letter-spacing:-1px}.head span{color:var(--mut);font-weight:600}
+  .grid{display:flex;flex-wrap:wrap;gap:28px}
+  .lead{flex:999 1 560px;min-width:0;background:var(--navy);color:#fff;border-radius:22px;overflow:hidden;display:flex;flex-wrap:wrap}
+  .art{width:300px;max-width:100%;aspect-ratio:9/16;object-fit:cover}
+  .lbody{flex:1 1 300px;padding:36px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+  .lbody h2{margin:0;font-size:38px;line-height:1.07;font-weight:900;letter-spacing:-1.5px}
+  .lbody p{margin:0;font-size:18px;line-height:1.55;color:#D4DBEA}
+  .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+  .side{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:14px}.side h3{margin:0}
+  .item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;gap:16px}
+  .item b{font-size:30px;font-weight:900;color:#C99700;line-height:1}.item .t{display:block;font-weight:700;font-size:17px;line-height:1.3;margin-top:4px}
+  .item:hover{border-color:var(--y)}
+  .old{margin-top:56px}.old h3{font-size:24px;font-weight:900;margin:0 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .card img,.card .ph{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;background:#DDE3EE;display:block}
+  .cb{padding:16px}.cb p{margin:6px 0 0;font-weight:700;line-height:1.35}
+  .news{margin-top:56px;background:var(--navy);color:#fff;border-radius:22px;padding:36px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+  .news h3{margin:0;font-size:28px;font-weight:900}.news p{margin:8px 0 0;color:#B8C4DE}
+</style>
