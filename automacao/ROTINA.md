@@ -11,8 +11,8 @@
    - Não usar fotos de agências pagas (Reuters, AP, AFP, Getty, Folhapress) só com crédito: crédito não dá direito de uso.
    - `python3 automacao/imagem_blog.py ref.jpg public/midia/AAAA-MM-DD/<n>.jpg "Foto: …"` e preencher `credit` na matéria.
 5. **Áudio do site:** ElevenLabs, voz TAKuKj9mZMza3cA9jgXT, eleven_v4 (estilo acima), roteiro único da edição (~900 caracteres) → `public/midia/AAAA-MM-DD/audio.mp3`.
-6. **Redes (sempre no guia visual do site: fundo #272727, azul #0083FD, texto #F9F9F9, Inter, logo oficial redonda; nada de navy/amarelo):**
-   - **TikTok, Reels e Shorts:** 3 vídeos individuais, das 3 matérias principais (maior tráfego no Trends), ~1 minuto cada, roteiro próprio de ~1000 caracteres (gancho nos 2 primeiros segundos, pergunta no final). `python3 automacao/video_materia.py spec.json redes/videos/<n>-<categoria>.mp4` (foto com movimento, título, legenda sincronizada, barra azul).
+6. **Redes (sempre no guia visual do site: fundo #272727, destaque amarelo #FFC72C (legendas, categorias, botões), texto #F9F9F9, Inter, logo oficial redonda; sem azul):**
+   - **TikTok, Reels e Shorts:** 3 vídeos individuais, das 3 matérias principais (maior tráfego no Trends), ~1 minuto cada, roteiro próprio de ~1000 caracteres (gancho nos 2 primeiros segundos, pergunta no final). `python3 automacao/video_materia.py spec.json redes/videos/<n>-<categoria>.mp4` (foto com movimento, título, legenda sincronizada, barra amarela).
    - **Carrossel do Instagram:** resume a edição e leva para o site: capa com as 5 manchetes, 1 slide por matéria, slide final "link na bio". `python3 automacao/carrossel_edicao.py src/content/edicoes/AAAA-MM-DD.md redes/instagram resumos.json`.
    - `render.py` e `video.sh` (navy/amarelo) estão fora do guia: não usar.
 7. **Edição:** `src/content/edicoes/AAAA-MM-DD.md` (title dd/mm/aaaa, slug dd-mm-aaaa, cover, audio, stories[categoria, título, imagem, crédito, texto, fontes]).

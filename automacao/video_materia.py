@@ -1,6 +1,6 @@
 """Vídeo vertical (TikTok, Reels, Shorts) de UMA matéria, no guia visual do site Percepção I.A.
-Fundo #272727, azul #0083FD, Inter, logo oficial redonda. Foto com movimento lento, título,
-legenda sincronizada com a voz (por pausas + proporção de caracteres) e barra de progresso azul.
+Fundo #272727, destaque amarelo #FFC72C do guia Percepção, Inter, logo oficial redonda. Foto com movimento lento, título,
+legenda sincronizada com a voz (por pausas + proporção de caracteres) e barra de progresso amarela.
 Uso: python3 automacao/video_materia.py spec.json saida.mp4
 spec: {"photo": "ref_sem_credito.jpg", "credit": "Foto: ...", "category": "Política",
        "title": "...", "script": "texto falado (tags [..] são ignoradas)", "audio": "voz.mp3"}
@@ -9,7 +9,7 @@ import json, re, subprocess, sys, os, tempfile, pathlib
 from PIL import Image, ImageDraw, ImageFont
 HERE = pathlib.Path(__file__).resolve().parent
 W, H, PH = 1080, 1920, 1150           # PH = altura da janela da foto
-BG, BLUE, TXT, MUT = (39, 39, 39), (0, 131, 253), (249, 249, 249), (168, 168, 168)
+BG, ACC, TXT, MUT = (39, 39, 39), (255, 199, 44), (249, 249, 249), (168, 168, 168)
 FD = "/usr/share/fonts/opentype/inter/"
 F = lambda w, s: ImageFont.truetype(FD + f"Inter-{w}.otf", s)
 LOGO = HERE.parent / "public/marca/logo-percepcao.png"
@@ -42,12 +42,12 @@ def base(spec, out):
     d.text((W - cw - 44, PH - 465), spec["credit"], font=cf, fill=(255, 255, 255, 220))
     y = PH - 330
     cat = spec["category"].upper(); kf = F("Bold", 34)
-    d.text((64, y), " ".join(cat), font=kf, fill=BLUE)   # categoria espaçada, como no site
+    d.text((64, y), " ".join(cat), font=kf, fill=ACC)   # categoria espaçada, como no site
     y += 66
     tf = F("ExtraBold", 74)
     for ln in wrap(d, spec["title"], tf, W - 128)[:4]:
         d.text((64, y), ln, font=tf, fill=TXT); y += 86
-    d.line((64, y + 22, 224, y + 22), fill=BLUE, width=8)
+    d.line((64, y + 22, 224, y + 22), fill=ACC, width=8)
     d.text((W // 2, H - 70), "percepcaoia.com", font=F("SemiBold", 30), fill=MUT, anchor="mm")
     im.save(out)
     return max(y + 90, 1400)                                     # onde as legendas começam
@@ -88,8 +88,8 @@ def caption(text, out, ytop):
     y = ytop + 40
     for ln in lines:
         tw = d.textlength(ln, font=f)
-        d.rounded_rectangle(((W - tw) / 2 - 22, y - 8, (W + tw) / 2 + 22, y + 100), 18, fill=BLUE + (255,))
-        d.text((W / 2, y + 46), ln, font=f, fill=(255, 255, 255), anchor="mm"); y += 118
+        d.rounded_rectangle(((W - tw) / 2 - 22, y - 8, (W + tw) / 2 + 22, y + 100), 18, fill=ACC + (255,))
+        d.text((W / 2, y + 46), ln, font=f, fill=(20, 20, 20), anchor="mm"); y += 118
     im.save(out)
 
 def main(spec_path, out):
@@ -115,7 +115,7 @@ def main(spec_path, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-t", f"{D:.2f}", "-i", f"{tmp}/photo.jpg",
                     "-loop", "1", "-framerate", "30", "-t", f"{D:.2f}", "-i", f"{tmp}/base.png",
                     "-f", "concat", "-safe", "0", "-i", f"{tmp}/caps.txt",
-                    "-f", "lavfi", "-t", f"{D:.2f}", "-i", f"color=c=0x0083FD:s={W}x10:r=30",
+                    "-f", "lavfi", "-t", f"{D:.2f}", "-i", f"color=c=0xFFC72C:s={W}x10:r=30",
                     "-i", spec["audio"], "-filter_complex", fc, "-map", "[v]", "-map", "4:a",
                     "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
                     "-t", f"{D:.2f}", "-movflags", "+faststart", out], check=True)
