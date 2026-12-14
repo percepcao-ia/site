@@ -1,6 +1,6 @@
 export const SOCIAL = {
   instagram: 'https://www.instagram.com/percepcao.ia/',
-  tiktok: 'https://www.tiktok.com/@percepopercepoia',
+  tiktok: 'https://www.tiktok.com/@percepcao.ia',
   youtube: 'https://www.youtube.com/@PercepcaoI.A',
   inscreva: 'https://youtube.com/@PercepcaoI.A?sub_confirmation=1',
 };
