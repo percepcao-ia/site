@@ -82,7 +82,7 @@ async function inicio(req, env, url) {
     <form method="post" action="/tiktok/publicar/">
       <video src="${VIDEO_TESTE}" controls muted playsinline></video>
       <label>Legenda
-        <textarea name="titulo" maxlength="2200">Panorama Percepção I.A ${esc(hoje)}: o resumo das notícias do dia. #noticias #percepcaoia</textarea></label>
+        <textarea name="titulo" maxlength="2200">5 a 1 no STF: delegados da PF fora dos gabinetes? 🏛️ Fux divergiu e Mendonça pediu vista. Entenda em 1 minuto o que está em jogo. Siga a @percepcao.ia para o resumo das notícias todos os dias. #noticias #stf #politica #brasil #policiafederal #percepcaoia #resumododia #noticiasdodia</textarea></label>
       <label>Quem pode ver
         <select name="privacidade">${opcoes}</select></label>
       <div class="checks">
