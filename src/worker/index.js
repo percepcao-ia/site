@@ -141,6 +141,10 @@ async function publicar(req, env, url) {
   const token = cookies(req).tt_token;
   if (!token) return new Response(null, { status: 302, headers: { Location: "/tiktok/" } });
   const f = await req.formData();
+  // Envia o arquivo direto (FILE_UPLOAD): não depende de verificação de domínio.
+  const arq = await env.ASSETS.fetch(new Request(`${url.origin}${VIDEO_TESTE}`));
+  const bytes = await arq.arrayBuffer();
+  const tam = bytes.byteLength;
   const r = await api("/post/publish/video/init/", token, {
     post_info: {
       title: String(f.get("titulo") || "").slice(0, 2200),
@@ -149,11 +153,16 @@ async function publicar(req, env, url) {
       disable_duet: !f.get("duet"),
       disable_stitch: !f.get("stitch"),
     },
-    source_info: { source: "PULL_FROM_URL", video_url: `${url.origin}${VIDEO_TESTE}` },
+    source_info: { source: "FILE_UPLOAD", video_size: tam, chunk_size: tam, total_chunk_count: 1 },
   });
-  if (!r.data || !r.data.publish_id) {
-    return pagina("Erro", `<p class="erro">Não foi possível publicar: ${esc(r.error && r.error.message)}</p><p><a class="btn" href="/tiktok/">Voltar</a></p>`);
-  }
+  const erro = (m) => pagina("Erro", `<p class="erro">Não foi possível publicar: ${esc(m)}</p><p><a class="btn" href="/tiktok/">Voltar</a></p>`);
+  if (!r.data || !r.data.publish_id || !r.data.upload_url) return erro(r.error && r.error.message);
+  const up = await fetch(r.data.upload_url, {
+    method: "PUT",
+    headers: { "Content-Type": "video/mp4", "Content-Range": `bytes 0-${tam - 1}/${tam}` },
+    body: bytes,
+  });
+  if (!up.ok) return erro(`falha no envio do vídeo (${up.status})`);
   return new Response(null, { status: 302, headers: { Location: `/tiktok/status/?id=${encodeURIComponent(r.data.publish_id)}` } });
 }
 
