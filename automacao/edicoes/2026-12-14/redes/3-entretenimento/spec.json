@@ -1,0 +1,45 @@
+{
+ "tag": "Entretenimento",
+ "title": "Tati Machado apresenta **Rafael**",
+ "subtitle": "O recomeço depois da perda de Rael",
+ "hero_icon": "heart",
+ "stats": [
+  {
+   "icon": "calendar",
+   "text": "Nasceu em **17/11**"
+  },
+  {
+   "icon": "heart",
+   "text": "Homenagem ao irmão **Rael**"
+  },
+  {
+   "icon": "alert",
+   "text": "Dias na **UTI neonatal**"
+  }
+ ],
+ "callout_icon": "heart",
+ "callout": "\"Ele é **tudo o que eu sempre sonhei**\"",
+ "carousel": [
+  {
+   "icon": "heart",
+   "head": "O nome",
+   "text": "Rafael homenageia **Rael**, o primeiro filho, que Tati perdeu na 33ª semana de gestação, em 2025."
+  },
+  {
+   "icon": "alert",
+   "head": "Uma gravidez de cuidados",
+   "text": "Ela usou **anticoagulante** por prevenção e teve **diabetes gestacional**: mais de quatro meses sem açúcar."
+  },
+  {
+   "icon": "users",
+   "head": "A chegada",
+   "text": "Rafael nasceu antes do previsto, passou dias na **UTI neonatal** e hoje é o \"poderoso chefinho\" da casa."
+  },
+  {
+   "kind": "end",
+   "text": "Histórias de luto e recomeço precisam ser contadas. **Você se identificou?**",
+   "cta": "Conte nos comentários"
+  }
+ ],
+ "hero_image": "file:///home/user/site/public/midia/2026-12-14/3.jpg"
+}

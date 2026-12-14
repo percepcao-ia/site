@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "categoria": "Política",
+  "credito": "Foto: Rosinei Coutinho/STF",
+  "licenca": "Wikimedia Commons, File:19.12.2025_-_Luiz_Fux.jpg, domínio público (foto oficial do STF)"
+ },
+ {
+  "n": 2,
+  "categoria": "Economia",
+  "credito": "Foto: Waldemir Barreto/Agência Senado",
+  "licenca": "Agência Senado via Agência Brasil (reprodução livre com crédito)"
+ },
+ {
+  "n": 3,
+  "categoria": "Entretenimento",
+  "credito": "Foto: Multishow (CC BY 3.0)",
+  "licenca": "Wikimedia Commons, File:Tati_Machado_01.jpg, CC BY 3.0, autor Multishow (2024)"
+ },
+ {
+  "n": 4,
+  "categoria": "Games",
+  "credito": "Foto: Zion Grassl/Wikimedia (CC BY-SA 4.0)",
+  "licenca": "Wikimedia Commons, File:Geoff_Keighley_presenting_at_The_Game_Awards_2022_1.png, CC BY-SA 4.0, autor Zion Grassl (foto da edição 2022, ilustrativa)"
+ },
+ {
+  "n": 5,
+  "categoria": "Tecnologia",
+  "credito": "Foto: Lukasz Kobus/Comissão Europeia (CC BY 4.0)",
+  "licenca": "Wikimedia Commons, File:Sundar_Pichai_-_2023_(cropped).jpg, CC BY 4.0, autor Lukasz Kobus (Comissão Europeia)"
+ }
+]

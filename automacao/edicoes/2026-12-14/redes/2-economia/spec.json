@@ -1,0 +1,45 @@
+{
+ "tag": "Economia",
+ "title": "Isenções fiscais com corte de **20%**",
+ "subtitle": "Ajuste fiscal vale já no Orçamento de 2027",
+ "hero_icon": "money",
+ "stats": [
+  {
+   "icon": "chart",
+   "text": "Gastos **+1,8%** reais"
+  },
+  {
+   "icon": "money",
+   "text": "Custeio **−30%**"
+  },
+  {
+   "icon": "users",
+   "text": "Emendas **−10%**"
+  }
+ ],
+ "callout_icon": "scale",
+ "callout": "Saúde, educação, Simples e Zona Franca **ficam de fora**",
+ "carousel": [
+  {
+   "icon": "alert",
+   "head": "Como funciona o gatilho",
+   "text": "Se a dívida crescer em relação ao PIB, o ano seguinte tem gastos limitados a **1,8%** de alta real e pessoal só com inflação."
+  },
+  {
+   "icon": "money",
+   "head": "Onde corta",
+   "text": "**30%** no custeio, **10%** nas emendas, 30% no Fundo Eleitoral e **20%** nas isenções tributárias."
+  },
+  {
+   "icon": "chart",
+   "head": "Quanto economiza",
+   "text": "O relator estima até **R$ 1 trilhão** em dez anos. A Câmara tirou o limite a repasses para estados e municípios."
+  },
+  {
+   "kind": "end",
+   "text": "Cortar isenção fiscal é o caminho certo para segurar a dívida? **Qual a sua opinião?**",
+   "cta": "Conte nos comentários"
+  }
+ ],
+ "hero_image": "file:///home/user/site/public/midia/2026-12-14/2.jpg"
+}
