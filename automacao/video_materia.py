@@ -4,7 +4,11 @@ legenda sincronizada com a voz (por pausas + proporção de caracteres) e barra 
 Uso: python3 automacao/video_materia.py spec.json saida.mp4
 spec: {"photo": "ref_sem_credito.jpg", "credit": "Foto: ...", "category": "Política",
        "title": "...", "script": "texto falado (tags [..] são ignoradas)", "audio": "voz.mp3",
-       "cotacao": true}   # faixa com dólar e euro do dia (PTAX/BCB); false para esconder
+       "cotacao": true,   # faixa com dólar e euro do dia (PTAX/BCB); false para esconder
+       "music": true,     # trilha própria (automacao/trilha/trilha.mp3) baixinha sob a voz; false para tirar
+       "music_db": -20}   # volume da trilha em relação à voz (dB; mais negativo = mais baixa)
+Trilha: gerada no ElevenLabs (efeitos sonoros v3, loop de 30 s), própria da Percepção, sem direitos de terceiros.
+Ela repete em loop, abaixa sozinha quando a voz fala (sidechain) e entra/sai com fade.
 """
 import json, re, subprocess, sys, os, tempfile, pathlib
 from PIL import Image, ImageDraw, ImageFont
@@ -14,6 +18,7 @@ BG, ACC, TXT, MUT = (39, 39, 39), (255, 199, 44), (249, 249, 249), (168, 168, 16
 FD = "/usr/share/fonts/opentype/inter/"
 F = lambda w, s: ImageFont.truetype(FD + f"Inter-{w}.otf", s)
 LOGO = HERE.parent / "public/marca/logo-percepcao.png"
+TRILHA = HERE / "trilha/trilha.mp3"
 
 def wrap(d, text, font, maxw):
     lines, cur = [], ""
@@ -124,11 +129,23 @@ def main(spec_path, out):
     fc = (f"[0:v]crop={W}:{PH}:x='(iw-{W})*t/{D:.2f}':y='20*t/{D:.2f}',pad={W}:{H}:0:0:color=0x272727[bg];"
           f"[bg][1:v]overlay=0:0[b1];[2:v]format=rgba[cp];[b1][cp]overlay=0:0:shortest=0[b2];"
           f"[b2][3:v]overlay=x='-W+W*t/{D:.2f}':y=H-10,format=yuv420p[v]")
+    music = spec.get("music", True)
+    music = str(TRILHA) if music is True else music
+    if music and os.path.exists(music):
+        mdb = spec.get("music_db", -20)
+        mus_in = ["-stream_loop", "-1", "-t", f"{D:.2f}", "-i", music]
+        afc = (f";[4:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,apad,atrim=0:{D:.2f},asplit[vz][sc];"
+               f"[5:a]aresample=44100,volume={mdb}dB,afade=t=in:st=0:d=1.2,afade=t=out:st={max(D - 1.8, 0):.2f}:d=1.8[m0];"
+               f"[m0][sc]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=500[m1];"
+               f"[vz][m1]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]")
+        amap = "[a]"
+    else:
+        mus_in, afc, amap = [], "", "4:a"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-t", f"{D:.2f}", "-i", f"{tmp}/photo.jpg",
                     "-loop", "1", "-framerate", "30", "-t", f"{D:.2f}", "-i", f"{tmp}/base.png",
                     "-f", "concat", "-safe", "0", "-i", f"{tmp}/caps.txt",
                     "-f", "lavfi", "-t", f"{D:.2f}", "-i", f"color=c=0xFFC72C:s={W}x10:r=30",
-                    "-i", spec["audio"], "-filter_complex", fc, "-map", "[v]", "-map", "4:a",
+                    "-i", spec["audio"], *mus_in, "-filter_complex", fc + afc, "-map", "[v]", "-map", amap,
                     "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
                     "-t", f"{D:.2f}", "-movflags", "+faststart", out], check=True)
     print("ok", out, f"{D:.1f}s", len(caps), "legendas")
