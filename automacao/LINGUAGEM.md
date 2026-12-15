@@ -25,5 +25,12 @@ O TikTok, o Instagram e o YouTube reduzem o alcance ou derrubam posts com estas 
 - Crianças: sem nome ou imagem de menor envolvido em crime ou tragédia.
 - Marcas e músicas: sem música com direitos nos vídeos; logos só em contexto de notícia.
 
-## 3. Conferência obrigatória antes da prévia
+## 3. Preconceito e discriminação (tolerância zero)
+Nunca publicar nada racista, xenofóbico, homofóbico, transfóbico, machista/misógino, capacitista, gordofóbico, etarista ou de intolerância religiosa. Isso vale para piada, ironia, gíria, apelido e estereótipo ("coisa de...", "típico de...", comparações com animais).
+- Nunca escrever ofensas ou xingamentos a grupos, nem entre aspas, nem para citar quem disse. Escrever "proferiu ofensas racistas", sem repetir a palavra.
+- Origem, cor, religião, orientação, gênero, idade, corpo ou deficiência só entram se forem o centro da notícia, com termos respeitosos (pessoa negra, pessoa com deficiência, pessoa trans, imigrante, refugiado).
+- Notícia sobre um caso de racismo, xenofobia etc.: tom neutro e respeitoso com a vítima, citar a lei (injúria racial e racismo são crimes no Brasil) e não expor a vítima.
+- Na dúvida, não publicar e perguntar ao Lipe na prévia.
+
+## 4. Conferência obrigatória antes da prévia
 `python3 automacao/checar_texto.py <arquivos>` aponta palavras sensíveis. Toda ocorrência precisa ser trocada ou justificada na prévia ao Lipe.

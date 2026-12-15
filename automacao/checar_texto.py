@@ -19,6 +19,8 @@ TERMOS = {
     "apostas": r"\bbets?\b|cassino|apostas? (esportiv|online)\w*",
     "isca": r"clique aqui|ganhe dinheiro|100% garantid\w*|renda extra",
     "acusação": r"\bladr[aã]o\w*|\bfraude\w*|\bgolpista\w*",
+    "preconceito (revisar tom)": r"racis\w*|injúria racial|xenof\w*|homof\w*|transf[oó]b\w*|machis\w*|mis[oó]gin\w*|capacit\w*|gordof\w*|etaris\w*|intoler[aâ]ncia religiosa|preconceit\w*|discrimina\w*",
+    "estereótipo": r"coisa de (pobre|preto|mulher|gay|baiano|nordestino|paraíba|velho)|típico de (pobre|preto|mulher|gay|baiano|nordestino|paraíba)|\bmacac[oa]s?\b|\bfavelad[oa]s?\b|\bretardad[oa]s?\b|\bdenegrir\b|\bmulat[oa]s?\b|\bopção sexual\b|\bhomossexualismo\b|\baleijad[oa]s?\b|\bdébil mental\b",
     "palavrão": r"\bporra\b|\bcaralho\b|\bmerda\b|\bfdp\b|\bput[ao]\b",
 }
 
