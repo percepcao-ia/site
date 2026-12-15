@@ -11,7 +11,7 @@
    - Preferir fontes com licença de reuso: Agência Brasil (CC BY, crédito "Foto: Nome/Agência Brasil"), Wikimedia Commons (licença livre, crédito do autor + licença), kits de imprensa oficiais (games/tecnologia), Agência Senado/Câmara/gov.br.
    - Não usar fotos de agências pagas (Reuters, AP, AFP, Getty, Folhapress) só com crédito: crédito não dá direito de uso.
    - `python3 automacao/imagem_blog.py ref.jpg public/midia/AAAA-MM-DD/<n>.jpg "Foto: …"` e preencher `credit` na matéria.
-5. **Áudio do site:** ElevenLabs, voz TAKuKj9mZMza3cA9jgXT, eleven_v4 (estilo acima), roteiro único da edição (~900 caracteres) → `public/midia/AAAA-MM-DD/audio.mp3`.
+5. **Áudio do site:** ElevenLabs, voz TAKuKj9mZMza3cA9jgXT, eleven_v4 (estilo acima), roteiro único e curto da edição (~350 caracteres, ~20 s) → `public/midia/AAAA-MM-DD/audio.mp3`.
 6. **Redes (plano econômico, guia visual do site: fundo #272727, destaque amarelo #FFC72C, texto #F9F9F9, Inter, logo oficial redonda; sem azul):**
    - **2 vídeos/dia** (Reels + Shorts + TikTok), das 2 matérias mais fortes, ~50 s cada (roteiro ~850 caracteres; gancho nos 2 primeiros segundos, pergunta no final). `python3 automacao/video_materia.py spec.json redes/videos/<n>-<categoria>.mp4`.
    - **Carrossel do Instagram:** capa com as 5 manchetes, 1 slide por matéria, slide final "link na bio". `python3 automacao/carrossel_edicao.py …`; converter os PNG para JPEG (o Instagram só aceita JPEG em carrossel).
