@@ -7,6 +7,11 @@
 3. **Texto** (PROMPT_LIPE.md): resumo autoral e humanizado ≤1400 caracteres, iniciando com CTA sem clichês, título chamativo, hashtags.
    - **Regras obrigatórias em LINGUAGEM.md:** só fatos reais e conferidos, e nada de palavras que as redes punem. Rodar `python3 automacao/checar_texto.py` em tudo (edição, roteiros, legendas) e corrigir antes da prévia.
    - **Voz (estilo):** sem "bom dia" nem bordões; emocional e um pouco acelerada. Abrir direto com o fato mais forte (número, nome). Modelo eleven_v4 com tags de emoção ([excited], [curious], [warmly], [surprised]) e números em algarismos; depois acelerar 8% (`atempo=1.08`).
+   - **Notícia triste ou delicada (pedido do Lipe, 15/12):** falecimento, tragédia, acidente, doença, violência, desastre, crise humanitária ou vítimas. Aqui o tom deve ser empático, sério e mais calmo, para não soar desumano:
+     - Voz: usar só [serious], [calm], [softly] e [warmly]. Nada de [excited], [surprised] ou exclamações. Velocidade normal, sem o `atempo=1.08`, e pausas um pouco maiores.
+     - Texto: abrir com o fato e com respeito às vítimas e famílias, não com um "gancho" chocante. Sem piada, ironia, trocadilho, "reviravolta" ou suspense. Final com uma reflexão ou com informação útil (como ajudar, onde buscar apoio), e não "comenta aqui".
+     - Vídeo e legenda: título sóbrio, sem emoji festivo e sem "marca quem vai com você". Se o vídeo inteiro for desse tipo, avisar na prévia.
+     - Em uma edição mista, cada trecho tem o seu tom. No áudio do site, a notícia delicada vem com [serious] ou [calm], mesmo que as outras sejam animadas.
 4. **Imagem de referência (blog, 3:2):** uma por matéria, sempre com crédito.
    - Preferir fontes com licença de reuso: Agência Brasil (CC BY, crédito "Foto: Nome/Agência Brasil"), Wikimedia Commons (licença livre, crédito do autor + licença), kits de imprensa oficiais (games/tecnologia), Agência Senado/Câmara/gov.br.
    - Não usar fotos de agências pagas (Reuters, AP, AFP, Getty, Folhapress) só com crédito: crédito não dá direito de uso.
@@ -20,6 +25,7 @@
 7. **Edição:** `src/content/edicoes/AAAA-MM-DD.md` (title dd/mm/aaaa, slug dd-mm-aaaa, cover, audio, stories[categoria, título, imagem, crédito, texto, fontes]). Áudio do site curto (~20 s, ~350 caracteres) para economizar créditos.
 8. **Aprovação (sempre):** branch `edicao-AAAA-MM-DD` a partir da main + PR "Edição dd/mm/aaaa" + prévia ao Lipe no projeto (prints do site, vídeos, carrossel, legendas, resultado do checar_texto). Nada é publicado sem o ok dele.
 9. **Depois do ok:** merge do PR na main (publica percepcaoia.com em ~1 min), copiar vídeos e JPEGs do carrossel para `public/redes/AAAA-MM-DD/` (o Instagram precisa de URL pública) e postar:
+   - Instagram (pedido do Lipe, 15/12): Reels só na aba Reels (`share_to_feed=false`, o script já faz) e o carrossel na grade do perfil.
    - Instagram: `python3 automacao/publicar_instagram.py carrossel …` e `reel …` com `--base https://percepcaoia.com/redes/AAAA-MM-DD --legenda … --publicar`.
    - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público).
    - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
