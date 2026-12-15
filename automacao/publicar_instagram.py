@@ -89,7 +89,7 @@ def main():
 
     if a.tipo == "reel":
         c = chamar("POST", f"{ig}/media", media_type="REELS", video_url=urls[0],
-                   caption=legenda, share_to_feed="true")
+                   caption=legenda, share_to_feed="false")  # Reels só na aba Reels (pedido do Lipe, 15/12)
         esperar_pronto(c["id"])
         criacao = c["id"]
     else:

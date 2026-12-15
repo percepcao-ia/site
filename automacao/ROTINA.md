@@ -25,6 +25,7 @@
 7. **Edição:** `src/content/edicoes/AAAA-MM-DD.md` (title dd/mm/aaaa, slug dd-mm-aaaa, cover, audio, stories[categoria, título, imagem, crédito, texto, fontes]). Áudio do site curto (~20 s, ~350 caracteres) para economizar créditos.
 8. **Aprovação (sempre):** branch `edicao-AAAA-MM-DD` a partir da main + PR "Edição dd/mm/aaaa" + prévia ao Lipe no projeto (prints do site, vídeos, carrossel, legendas, resultado do checar_texto). Nada é publicado sem o ok dele.
 9. **Depois do ok:** merge do PR na main (publica percepcaoia.com em ~1 min), copiar vídeos e JPEGs do carrossel para `public/redes/AAAA-MM-DD/` (o Instagram precisa de URL pública) e postar:
+   - Instagram (pedido do Lipe, 15/12): Reels só na aba Reels (`share_to_feed=false`, o script já faz) e o carrossel na grade do perfil.
    - Instagram: `python3 automacao/publicar_instagram.py carrossel …` e `reel …` com `--base https://percepcaoia.com/redes/AAAA-MM-DD --legenda … --publicar`.
    - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público).
    - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
