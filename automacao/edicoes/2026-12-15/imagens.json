@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "categoria": "Política",
+  "credito": "Foto: Marcello Casal Jr/Agência Brasil",
+  "licenca": "Agência Brasil (CC BY 4.0), fachada do STF"
+ },
+ {
+  "n": 2,
+  "categoria": "Economia",
+  "credito": "Foto: Marcello Casal Jr/Agência Brasil",
+  "licenca": "Agência Brasil (CC BY 4.0)"
+ },
+ {
+  "n": 3,
+  "categoria": "Entretenimento",
+  "credito": "Imagem: Divulgação/The Town",
+  "licenca": "banner oficial do site thetown.com.br (divulgação)"
+ },
+ {
+  "n": 4,
+  "categoria": "Games",
+  "credito": "Imagem: Divulgação/Rockstar Games",
+  "licenca": "arte oficial rockstargames.com/VI (divulgação)"
+ },
+ {
+  "n": 5,
+  "categoria": "Tecnologia",
+  "credito": "Imagem: Divulgação/OpenAI",
+  "licenca": "imagem oficial openai.com/index/meet-skydive (divulgação)"
+ }
+]
