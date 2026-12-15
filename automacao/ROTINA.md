@@ -13,7 +13,7 @@
    - `python3 automacao/imagem_blog.py ref.jpg public/midia/AAAA-MM-DD/<n>.jpg "Foto: …"` e preencher `credit` na matéria.
 5. **Áudio do site:** ElevenLabs, voz TAKuKj9mZMza3cA9jgXT, eleven_v4 (estilo acima), roteiro único e curto da edição (~350 caracteres, ~20 s) → `public/midia/AAAA-MM-DD/audio.mp3`.
 6. **Redes (plano econômico, guia visual do site: fundo #272727, destaque amarelo #FFC72C, texto #F9F9F9, Inter, logo oficial redonda; sem azul):**
-   - **2 vídeos/dia** (Reels + Shorts + TikTok), das 2 matérias mais fortes, ~50 s cada (roteiro ~850 caracteres; gancho nos 2 primeiros segundos, pergunta no final). `python3 automacao/video_materia.py spec.json redes/videos/<n>-<categoria>.mp4`.
+   - **2 vídeos/dia** (Reels + Shorts + TikTok), das 2 matérias mais fortes, ~50 s cada (roteiro ~850 caracteres; gancho nos 2 primeiros segundos, pergunta no final). Todo vídeo leva a faixa com **dólar e euro do dia** (PTAX do Banco Central, automático via automacao/cotacao.py; pedido do Lipe) e legenda um pouco menor. `python3 automacao/video_materia.py spec.json redes/videos/<n>-<categoria>.mp4`.
    - **Carrossel do Instagram:** capa com as 5 manchetes, 1 slide por matéria, slide final "link na bio". `python3 automacao/carrossel_edicao.py …`; converter os PNG para JPEG (o Instagram só aceita JPEG em carrossel).
    - **Legendas:** gancho + resumo em 1-2 frases + pergunta + "Siga a @percepcao.ia…" + 6-9 hashtags do tema. YouTube: SEMPRE começar a descrição com "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" (o script já faz). "Link na bio" só quando a edição já estiver no site.
    - `render.py` e `video.sh` (navy/amarelo) estão fora do guia: não usar.
