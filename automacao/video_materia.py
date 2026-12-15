@@ -3,7 +3,8 @@ Fundo #272727, destaque amarelo #FFC72C do guia Percepção, Inter, logo oficial
 legenda sincronizada com a voz (por pausas + proporção de caracteres) e barra de progresso amarela.
 Uso: python3 automacao/video_materia.py spec.json saida.mp4
 spec: {"photo": "ref_sem_credito.jpg", "credit": "Foto: ...", "category": "Política",
-       "title": "...", "script": "texto falado (tags [..] são ignoradas)", "audio": "voz.mp3"}
+       "title": "...", "script": "texto falado (tags [..] são ignoradas)", "audio": "voz.mp3",
+       "cotacao": true}   # faixa com dólar e euro do dia (PTAX/BCB); false para esconder
 """
 import json, re, subprocess, sys, os, tempfile, pathlib
 from PIL import Image, ImageDraw, ImageFont
@@ -48,7 +49,18 @@ def base(spec, out):
     for ln in wrap(d, spec["title"], tf, W - 128)[:4]:
         d.text((64, y), ln, font=tf, fill=TXT); y += 86
     d.line((64, y + 22, 224, y + 22), fill=ACC, width=8)
-    d.text((W // 2, H - 70), "percepcaoia.com", font=F("SemiBold", 30), fill=MUT, anchor="mm")
+    if spec.get("cotacao", True):                                # pedido do Lipe: dólar e euro do dia
+        try:
+            sys.path.insert(0, str(HERE)); import cotacao
+            txt, fonte = spec["cotacao"] if isinstance(spec.get("cotacao"), list) else cotacao.texto()
+            qf, sf = F("Bold", 34), F("Medium", 22)
+            tw = d.textlength(txt, font=qf); x0 = (W - tw) / 2
+            d.rounded_rectangle((x0 - 28, H - 178, x0 + tw + 28, H - 118), 30, fill=(24, 24, 24), outline=ACC, width=3)
+            d.text((W / 2, H - 148), txt, font=qf, fill=ACC, anchor="mm")
+            d.text((W / 2, H - 100), fonte, font=sf, fill=MUT, anchor="mm")
+        except Exception as e:
+            print("cotação indisponível:", e)
+    d.text((W // 2, H - 52), "percepcaoia.com", font=F("SemiBold", 30), fill=MUT, anchor="mm")
     im.save(out)
     return max(y + 90, 1400)                                     # onde as legendas começam
 
@@ -84,12 +96,12 @@ def timings(script, audio, dur):
 
 def caption(text, out, ytop):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    f = F("Black", 86); lines = wrap(d, text.upper(), f, W - 140)
+    f = F("Black", 70); lines = wrap(d, text.upper(), f, W - 160)   # legenda um pouco menor (pedido do Lipe)
     y = ytop + 40
     for ln in lines:
         tw = d.textlength(ln, font=f)
-        d.rounded_rectangle(((W - tw) / 2 - 22, y - 8, (W + tw) / 2 + 22, y + 100), 18, fill=ACC + (255,))
-        d.text((W / 2, y + 46), ln, font=f, fill=(20, 20, 20), anchor="mm"); y += 118
+        d.rounded_rectangle(((W - tw) / 2 - 20, y - 6, (W + tw) / 2 + 20, y + 84), 16, fill=ACC + (255,))
+        d.text((W / 2, y + 39), ln, font=f, fill=(20, 20, 20), anchor="mm"); y += 100
     im.save(out)
 
 def main(spec_path, out):
