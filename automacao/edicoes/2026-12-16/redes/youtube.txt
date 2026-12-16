@@ -1,0 +1,11 @@
+# YouTube Shorts (o script já põe "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" no topo)
+
+## 1-politica.mp4
+Título: Fachin, presidente do STF, é levado ao hospital: o que diz o boletim #shorts
+Descrição: legenda-1-politica.txt
+Tags: stf, edson fachin, lei da dosimetria, brasilia, noticias
+
+## 2-economia.mp4
+Título: Escala 5x2 começou hoje: o que muda para você #shorts
+Descrição: legenda-2-economia.txt
+Tags: escala 5x2, fim da escala 6x1, clt, trabalho, jornada de trabalho, noticias
