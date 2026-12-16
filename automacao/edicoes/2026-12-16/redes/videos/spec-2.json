@@ -1,0 +1,30 @@
+{
+ "category": "Economia",
+ "title": "Escala 5x2 começou hoje: o que muda para você",
+ "script": "[excited] Duas folgas por semana e salário igual. Começou hoje! A partir desta quarta-feira, a escala 5x2 vira a regra geral no Brasil. São cinco dias de trabalho e dois de descanso remunerado, e a jornada máxima cai de 44 para 42 horas por semana. [curious] As folgas podem ser seguidas ou separadas, e não precisam cair no sábado e no domingo. Comércio, restaurantes e hospitais continuam abrindo aos domingos, com rodízio de folgas. [surprised] E a sua hora fica mais valiosa: quem ganha 2.640 reais passa de 12 reais para 12 reais e 57 centavos por hora. Hora extra e banco de horas continuam valendo. [excited] E tem mais: em dezembro de 2027, o limite cai para 40 horas. O STF rejeitou os pedidos para adiar a mudança. [curious] E na sua empresa, a escala já mudou? Conta aqui nos comentários.",
+ "audio": "automacao/edicoes/2026-12-16/redes/videos/voz-2.mp3",
+ "cotacao": true,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/2.jpg",
+   "credit": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/2.jpg",
+   "credit": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "from": "E a sua hora",
+   "move": "zoom_in"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/2b-stf.jpg",
+   "credit": "Sede do STF · Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "from": "O STF rejeitou"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/2.jpg",
+   "credit": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "from": "E na sua empresa",
+   "move": "zoom_out"
+  }
+ ]
+}

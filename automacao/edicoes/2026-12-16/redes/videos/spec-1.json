@@ -1,0 +1,29 @@
+{
+ "category": "Política",
+ "title": "Fachin é levado ao hospital; boletim diz que ele está estável",
+ "script": "[calm] O presidente do Supremo Tribunal Federal, Edson Fachin, de 68 anos, foi levado ao hospital nesta terça-feira. [serious] Ele passou mal enquanto presidia a última sessão do ano do Conselho Nacional de Justiça e, por recomendação médica, foi para o Hospital DF Star, em Brasília. [calm] O boletim das 22h21 informa que o ministro teve dor abdominal, está clinicamente estável e faz exames. O hospital não informou a causa nem a previsão de alta. [serious] Horas antes, no plenário virtual, Fachin tinha aberto uma divergência parcial no julgamento da Lei da Dosimetria, que pode reduzir penas dos condenados pelo 8 de janeiro. Ele votou para derrubar o trecho que acelera a progressão de regime. A maioria da Corte seguiu o relator, Alexandre de Moraes, e validou a lei. [warmly] Enquanto Fachin se recupera, Moraes conduz os trabalhos do STF. Desejamos ao ministro uma boa recuperação.",
+ "audio": "automacao/edicoes/2026-12-16/redes/videos/voz-1.mp3",
+ "cotacao": true,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/1.jpg",
+   "credit": "Edson Fachin · Foto: Alejandro Zambrana/STF"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/1b-stf.jpg",
+   "credit": "Sede do STF · Foto: Marcello Casal Jr/Agência Brasil",
+   "from": "O boletim das 22h21"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/2b-stf.jpg",
+   "credit": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "from": "Horas antes"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-16/ref/1.jpg",
+   "credit": "Edson Fachin · Foto: Alejandro Zambrana/STF",
+   "from": "Enquanto Fachin se recupera",
+   "move": "zoom_out"
+  }
+ ]
+}
