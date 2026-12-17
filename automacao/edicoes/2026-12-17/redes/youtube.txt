@@ -1,0 +1,11 @@
+# YouTube Shorts (o script já põe "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" no topo)
+
+## 1-politica.mp4
+Título: Conta de luz: Câmara aprova dividir custo das baterias com todos os consumidores #shorts
+Descrição: legenda-1-politica.txt
+Tags: conta de luz, energia elétrica, câmara dos deputados, baterias, pl 3716, noticias
+
+## 2-tecnologia.mp4
+Título: TikTok leva multa recorde de 1,91 bilhão de euros na Europa #shorts
+Descrição: legenda-2-tecnologia.txt
+Tags: tiktok, união europeia, multa, redes sociais, dsa, tecnologia, noticias

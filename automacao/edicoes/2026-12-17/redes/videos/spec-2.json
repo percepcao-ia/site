@@ -1,0 +1,43 @@
+{
+ "category": "Tecnologia",
+ "title": "União Europeia multa o TikTok em 1,91 bilhão de euros",
+ "script": "[surprised] 1,91 bilhão de euros. Essa é a multa que a União Europeia aplicou ao TikTok nesta quinta, a maior da história da Lei de Serviços Digitais. [serious] Segundo a Comissão Europeia, o aplicativo ignorou os efeitos do próprio design na saúde física e mental dos usuários, principalmente dos mais jovens. Na mira estão a rolagem infinita, a reprodução automática e o feed personalizado. As ferramentas para limitar o tempo de uso foram consideradas pouco eficazes. [calm] O TikTok tem até o fim de maio para apresentar um plano de mudanças, que deve incluir desligar a rolagem infinita e criar limites de tempo para os mais jovens. A empresa discorda e vai recorrer. [curious] A decisão vale para a Europa, mas pode influenciar o debate por aqui. E você, usaria um limite de tempo no app?",
+ "audio": "automacao/edicoes/2026-12-17/redes/videos/voz-2.mp3",
+ "cotacao": true,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/5e-card-multa.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Comissão Europeia",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/5.jpg",
+   "credit": "Foto: Solen Feyissa/Flickr",
+   "from": "Segundo a Comissão Europeia"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/5f-card-recursos.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Comissão Europeia",
+   "from": "Na mira estão",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/5.jpg",
+   "credit": "Foto: Solen Feyissa/Flickr",
+   "from": "As ferramentas para limitar",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/5g-card-prazo.jpg",
+   "credit": "Arte: Percepção I.A · Fontes: Comissão Europeia e TikTok",
+   "from": "O TikTok tem até",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/5.jpg",
+   "credit": "Foto: Solen Feyissa/Flickr",
+   "from": "A decisão vale",
+   "move": "pan_right"
+  }
+ ]
+}
