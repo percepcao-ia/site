@@ -1,0 +1,40 @@
+{
+ "category": "Política",
+ "title": "Conta das baterias do setor elétrico pode ir para todos os consumidores",
+ "script": "[serious] A conta das grandes baterias do setor elétrico pode chegar a todos os consumidores. [curious] A Câmara aprovou na noite de quarta o projeto de lei 3716, que muda quem paga por essas baterias, usadas para guardar energia e reforçar o sistema. Hoje, esse custo fica só com as empresas geradoras. Com o projeto, ele passa a ser dividido entre todos os usuários finais de energia, como já acontece com outras contratações de reserva. [surprised] A votação teve virada: o plenário trocou o texto do relator pelo texto original, por 245 votos a 206, com apoio do governo. [calm] O autor, Arnaldo Jardim, diz que as geradoras já repassavam esse custo no preço da energia. Ainda não há estimativa oficial de impacto na conta. O projeto agora vai para o Senado. [curious] Você acha justo dividir esse custo com todo mundo?",
+ "audio": "automacao/edicoes/2026-12-17/redes/videos/voz-1.mp3",
+ "cotacao": true,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/1b-linhas.jpg",
+   "credit": "Foto: Tânia Rêgo/Agência Brasil"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/1c-plenario.jpg",
+   "credit": "Plenário da Câmara · Foto: Kayo Magalhães/Câmara dos Deputados",
+   "from": "A Câmara aprovou"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/1d-lampada.jpg",
+   "credit": "Foto: Marcello Casal Jr/Agência Brasil",
+   "from": "Hoje, esse custo"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/1c-plenario.jpg",
+   "credit": "Plenário da Câmara · Foto: Kayo Magalhães/Câmara dos Deputados",
+   "from": "A votação teve virada",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/1a-big.jpg",
+   "credit": "Arnaldo Jardim · Foto: Bruno Spada/Câmara dos Deputados",
+   "from": "O autor, Arnaldo Jardim"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-17/ref/1b-linhas.jpg",
+   "credit": "Foto: Tânia Rêgo/Agência Brasil",
+   "from": "O projeto agora vai",
+   "move": "pan_left"
+  }
+ ]
+}
