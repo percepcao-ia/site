@@ -1,0 +1,42 @@
+{
+ "category": "Política",
+ "title": "Salário mínimo de 2027: R$ 1.743 no Orçamento",
+ "script": "[excited] 1.743 reais. Esse é o salário mínimo previsto para 2027 no Orçamento que o Congresso acabou de aprovar. [curious] Na noite de quinta, deputados e senadores aprovaram as contas do país para o ano que vem: 7,5 trilhões de reais em despesas. O valor final do mínimo ainda sai por decreto do presidente. [serious] O texto reserva 57,4 bilhões para emendas parlamentares, que são recursos indicados por deputados e senadores para obras nos estados e cidades. A saúde fica com 282,7 bilhões e a educação com 213,6 bilhões, acima do mínimo da Constituição. [calm] E a meta é fechar as contas no azul, com sobra de 73,2 bilhões. Agora o texto vai para a sanção. [curious] E você, onde colocaria mais dinheiro em 2027?",
+ "audio": "automacao/edicoes/2026-12-18/redes/videos/voz-1.mp3",
+ "cotacao": true,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/1d-card-minimo.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Agência Câmara",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/1a-plenario.jpg",
+   "credit": "Sessão do Congresso · Foto: Vinicius Loures/Câmara dos Deputados",
+   "from": "Na noite de quinta"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/1e-card-emendas.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Agência Câmara",
+   "from": "O texto reserva",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/1b-braga.jpg",
+   "credit": "Eduardo Braga, relator · Foto: Bruno Spada/Câmara dos Deputados",
+   "from": "que são recursos"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/1f-card-saude.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Agência Câmara",
+   "from": "A saúde fica",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/1a-plenario.jpg",
+   "credit": "Sessão do Congresso · Foto: Vinicius Loures/Câmara dos Deputados",
+   "from": "E a meta",
+   "move": "pan_left"
+  }
+ ]
+}

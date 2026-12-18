@@ -1,0 +1,43 @@
+{
+ "category": "Economia",
+ "title": "IPVA 2027 em SP: tabela saiu e tem 3% de desconto",
+ "script": "[excited] O IPVA 2027 de São Paulo já tem valor. [curious] A Fazenda publicou nesta sexta a tabela com o valor venal de mais de 14 mil modelos de carros, motos e caminhões. A conta é simples: valor venal vezes a alíquota. Carro de passeio paga 4%, moto 2%. [warmly] Quem paga à vista em janeiro ganha 3% de desconto. O vencimento vai de 11 de janeiro, para placa final 1, até 22 de janeiro, para placa final 0. Também dá para parcelar em até 5 vezes, sem desconto. [surprised] E tem boa notícia para carro antigo: veículo fabricado em 2006 fica isento a partir de 2027, sem precisar pedir. [curious] Você vai pagar à vista ou parcelado? Manda pra quem precisa se programar.",
+ "audio": "automacao/edicoes/2026-12-18/redes/videos/voz-2.mp3",
+ "cotacao": true,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/2a-paulista.jpg",
+   "credit": "Avenida Paulista · Foto: Rovena Rosa/Agência Brasil"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/2e-card-aliquota.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Sefaz-SP/Metrópoles",
+   "from": "A conta é simples",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/2b-card-desconto.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Sefaz-SP/Metrópoles",
+   "from": "Quem paga à vista",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/2c-card-placa.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Sefaz-SP/Metrópoles",
+   "from": "O vencimento vai",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/2a-paulista.jpg",
+   "credit": "Avenida Paulista · Foto: Rovena Rosa/Agência Brasil",
+   "from": "Também dá para parcelar",
+   "move": "pan_left"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-18/ref/2d-card-2006.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Sefaz-SP/Metrópoles",
+   "from": "E tem boa notícia",
+   "move": "zoom_out"
+  }
+ ]
+}
