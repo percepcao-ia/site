@@ -1,0 +1,11 @@
+# YouTube Shorts (o script já põe "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" no topo)
+
+## 1-politica.mp4
+Título: Salário mínimo de 2027: Orçamento aprovado prevê R$ 1.743 #shorts
+Descrição: legenda-1-politica.txt
+Tags: salário mínimo, salário mínimo 2027, orçamento 2027, congresso, noticias
+
+## 2-economia.mp4
+Título: IPVA 2027 SP: tabela saiu, 3% de desconto e calendário por placa #shorts
+Descrição: legenda-2-economia.txt
+Tags: ipva 2027, ipva sp, ipva são paulo, desconto ipva, calendário ipva, noticias
