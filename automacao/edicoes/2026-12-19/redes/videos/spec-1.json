@@ -1,0 +1,53 @@
+{
+ "category": "Espaço",
+ "title": "Por que o verão não é culpa da distância do Sol",
+ "script": "[mysterious] Neste domingo, às 17h50, o Sol vai chegar a um ponto do céu que só alcança uma vez por ano. [curious] É o solstício de verão: o dia mais longo do ano aqui no Sul. [playful] E aposto que você acha que é verão porque a Terra está mais perto do Sol, né? [whispers] Não é. [excited] O ponto mais próximo do Sol só chega em 2 de janeiro, e nessa mesma época é inverno nos Estados Unidos e na Europa. Se fosse a distância, o planeta inteiro teria verão junto. [mysterious] O segredo está numa inclinação: o eixo da Terra é torto, cerca de 23,5 graus. Agora, o Sul está virado para o Sol, a luz chega mais direta e o dia fica mais longo. [curious] Em Porto Alegre, vão ser umas 14 horas de sol. Em Macapá, perto do Equador, quase nada muda. [playful] Manda pra aquele amigo que jura que o verão é culpa da distância.",
+ "audio": "automacao/edicoes/2026-12-19/redes/videos/voz-1.mp3",
+ "cotacao": false,
+ "photos": [
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1d-card-domingo.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Observatório Naval dos EUA",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1b-sol.jpg",
+   "credit": "O Sol · Imagem: NASA/SDO (domínio público)",
+   "from": "E aposto"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1e-card-perielio.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Observatório Naval dos EUA",
+   "from": "O ponto mais próximo",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1c-estacoes.jpg",
+   "credit": "A Terra em cada estação · Imagem: NASA (domínio público)",
+   "from": "Se fosse a distância"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1f-card-eixo.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: NASA",
+   "from": "O segredo",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1a-terra.jpg",
+   "credit": "A Terra no solstício de dezembro · Imagem: NASA/NOAA GOES Project (domínio público)",
+   "from": "Agora, o Sul"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1g-card-horas.jpg",
+   "credit": "Arte: Percepção I.A · cálculo astronômico aproximado",
+   "from": "Em Porto Alegre",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/2026-12-19/ref/1a-terra.jpg",
+   "credit": "A Terra no solstício de dezembro · Imagem: NASA/NOAA GOES Project (domínio público)",
+   "from": "Manda pra",
+   "move": "zoom_in"
+  }
+ ]
+}

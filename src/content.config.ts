@@ -13,6 +13,7 @@ const edicoes = defineCollection({
     video: z.string().optional(),
     quote: z.string().optional(),
     ticker: z.string().optional(),
+    tipo: z.enum(["noticias", "curiosidades"]).optional(), // fins de semana e feriados: "curiosidades"
     stories: z.array(z.object({
       category: z.string(),
       title: z.string(),

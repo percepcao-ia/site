@@ -1,0 +1,11 @@
+# YouTube Shorts (o script já põe "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" no topo)
+
+## 1-espaco.mp4
+Título: Por que o verão NÃO é culpa da distância do Sol? #shorts
+Descrição: legenda-1-espaco.txt
+Tags: solstício de verão, verão 2026, solstício, astronomia, curiosidades
+
+## 2-animais.mp4
+Título: O tubarão que vence os próprios irmãos antes de nascer #shorts
+Descrição: legenda-2-animais.txt
+Tags: tubarão-mangona, tubarão, animais, curiosidades sobre animais, curiosidades

@@ -30,7 +30,7 @@ const eds = (await getCollection('edicoes')).sort((a, b) => +b.data.date - +a.da
         </span>
         <span class="heads">
           {e.data.stories.slice(0, 3).map((s) => <span>{s.title}</span>)}
-          {e.data.stories.length > 3 && <em>+ {e.data.stories.length - 3} matérias</em>}
+          {e.data.stories.length > 3 && <em>+ {e.data.stories.length - 3} {e.data.tipo === 'curiosidades' ? 'curiosidades' : 'matérias'}</em>}
         </span>
       </a>
     ))}

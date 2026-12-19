@@ -16,7 +16,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline:
 <Base title={d.title} description={d.stories.map((s) => s.title).join(' · ').slice(0, 160)} image={d.cover}>
   <article class="wrap post">
     <h1>{d.title}</h1>
-    <p class="meta">{longDate} — {d.stories.length} {d.stories.length === 1 ? 'matéria' : 'matérias'}</p>
+    <p class="meta">{longDate} — {d.stories.length} {d.tipo === 'curiosidades' ? (d.stories.length === 1 ? 'curiosidade' : 'curiosidades') : (d.stories.length === 1 ? 'matéria' : 'matérias')}</p>
     <div class="share">
       <a href={`https://wa.me/?text=${share}`} aria-label="Compartilhar no WhatsApp" class="wa">WhatsApp</a>
       <a href={`https://twitter.com/intent/tweet?text=${share}`} aria-label="Compartilhar no X">X</a>

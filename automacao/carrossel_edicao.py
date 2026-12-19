@@ -2,6 +2,7 @@
 Guia visual do site: fundo #272727, destaque amarelo #FFC72C do guia Percepção, texto #F9F9F9, Inter, logo oficial redonda.
 Uso: python3 automacao/carrossel_edicao.py src/content/edicoes/AAAA-MM-DD.md saida_dir [resumos.json]
 resumos.json: {"1": "resumo curto da matéria 1", ...} (sem ele, usa a 1ª frase do texto)
+Edição de curiosidades (fins de semana e feriados): "tipo: curiosidades" no front matter troca os textos da capa e do fim.
 """
 import sys, os, re, yaml, pathlib
 from PIL import Image, ImageDraw, ImageFont
@@ -35,10 +36,11 @@ def first_sentence(text):
 def main(md, out, resumos=None):
     rs = __import__("json").load(open(resumos)) if resumos else {}
     fm = yaml.safe_load(open(md).read().split("---")[1]); st = fm["stories"]; tot = len(st) + 2
+    cur = fm.get("tipo") == "curiosidades"
     os.makedirs(out, exist_ok=True)
     # capa
     im = Image.new("RGB", (W, H), BG); head(im, 1, tot); d = ImageDraw.Draw(im)
-    d.text((60, 250), " ".join("EDIÇÃO DO DIA"), font=F("Bold", 30), fill=ACC)
+    d.text((60, 250), " ".join(f"{len(st)} CURIOSIDADES" if cur else "EDIÇÃO DO DIA"), font=F("Bold", 30), fill=ACC)
     d.text((60, 300), fm["title"], font=F("ExtraBold", 120), fill=TXT)
     y = 470
     for s in st:
@@ -68,11 +70,11 @@ def main(md, out, resumos=None):
     im = Image.new("RGB", (W, H), BG); head(im, tot, tot); d = ImageDraw.Draw(im)
     lg = Image.open(SITE / "public/marca/logo-percepcao.png").convert("RGBA").resize((300, 300), Image.LANCZOS)
     m = Image.new("L", (300, 300), 0); ImageDraw.Draw(m).ellipse((0, 0, 299, 299), fill=255); im.paste(lg, (390, 300), m)
-    d.text((W // 2, 700), "As 5 matérias completas", font=F("ExtraBold", 58), fill=TXT, anchor="mm")
+    d.text((W // 2, 700), f"As {len(st)} curiosidades completas" if cur else "As 5 matérias completas", font=F("ExtraBold", 58), fill=TXT, anchor="mm")
     d.text((W // 2, 772), "estão no site, com áudio", font=F("ExtraBold", 58), fill=TXT, anchor="mm")
     d.rounded_rectangle((200, 880, 880, 990), 18, fill=ACC)
     d.text((W // 2, 935), "Link na bio", font=F("Bold", 46), fill=(20, 20, 20), anchor="mm")
-    d.text((W // 2, 1080), "Qual matéria de hoje mais chamou sua atenção?", font=F("Medium", 32), fill=P, anchor="mm")
+    d.text((W // 2, 1080), "Qual delas você já sabia?" if cur else "Qual matéria de hoje mais chamou sua atenção?", font=F("Medium", 32), fill=P, anchor="mm")
     im.save(f"{out}/carrossel_{tot:02d}.png")
     print("ok", tot, "slides")
 
