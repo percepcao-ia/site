@@ -1,7 +1,7 @@
 """Motor de vídeo em motion graphics (Shorts/Reels de curiosidades) — Percepção I.A.
 Desenha cada quadro com cairo (vetor com antialias): fundo animado, cenas animadas por tema,
 legenda que pula, cabeçalho com logo e barra de progresso. Áudio: voz + trilha com ducking (igual video_materia.py).
-Uso: python3 motion.py <video1|video2> voz.mp3 trilha.mp3 roteiro.txt saida.mp4
+Requer: pip install pycairo. Uso: python3 automacao/motion.py <video1|video2> voz.mp3 trilha.mp3 roteiro.txt saida.mp4
 """
 import math, random, re, subprocess, sys, os, importlib.util
 import numpy as np, cairo
@@ -10,10 +10,12 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 BG = (39, 39, 39); Y = (255, 199, 44); T = (249, 249, 249)
 FD = "/usr/share/fonts/opentype/inter/"
-SITE = "/home/user/site"
+import pathlib
+HERE = pathlib.Path(__file__).resolve().parent
+SITE = str(HERE.parent)
 LOGO = SITE + "/public/marca/logo-percepcao.png"
-REF = SITE + "/automacao/edicoes/extra-2026-12-19/ref"
-spec = importlib.util.spec_from_file_location("vm", "/home/user/work/video_materia.py")
+REF = os.environ.get("REF", SITE + "/automacao/edicoes/extra-2026-12-19/ref")
+spec = importlib.util.spec_from_file_location("vm", str(HERE / "video_materia.py"))
 vm = importlib.util.module_from_spec(spec); spec.loader.exec_module(vm)
 
 def C(rgb, a=1.0): return (rgb[0] / 255, rgb[1] / 255, rgb[2] / 255, a)
