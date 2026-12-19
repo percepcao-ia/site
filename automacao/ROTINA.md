@@ -24,3 +24,9 @@
    - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público).
    - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
    - Responder na thread com os links de tudo.
+
+## Fins de semana e feriados: edição de curiosidades (decisão do Lipe, 17/12)
+- Mesma estrutura (site + áudio + 2 vídeos + carrossel), mas com **5 curiosidades** em vez de notícias, guiadas pelo que está em alta (YouTube mostPopular BR, Trends, TikTok) e sempre com fonte confiável (NASA, FAPESP, universidades, fabricantes).
+- Front matter com `tipo: curiosidades` e **sem cotação** (`ticker` vazio; vídeos com `"cotacao": false`).
+- Vídeo 1: espaço/ciência; vídeo 2: bicho estranho ou corpo humano. Voz com tom divertido e de mistério ([mysterious], [whispers], [playful]); trilha de mistério própria (ElevenLabs efeitos sonoros v3) em vez da trilha A.
+- Hashtags: #curiosidades #percepcaoia + 3 do tema. Final: "Manda pra quem...".
