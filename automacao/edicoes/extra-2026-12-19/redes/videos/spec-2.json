@@ -1,0 +1,56 @@
+{
+ "category": "Curiosidades",
+ "title": "Seu próximo colega de trabalho pode ser uma IA?",
+ "script": "[curious] Imagina chegar no trabalho e o seu colega novo não ser uma pessoa... e sim uma IA. [excited] Isso já tem nome: agente de inteligência artificial. [serious] A diferença é que ele não só responde. Ele faz. Consulta sistemas, preenche planilhas e encaminha pedidos, tudo em sequência, com pouca ajuda humana. [surprised] No mercado imobiliário, um estudo que leva de 3 a 4 dias pode cair pra cerca de 30 minutos. [curious] E no Brasil, metade das grandes empresas já usa IA, segundo o Cetic.br. [mysterious] Então ele vai substituir equipes inteiras? [serious] Calma. A consultoria Gartner prevê que mais de 40% dos projetos com agentes vão ser cancelados até 2027, por custo alto e resultado pouco claro. [warmly] O que está mudando é o papel das pessoas: menos tarefa repetitiva, mais decisão e revisão. [playful] Manda pra aquele colega que ainda copia e cola planilha na mão.",
+ "audio": "automacao/edicoes/extra-2026-12-19/redes/videos/voz-2.mp3",
+ "cotacao": false,
+ "music": "/home/user/work/misterio-b.mp3",
+ "photos": [
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/p-servers.jpg",
+   "credit": "Servidores · Foto: Victor Grigas/Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/2a-card-agente.jpg",
+   "credit": "Arte: Percepção I.A",
+   "from": "Isso já tem nome",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/p-servers.jpg",
+   "credit": "Servidores · Foto: Victor Grigas/Wikimedia Commons (CC BY-SA 3.0)",
+   "from": "Consulta sistemas",
+   "move": "zoom_in"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/2b-card-dias.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: CartaCapital",
+   "from": "No mercado",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/2c-card-metade.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: TIC Empresas, Cetic.br",
+   "from": "E no Brasil",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/2d-card-gartner.jpg",
+   "credit": "Arte: Percepção I.A · Fonte: Gartner (previsão de 2025)",
+   "from": "Calma",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/2e-card-papel.jpg",
+   "credit": "Arte: Percepção I.A",
+   "from": "O que está mudando",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/2a-card-agente.jpg",
+   "credit": "Arte: Percepção I.A",
+   "from": "Manda pra",
+   "move": "zoom_in"
+  }
+ ]
+}

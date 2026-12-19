@@ -1,0 +1,66 @@
+{
+ "category": "Curiosidades",
+ "title": "Existe uma 5ª dimensão? O que a ciência já sabe",
+ "script": "[mysterious] E se existisse uma dimensão a mais... bem do seu lado, e você nunca percebesse? [curious] A gente vive em 3 dimensões de espaço: altura, largura e profundidade. E ainda tem o tempo. [excited] Mas a teoria das cordas, uma das ideias mais ousadas da física, precisa de 10 dimensões pra funcionar. [whispers] As que faltam estariam enroladas, minúsculas, menores que um átomo. [surprised] Tem físico que acha que isso explicaria por que a gravidade é tão fraca: parte dela estaria escapando pra essas outras dimensões. [serious] E isso já foi testado. O LHC, o maior acelerador de partículas do mundo, procurou sinais dessas dimensões... e até agora, nada. [mysterious] E os universos paralelos? Uma ideia da física quântica, de 1957, diz que cada possibilidade vira um universo separado. Só que ninguém sabe como testar. [playful] Por enquanto, a 5ª dimensão é só teoria. Manda pra aquele amigo que jura que já viveu esse dia antes.",
+ "audio": "automacao/edicoes/extra-2026-12-19/redes/videos/voz-1.mp3",
+ "cotacao": false,
+ "music": "/home/user/work/misterio-a.mp3",
+ "photos": [
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/p-nasa-PIA04921.jpg",
+   "credit": "Galáxia de Andrômeda · Imagem: NASA/JPL-Caltech (domínio público)"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/1a-card-3d.jpg",
+   "credit": "Arte: Percepção I.A",
+   "from": "A gente vive",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/1b-card-10.jpg",
+   "credit": "Arte: Percepção I.A",
+   "from": "Mas a teoria",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/1c-card-enroladas.jpg",
+   "credit": "Arte: Percepção I.A · Calabi-Yau: Jbourjai/Wikimedia Commons (domínio público)",
+   "from": "As que faltam",
+   "move": "zoom_in"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/1d-card-gravidade.jpg",
+   "credit": "Arte: Percepção I.A",
+   "from": "Tem físico",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/p-CERN_LHC_Tunnel1.jpg",
+   "credit": "Túnel do LHC · Foto: Julian Herzog/Wikimedia Commons (CC BY-SA 3.0)",
+   "from": "E isso já foi"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/1e-card-lhc.jpg",
+   "credit": "Arte: Percepção I.A · Fontes: CERN, ATLAS e CMS",
+   "from": "e até agora",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/1f-card-1957.jpg",
+   "credit": "Arte: Percepção I.A · Hugh Everett, 1957",
+   "from": "E os universos",
+   "move": "zoom_out"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/p-nasa-GSFC_20171208_Archive_e001651.jpg",
+   "credit": "Campo Ultra Profundo · Imagem: NASA/ESA (domínio público)",
+   "from": "Só que ninguém"
+  },
+  {
+   "photo": "automacao/edicoes/extra-2026-12-19/ref/p-nasa-GSFC_20171208_Archive_e001061.jpg",
+   "credit": "Imagem: NASA/ESA (domínio público)",
+   "from": "Manda pra",
+   "move": "zoom_in"
+  }
+ ]
+}
