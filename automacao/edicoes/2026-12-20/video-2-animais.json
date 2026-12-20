@@ -1,0 +1,26 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "v/r2.txt",
+ "audio": "/tmp/ed/v/voz-2.mp3",
+ "trilha": "/tmp/ed/v/misterio.mp3",
+ "cotacao": false,
+ "cenas": [
+  {"tipo": "foto", "chapeu": "Animais", "titulo": "O segredo da lambida do tigre", "destaque": ["tigre"],
+   "fotos": [{"arquivo": "/tmp/ed/img/tigre1.jpg", "credito": "Tigre-branco · Foto: Basile Morin/Wikimedia Commons (CC BY-SA 4.0)"}]},
+  {"tipo": "foto", "de": "A língua dos felinos", "chapeu": "Papilas", "titulo": "Espinhos de queratina, como as unhas",
+   "fotos": [{"arquivo": "/tmp/ed/img/gato1.jpg", "credito": "Língua de gato · Foto: NackteElfe/Wikimedia Commons (CC BY-SA 3.0)"}]},
+  {"tipo": "numero", "de": "Só o gato doméstico", "valor": "290", "legenda": "espinhos na língua de um gato",
+   "fundo": "/tmp/ed/img/gato3.jpg", "credito": "Foto: PAKUTASO"},
+  {"tipo": "frase", "de": "Em 2018", "texto": "Georgia Tech, 2018: um segredo na ponta", "destaque": ["2018"],
+   "fundo": "/tmp/ed/img/gato1.jpg", "credito": "Foto: NackteElfe/Wikimedia Commons (CC BY-SA 3.0)"},
+  {"tipo": "frase", "de": "a ponta de cada", "texto": "Cada papila é oca, como um canudinho", "destaque": ["canudinho"]},
+  {"tipo": "foto", "de": "Ela puxa a saliva", "chapeu": "Como funciona", "titulo": "A saliva vai direto perto da pele",
+   "fotos": [{"arquivo": "/tmp/ed/img/gato2.jpg", "credito": "Foto: PAKUTASO"}]},
+  {"tipo": "lista", "de": "Eles estudaram", "titulo": "6 felinos, o mesmo truque", "itens": ["Gato e lince", "Puma e leopardo-das-neves", "Tigre e leão"]},
+  {"tipo": "numero", "de": "No leão", "valor": "2,7", "sufixo": " mm", "legenda": "o tamanho de cada espinho do leão",
+   "fundo": "/tmp/ed/img/tigre2.jpg", "credito": "Foto: Charles Barilleaux/Wikimedia Commons (CC BY 2.0)"},
+  {"tipo": "numero", "de": "E não é só", "valor": "24", "sufixo": "%", "legenda": "do tempo acordado se lambendo",
+   "fundo": "/tmp/ed/img/gato3.jpg", "credito": "Foto: PAKUTASO"},
+  {"tipo": "pergunta", "de": "Manda pra quem", "texto": "Qual é o seu felino favorito?", "destaque": ["favorito?"], "cta": "Manda pra quem tem gato"}
+ ]
+}
