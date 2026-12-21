@@ -64,6 +64,8 @@ def main():
     p.add_argument("--base", help="URL pública da pasta das mídias no site")
     p.add_argument("--legenda", help="arquivo .txt com a legenda")
     p.add_argument("--publicar", action="store_true", help="posta de verdade")
+    p.add_argument("--so-reels", action="store_true",
+                   help="Reel só na aba Reels (share_to_feed=false). Sem a opção, o Reel aparece também no feed")
     a = p.parse_args()
 
     ig = os.environ.get("IG_USER_ID")
@@ -89,7 +91,7 @@ def main():
 
     if a.tipo == "reel":
         c = chamar("POST", f"{ig}/media", media_type="REELS", video_url=urls[0],
-                   caption=legenda, share_to_feed="true")
+                   caption=legenda, share_to_feed="false" if a.so_reels else "true")
         esperar_pronto(c["id"])
         criacao = c["id"]
     else:

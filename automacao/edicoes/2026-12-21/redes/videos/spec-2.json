@@ -1,0 +1,103 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "[excited] Multa de até 2% do faturamento mundial. É isso que as empresas podem pagar se descumprirem o marco da inteligência artificial, que a Câmara vota hoje. [curious] O projeto já passou no Senado em 2024, e o relator, Aguinaldo Ribeiro, mudou pontos importantes. [serious] Chatbots vão ter que avisar crianças e adolescentes que são uma IA, no começo da conversa e a cada 3 horas, e sugerir pausas. [curious] Empresas de IA generativa vão publicar um resumo das obras usadas no treino e pagar os autores, que podem dizer não. [calm] E nasce um conselho nacional de IA, ligado à Casa Civil. As empresas terão 12 meses para se adaptar. [serious] Se passar na Câmara, o texto volta ao Senado, que pode votar ainda hoje. [curious] E você, acha que a IA precisa de regras mais duras?",
+ "audio": "automacao/edicoes/2026-12-21/redes/videos/voz-2.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "numero",
+   "valor": "2",
+   "prefixo": "",
+   "sufixo": "%",
+   "legenda": "do faturamento mundial: a multa máxima",
+   "fundo": "automacao/edicoes/2026-12-21/ref/5b-plenario.jpg",
+   "credito": "Plenário da Câmara · Foto: Bruno Spada/Câmara dos Deputados"
+  },
+  {
+   "tipo": "foto",
+   "de": "que a Câmara vota hoje",
+   "chapeu": "Câmara",
+   "titulo": "Marco da IA vai a voto hoje",
+   "destaque": [
+    "hoje"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-21/ref/5b-plenario.jpg",
+     "credito": "Plenário da Câmara · Foto: Bruno Spada/Câmara dos Deputados"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "O projeto já passou",
+   "chapeu": "Relator",
+   "titulo": "Aguinaldo Ribeiro mudou o texto do Senado",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-21/ref/5a-plenario.jpg",
+     "credito": "Sessão do Congresso · Foto: Vinicius Loures/Câmara dos Deputados"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "Chatbots vão ter",
+   "texto": "Chatbot avisa que é IA a cada 3 horas",
+   "destaque": [
+    "IA",
+    "3 horas"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "de": "Empresas de IA generativa",
+   "titulo": "Direitos autorais",
+   "itens": [
+    "Resumo das obras usadas",
+    "Pagamento aos autores",
+    "Autor pode dizer não"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "E nasce um conselho",
+   "chapeu": "Governo",
+   "titulo": "Conselho de IA ligado à Casa Civil",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-21/ref/5c-congresso.jpg",
+     "credito": "Congresso Nacional · Foto: Marcelo Jorge Vieira/Wikimedia (CC BY-SA 2.0)"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "As empresas terão",
+   "valor": "12",
+   "prefixo": "",
+   "sufixo": " meses",
+   "legenda": "para as empresas se adaptarem"
+  },
+  {
+   "tipo": "frase",
+   "de": "Se passar na Câmara",
+   "texto": "Depois volta ao Senado",
+   "destaque": [
+    "Senado"
+   ],
+   "fundo": "automacao/edicoes/2026-12-21/ref/5c-congresso.jpg",
+   "credito": "Congresso Nacional · Foto: Marcelo Jorge Vieira/Wikimedia (CC BY-SA 2.0)"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "E você",
+   "texto": "A IA precisa de regras mais duras?",
+   "destaque": [
+    "duras?"
+   ],
+   "cta": "Comenta aqui"
+  }
+ ]
+}
