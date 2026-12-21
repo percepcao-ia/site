@@ -35,7 +35,7 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
    - **Teste de 3 dias (20, 21 e 22/12, decisão do Lipe em 19/12): Reels TAMBÉM no feed.** Usar o `publicar_instagram.py` da main sem `--so-reels` (share_to_feed=true). Do dia 23/12 em diante, voltar a `--so-reels` só se o Lipe decidir, olhando o alcance do teste. Não usar a cópia do script da branch rotina-tom-empatico (ela força só a aba Reels).
    - **YouTube:** se o Lipe confirmar (conversa de estratégia de 20/12) que os Shorts enviados pela API ficam sem alcance até a auditoria do Google, NÃO subir pela API: entregar vídeo + título + descrição para ele postar pelo celular. Até essa confirmação, seguir subindo pela API.
    - Instagram: `python3 automacao/publicar_instagram.py carrossel …` e `reel …` com `--base https://percepcaoia.com/redes/AAAA-MM-DD --legenda … --publicar`.
-   - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público).
+   - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público). O script manda **categoria 24 (Entretenimento)**, idioma e áudio pt-BR: os Shorts com categoria 25 (Notícias) ficaram com 0-8 views, e os enviados à mão com 24 tiveram 66 a 1.857 (comparação de 21/12).
    - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
    - Responder na thread com os links de tudo.
 

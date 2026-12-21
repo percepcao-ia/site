@@ -81,7 +81,7 @@ def main():
     meta = {
         "snippet": {"title": titulo, "description": desc[:5000],
                     "tags": [t.strip() for t in a.tags.split(",") if t.strip()],
-                    "categoryId": "25", "defaultLanguage": "pt-BR",
+                    "categoryId": "24", "defaultLanguage": "pt-BR",
                     "defaultAudioLanguage": "pt-BR"},  # sem isso o YouTube marcava pt-PT (17/12)
         "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False},
     }
