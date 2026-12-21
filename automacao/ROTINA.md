@@ -35,7 +35,7 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
    - **Teste de 3 dias (20, 21 e 22/12, decisão do Lipe em 19/12): Reels TAMBÉM no feed.** Usar o `publicar_instagram.py` da main sem `--so-reels` (share_to_feed=true). Do dia 23/12 em diante, voltar a `--so-reels` só se o Lipe decidir, olhando o alcance do teste. Não usar a cópia do script da branch rotina-tom-empatico (ela força só a aba Reels).
    - **YouTube:** se o Lipe confirmar (conversa de estratégia de 20/12) que os Shorts enviados pela API ficam sem alcance até a auditoria do Google, NÃO subir pela API: entregar vídeo + título + descrição para ele postar pelo celular. Até essa confirmação, seguir subindo pela API.
    - Instagram: `python3 automacao/publicar_instagram.py carrossel …` e `reel …` com `--base https://percepcaoia.com/redes/AAAA-MM-DD --legenda … --publicar`.
-   - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público).
+   - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público). O script manda **categoria 24 (Entretenimento)**, idioma e áudio pt-BR: os Shorts com categoria 25 (Notícias) ficaram com 0-8 views, e os enviados à mão com 24 tiveram 66 a 1.857 (comparação de 21/12).
    - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
    - Responder na thread com os links de tudo.
 
@@ -46,7 +46,7 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
    - **IA do Instagram (Meta AI) e do TikTok:** se o computador do Lipe estiver conectado, usar o navegador do app (TikTok Creative Center: hashtags e músicas em alta no Brasil; busca do TikTok/Instagram pelo tema). Na nuvem esses sites não abrem: aí decidir só pelo radar + pesquisa na web e **avisar na prévia** que as IAs do Instagram/TikTok não foram consultadas.
    - Critérios: alta nas últimas 24-48 h, interesse do público BR, dá pra contar em 45 s com imagem real ou cena animada, fonte confiável. Evitar tema já usado nos últimos 3 dias.
    - 12h e 17h não repetem a mesma área no dia (ex.: 12h games, 17h mistério). Mistério sempre com base real (caso, descoberta, fenômeno com fonte); nada de boato apresentado como fato.
-3. **Roteiro** ~700-850 caracteres, gancho no 1º segundo, pergunta/"manda pra quem…" no final, `checar_texto.py`. Voz: games/entretenimento animada ([excited], [playful]); mistério com [mysterious], [whispers], [curious]. Sem cotação (`"cotacao": false`).
+3. **Roteiro** ~700-850 caracteres, gancho no 1º segundo, pergunta/"manda pra quem…" no final, `checar_texto.py`. Voz: games/entretenimento animada ([excited], [playful]); mistério com [mysterious], [curious], em voz normal: **nunca sussurrada, sem a tag [whispers]** (Lipe, 21/12). Sem cotação (`"cotacao": false`).
 4. **Imagens:** kits de imprensa oficiais (publishers de games, estúdios, streamings), Wikimedia, NASA. Nunca baixar trailer do YouTube.
 5. **Prévia** ao Lipe no projeto (vídeo + legendas de IG/YT/TikTok + por que esse tema foi escolhido, com os números do radar). Só publicar depois do ok: arquivos em `public/redes/AAAA-MM-DD/<hora>-<tema>.mp4` (PR pequeno + merge para ter URL pública), Reel no Instagram (só na aba Reels), Short no YouTube, TikTok pelo Lipe.
 6. Legenda: no máximo 5 hashtags: #percepcaoia + #games/#entretenimento/#misterio + 3 do tema. Publicação segue as regras do passo 9 acima (teste de Reels no feed, YouTube pela API ou pelo celular).
@@ -54,5 +54,5 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
 ## Fins de semana e feriados: edição de curiosidades (decisão do Lipe, 17/12)
 - Mesma estrutura (site + áudio + 2 vídeos + carrossel), mas com **5 curiosidades** em vez de notícias, guiadas pelo que está em alta (YouTube mostPopular BR, Trends, TikTok) e sempre com fonte confiável (NASA, FAPESP, universidades, fabricantes).
 - Front matter com `tipo: curiosidades` e **sem cotação** (`ticker` vazio; vídeos com `"cotacao": false`).
-- Vídeo 1: espaço/ciência; vídeo 2: bicho estranho ou corpo humano. Voz com tom divertido e de mistério ([mysterious], [whispers], [playful]); trilha de mistério própria (ElevenLabs efeitos sonoros v3) em vez da trilha A.
+- Vídeo 1: espaço/ciência; vídeo 2: bicho estranho ou corpo humano. Voz com tom divertido e de mistério ([mysterious], [curious], [playful]), envolvente e em voz normal: **nunca sussurrada, sem a tag [whispers]** (Lipe, 21/12); trilha de mistério própria (ElevenLabs efeitos sonoros v3) em vez da trilha A.
 - Hashtags: #curiosidades #percepcaoia + 3 do tema. Final: "Manda pra quem...".
