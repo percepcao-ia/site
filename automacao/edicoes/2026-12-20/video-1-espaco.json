@@ -1,0 +1,28 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "v/r1.txt",
+ "audio": "/tmp/ed/v/voz-1.mp3",
+ "trilha": "/tmp/ed/v/misterio.mp3",
+ "cotacao": false,
+ "cenas": [
+  {"tipo": "foto", "chapeu": "Véspera de Natal", "titulo": "A foto mais famosa da Terra", "destaque": ["Terra"],
+   "fotos": [{"arquivo": "/tmp/ed/img/as08-14-2383.jpg", "credito": "Earthrise · Foto: Bill Anders/NASA"}]},
+  {"tipo": "numero", "de": "Dezembro de 1968", "valor": "1968", "legenda": "a Apollo 8 parte rumo à Lua",
+   "fundo": "/tmp/ed/img/S68-56050.jpg", "credito": "Lançamento da Apollo 8 · Foto: NASA"},
+  {"tipo": "foto", "de": "A Apollo 8 leva", "chapeu": "Apollo 8", "titulo": "Borman, Lovell e Anders",
+   "fotos": [{"arquivo": "/tmp/ed/img/jsc2008e049010.jpg", "credito": "Atrás: Borman, Lovell e Anders · Foto: NASA"}]},
+  {"tipo": "frase", "de": "Eles são os primeiros", "texto": "Os primeiros humanos a dar a volta na Lua", "destaque": ["Lua"],
+   "fundo": "/tmp/ed/img/as08-14-2506.jpg", "credito": "A Lua vista da Apollo 8 · Foto: NASA"},
+  {"tipo": "numero", "de": "Nas 3 primeiras", "valor": "3", "legenda": "voltas com a janela virada para o lado errado",
+   "fundo": "/tmp/ed/img/as08-12-2193.jpg", "credito": "Superfície da Lua · Foto: NASA"},
+  {"tipo": "frase", "de": "Na quarta órbita", "texto": "4ª órbita: a nave gira", "destaque": ["4ª"],
+   "fundo": "/tmp/ed/img/as08-12-2193.jpg", "credito": "Superfície da Lua · Foto: NASA"},
+  {"tipo": "foto", "de": "Anders faz uma foto", "chapeu": "1º clique", "titulo": "Primeiro, em preto e branco",
+   "fotos": [{"arquivo": "/tmp/ed/img/as08-13-2329.jpg", "credito": "Foto: Bill Anders/NASA"}]},
+  {"tipo": "foto", "de": "Segundos depois", "chapeu": "Earthrise", "titulo": "O nascer da Terra", "destaque": ["Terra"],
+   "fotos": [{"arquivo": "/tmp/ed/img/as08-14-2383.jpg", "credito": "Earthrise, 24/12/1968 · Foto: Bill Anders/NASA"}]},
+  {"tipo": "frase", "de": "Anders resumiu", "texto": "A coisa mais importante foi descobrir a Terra", "destaque": ["Terra"],
+   "fundo": "/tmp/ed/img/as08-14-2383.jpg", "credito": "Bill Anders, Apollo 8 · Foto: NASA"},
+  {"tipo": "pergunta", "de": "Manda pra quem", "texto": "Você já tinha visto essa foto?", "destaque": ["foto?"], "cta": "Manda pra quem ama o espaço"}
+ ]
+}
