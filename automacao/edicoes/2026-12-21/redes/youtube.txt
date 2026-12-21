@@ -1,0 +1,11 @@
+# YouTube Shorts (o script já põe "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" no topo)
+
+## 1-economia.mp4
+Título: Reforma tributária adiada para março? O que muda #shorts
+Descrição: legenda-1-economia.txt
+Tags: reforma tributária, adiamento reforma tributária, CBS, IBS, impostos, noticias
+
+## 2-tecnologia.mp4
+Título: Marco da IA vota hoje: multa de 2% e regra para chatbots #shorts
+Descrição: legenda-2-tecnologia.txt
+Tags: marco da ia, inteligência artificial, regulamentação ia, pl 2338, chatbot, noticias

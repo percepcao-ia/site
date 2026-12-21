@@ -1,0 +1,112 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "[excited] Março de 2027. Essa pode ser a nova data de largada da reforma tributária. [curious] No sábado, o governo aceitou o pedido das empresas para adiar em dois meses a cobrança dos novos tributos, que começava em 1º de janeiro. [serious] Mas ainda falta o aval do STF, que na sexta tinha mantido janeiro, por 7 votos a 3. [calm] Se o acordo passar, janeiro e fevereiro viram meses de teste, e PIS, Cofins e IPI seguem valendo até o fim de fevereiro. Ou seja, ninguém para de pagar imposto. [serious] Depois entram a CBS e o IBS, no lugar de PIS, Cofins, ICMS e ISS, numa transição até 2033. [surprised] E o adiamento custa caro: o governo estima um impacto de até 11,3 bilhões de reais em 2027. [curious] Dois meses a mais resolvem, ou só empurram o problema?",
+ "audio": "automacao/edicoes/2026-12-21/redes/videos/voz-1.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "frase",
+   "texto": "Reforma tributária só em MARÇO?",
+   "destaque": [
+    "MARÇO?"
+   ],
+   "fundo": "automacao/edicoes/2026-12-21/ref/2a-ab.jpg",
+   "credito": "Foto: Fernando Frazão/Agência Brasil"
+  },
+  {
+   "tipo": "foto",
+   "de": "No sábado",
+   "chapeu": "Governo",
+   "titulo": "Fazenda aceita adiar em 2 meses",
+   "destaque": [
+    "2 meses"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-21/ref/1d-planalto.jpg",
+     "credito": "Palácio do Planalto · Foto: Pedro França/Agência Senado (CC BY 2.0)"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "Mas ainda falta",
+   "chapeu": "STF",
+   "titulo": "Falta o aval do Supremo",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-21/ref/2c-stf.jpg",
+     "credito": "Sede do STF · Foto: Marcello Casal Jr./Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "de": "que na sexta",
+   "titulo": "STF manteve janeiro",
+   "itens": [
+    {
+     "rotulo": "Manter janeiro",
+     "valor": 7,
+     "texto": "7 votos"
+    },
+    {
+     "rotulo": "Adiar",
+     "valor": 3,
+     "texto": "3 votos"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "de": "Se o acordo passar",
+   "titulo": "Jan e fev: meses de teste",
+   "itens": [
+    "PIS e Cofins seguem",
+    "IPI segue",
+    "Pagamento normal"
+   ],
+   "fundo": "automacao/edicoes/2026-12-21/ref/2a-ab.jpg",
+   "credito": "Foto: Fernando Frazão/Agência Brasil"
+  },
+  {
+   "tipo": "frase",
+   "de": "Ou seja",
+   "texto": "Ninguém para de pagar imposto",
+   "destaque": [
+    "imposto"
+   ],
+   "fundo": "automacao/edicoes/2026-12-21/ref/2b-ab.jpg",
+   "credito": "Foto: Bruno Peres/Agência Brasil"
+  },
+  {
+   "tipo": "lista",
+   "de": "Depois entram",
+   "titulo": "O que muda até 2033",
+   "itens": [
+    "CBS no lugar de PIS e Cofins",
+    "IBS no lugar de ICMS e ISS"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "E o adiamento",
+   "valor": "11,3",
+   "prefixo": "R$ ",
+   "sufixo": " bi",
+   "legenda": "de impacto em 2027, estima o governo",
+   "fundo": "automacao/edicoes/2026-12-21/ref/1d-planalto.jpg",
+   "credito": "Palácio do Planalto · Foto: Pedro França/Agência Senado (CC BY 2.0)"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Dois meses",
+   "texto": "Resolve ou só empurra o problema?",
+   "destaque": [
+    "problema?"
+   ],
+   "cta": "Comenta aqui"
+  }
+ ]
+}
