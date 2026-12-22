@@ -581,8 +581,8 @@ def render(spec_path, out):
     if not only:
         sfx_track(scenes, D, f"{tmp}/sfx.wav")
         af = (f"[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,apad,atrim=0:{D:.2f},asplit=3[vz][k1][k2];"
-              f"[2:a]aresample=44100,volume={spec.get('volume_trilha', -20)}dB,afade=t=in:d=0.5,afade=t=out:st={D - 1.5:.2f}:d=1.5[m0];[m0][k1]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=400[m1];"
-              f"[3:a]lowpass=f=8000,volume=-13dB,atrim=0:{D:.2f}[s0];[s0][k2]sidechaincompress=threshold=0.05:ratio=2:attack=10:release=200[s1];"
+              f"[2:a]aresample=44100,volume={spec.get('volume_trilha', -16)}dB,afade=t=in:d=0.5,afade=t=out:st={D - 1.5:.2f}:d=1.5[m0];[m0][k1]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=400[m1];"
+              f"[3:a]lowpass=f=8000,volume=-6dB,atrim=0:{D:.2f}[s0];[s0][k2]sidechaincompress=threshold=0.05:ratio=2:attack=10:release=200[s1];"
               f"[vz][m1][s1]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.89[a]")
         enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W * K}x{H * K}", "-r", str(FPS), "-i", "-", "-i", voice,
             "-stream_loop", "-1", "-t", f"{D:.2f}", "-i", music, "-i", f"{tmp}/sfx.wav", "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
