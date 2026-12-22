@@ -17,6 +17,10 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
 3. **Texto** (PROMPT_LIPE.md): resumo autoral e humanizado ≤1400 caracteres, iniciando com CTA sem clichês, título chamativo, hashtags.
    - **Regras obrigatórias em LINGUAGEM.md:** só fatos reais e conferidos, e nada de palavras que as redes punem. Rodar `python3 automacao/checar_texto.py` em tudo (edição, roteiros, legendas) e corrigir antes da prévia.
    - **Voz (estilo):** sem "bom dia" nem bordões; emocional e um pouco acelerada. Abrir direto com o fato mais forte (número, nome). Modelo eleven_v4 com tags de emoção ([excited], [curious], [warmly], [surprised]) e números em algarismos; depois acelerar 8% (`atempo=1.08`).
+   - **Abertura das notícias (pedido do Lipe, 22/12):** animada, mas sem gritar. Vale para os 2 vídeos das 9h e o áudio do site nos dias úteis:
+     - Nunca abrir com [excited], [surprised] ou outra tag de euforia, nem usar "!" ou palavras em MAIÚSCULAS na primeira frase. Abrir com [curious] ou [warmly] (ou [serious], se o fato pedir) e deixar a animação crescer depois. No meio da fala, [excited] pode, com moderação.
+     - Depois do `atempo`, rodar `python3 automacao/suavizar_inicio.py voz.mp3 voz-suave.mp3`, usar o arquivo suave no vídeo/site e ouvir ou medir a abertura antes da prévia.
+     - Games, entretenimento, mistério e curiosidades continuam com os estilos já combinados (e nunca sussurro, sem [whispers]).
 4. **Imagem de referência (blog, 3:2):** uma por matéria, sempre com crédito.
    - Preferir fontes com licença de reuso: Agência Brasil (CC BY, crédito "Foto: Nome/Agência Brasil"), Wikimedia Commons (licença livre, crédito do autor + licença), kits de imprensa oficiais (games/tecnologia), Agência Senado/Câmara/gov.br.
    - Não usar fotos de agências pagas (Reuters, AP, AFP, Getty, Folhapress) só com crédito: crédito não dá direito de uso.
