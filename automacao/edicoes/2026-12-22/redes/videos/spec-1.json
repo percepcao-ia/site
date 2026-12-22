@@ -1,0 +1,117 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "[excited] Reviravolta no STF! [serious] Na noite de segunda, o ministro Flávio Dino parou o julgamento que adia a cobrança dos novos tributos da reforma tributária. [curious] Já eram 3 votos a favor do adiamento, quando ele pediu destaque. Na prática, a votação virtual é interrompida e recomeça em sessão presencial, numa data que Edson Fachin ainda vai marcar. [calm] E o que vale hoje? A decisão de Dias Toffoli, que empurrou a cobrança de 1º de janeiro para 1º de março de 2027. Até lá, seguem PIS, Cofins, IPI, ICMS e ISS. [surprised] Um dado explica a pressão das empresas: 43% dos contribuintes fora do Simples ainda não destacavam a CBS em todas as notas. [serious] Mas adiar pode custar até 11,3 bilhões de reais ao governo em 2027. [curious] E você, acha que março vai se confirmar?",
+ "audio": "automacao/edicoes/2026-12-22/redes/videos/voz-1.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "chapeu": "STF",
+   "titulo": "Reviravolta na reforma tributária",
+   "destaque": [
+    "Reviravolta"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/1a-dino.jpg",
+     "credito": "Ministro Flávio Dino · Foto: Gustavo Moreno/STF"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "parou o julgamento",
+   "chapeu": "Flávio Dino",
+   "titulo": "Julgamento interrompido no STF",
+   "destaque": [
+    "interrompido"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/1b-dino.jpg",
+     "credito": "Ministro Flávio Dino · Foto: Rovena Rosa/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "Já eram 3",
+   "valor": "3",
+   "legenda": "votos a favor do adiamento",
+   "fundo": "automacao/edicoes/2026-12-22/ref/1d-stf.jpg",
+   "credito": "Sede do STF · Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+  },
+  {
+   "tipo": "lista",
+   "de": "Na prática",
+   "titulo": "O que é o destaque",
+   "itens": [
+    "Para a votação virtual",
+    "Recomeça em sessão presencial",
+    "Data: Fachin ainda vai marcar"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "E o que vale",
+   "chapeu": "Vale hoje",
+   "titulo": "A decisão de Dias Toffoli",
+   "destaque": [
+    "Toffoli"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/1c-toffoli.jpg",
+     "credito": "Ministro Dias Toffoli · Foto: José Cruz/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "que empurrou",
+   "texto": "Cobrança só em 1º de MARÇO de 2027",
+   "destaque": [
+    "MARÇO"
+   ],
+   "fundo": "automacao/edicoes/2026-12-22/ref/1d-stf.jpg",
+   "credito": "Sede do STF · Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+  },
+  {
+   "tipo": "lista",
+   "de": "Até lá",
+   "titulo": "Até lá, seguem",
+   "itens": [
+    "PIS e Cofins",
+    "IPI",
+    "ICMS e ISS"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "43%",
+   "valor": "43",
+   "sufixo": "%",
+   "legenda": "dos contribuintes fora do Simples não destacavam a CBS em todas as notas"
+  },
+  {
+   "tipo": "numero",
+   "de": "Mas adiar",
+   "valor": "11,3",
+   "prefixo": "R$ ",
+   "sufixo": " bi",
+   "legenda": "é o custo máximo estimado para 2027",
+   "fundo": "automacao/edicoes/2026-12-22/ref/1d-stf.jpg",
+   "credito": "Sede do STF · Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "E você",
+   "texto": "Março vai se confirmar?",
+   "destaque": [
+    "Março"
+   ],
+   "cta": "Comenta aqui"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# YouTube Shorts (começar a descrição com "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1")
+
+## 1-politica.mp4
+Título: Dino para a reforma tributária no STF: e agora?
+Descrição: legenda-1-politica.txt
+
+## 2-tecnologia.mp4
+Título: Celular: você vai poder consertar onde quiser?
+Descrição: legenda-2-tecnologia.txt
