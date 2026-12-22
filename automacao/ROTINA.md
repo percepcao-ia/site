@@ -21,6 +21,7 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
      - Nunca abrir com [excited], [surprised] ou outra tag de euforia, nem usar "!" ou palavras em MAIÚSCULAS na primeira frase. Abrir com [curious] ou [warmly] (ou [serious], se o fato pedir) e deixar a animação crescer depois. No meio da fala, [excited] pode, com moderação.
      - Depois do `atempo`, rodar `python3 automacao/suavizar_inicio.py voz.mp3 voz-suave.mp3`, usar o arquivo suave no vídeo/site e ouvir ou medir a abertura antes da prévia.
      - Games, entretenimento, mistério e curiosidades continuam com os estilos já combinados (e nunca sussurro, sem [whispers]).
+   - **Empatia com o tema (Lipe, 15/12 e 22/12), em qualquer vídeo ou áudio:** em falecimento, tragédia, acidente, doença, violência, desastre ou vítimas, narrar com respeito, sério e mais calmo: só [serious], [calm], [softly] e [warmly], sem exclamação, sem gancho chocante, sem piada e sem "comenta aqui". Em edição mista, cada trecho tem o seu tom.
 4. **Imagem de referência (blog, 3:2):** uma por matéria, sempre com crédito.
    - Preferir fontes com licença de reuso: Agência Brasil (CC BY, crédito "Foto: Nome/Agência Brasil"), Wikimedia Commons (licença livre, crédito do autor + licença), kits de imprensa oficiais (games/tecnologia), Agência Senado/Câmara/gov.br.
    - Não usar fotos de agências pagas (Reuters, AP, AFP, Getty, Folhapress) só com crédito: crédito não dá direito de uso.
