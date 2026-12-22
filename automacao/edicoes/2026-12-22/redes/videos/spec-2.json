@@ -1,0 +1,138 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "[excited] Seu celular quebrou, e só a autorizada pode consertar? [curious] Isso pode mudar. Na segunda, a Câmara aprovou o projeto que torna abusiva a obsolescência programada, quando o fabricante reduz de propósito a vida útil do produto. [serious] O texto garante que você escolha onde consertar. E obriga as empresas a oferecer peças, ferramentas e manuais por pelo menos 5 anos. [calm] Quem já consertou fora da rede oficial também não poderá ter a manutenção recusada. [surprised] Só que a multa encolheu: o teto caiu de 50 milhões para 50 mil reais. E saiu do texto a proibição de travar peças pelo número de série. Segundo o relator, ela atrapalharia o programa Celular Seguro. [serious] Agora, falta a sanção do presidente Lula. [curious] Qual aparelho seu parou de funcionar cedo demais?",
+ "audio": "automacao/edicoes/2026-12-22/redes/videos/voz-2.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "chapeu": "Direito ao reparo",
+   "titulo": "Só a autorizada pode consertar?",
+   "destaque": [
+    "autorizada"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/5a-conserto.jpg",
+     "credito": "Conserto de celular · Foto: Alena Zielinski/Redaktion NdW (CC BY 2.0)"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "Na segunda",
+   "chapeu": "Câmara",
+   "titulo": "Projeto aprovado na segunda",
+   "destaque": [
+    "aprovado"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/5c-plenario.jpg",
+     "credito": "Plenário da Câmara · Foto: Bruno Spada/Câmara dos Deputados"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "quando o fabricante",
+   "texto": "Obsolescência programada: vida útil reduzida de propósito",
+   "destaque": [
+    "propósito"
+   ],
+   "fundo": "automacao/edicoes/2026-12-22/ref/5b-aberto.jpg",
+   "credito": "Celular aberto · Foto: Triskal/Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "foto",
+   "de": "O texto garante",
+   "chapeu": "Sua escolha",
+   "titulo": "Você decide onde consertar",
+   "destaque": [
+    "Você"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/5e-oficina.jpg",
+     "credito": "Oficina de reparo · Foto: Alena Zielinski/Redaktion NdW (CC BY 2.0)"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "E obriga",
+   "valor": "5",
+   "sufixo": " anos",
+   "legenda": "de peças, ferramentas e manuais, no mínimo",
+   "fundo": "automacao/edicoes/2026-12-22/ref/5b-aberto.jpg",
+   "credito": "Celular aberto · Foto: Triskal/Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "foto",
+   "de": "Quem já consertou",
+   "chapeu": "Sem recusa",
+   "titulo": "Consertou fora? Ainda tem manutenção",
+   "destaque": [
+    "manutenção"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/5d-celular.jpg",
+     "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "de": "Só que a multa",
+   "titulo": "Multa máxima",
+   "itens": [
+    {
+     "rotulo": "Antes",
+     "valor": 50,
+     "texto": "R$ 50 milhões"
+    },
+    {
+     "rotulo": "Agora",
+     "valor": 0.05,
+     "texto": "R$ 50 mil"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "E saiu do texto",
+   "texto": "Travar peças pelo número de série: proibição saiu",
+   "destaque": [
+    "saiu"
+   ],
+   "fundo": "automacao/edicoes/2026-12-22/ref/5a-conserto.jpg",
+   "credito": "Conserto de celular · Foto: Alena Zielinski/Redaktion NdW (CC BY 2.0)"
+  },
+  {
+   "tipo": "foto",
+   "de": "Agora falta",
+   "chapeu": "Próximo passo",
+   "titulo": "Falta a sanção do presidente",
+   "destaque": [
+    "sanção"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-22/ref/5c-plenario.jpg",
+     "credito": "Plenário da Câmara · Foto: Bruno Spada/Câmara dos Deputados"
+    }
+   ]
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Qual aparelho",
+   "texto": "Qual aparelho seu parou cedo demais?",
+   "destaque": [
+    "cedo"
+   ],
+   "cta": "Comenta aqui"
+  }
+ ]
+}
