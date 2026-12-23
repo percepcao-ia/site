@@ -1,0 +1,9 @@
+# YouTube Shorts (pelo Metricool, depois do ok; descrição começa com "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1")
+
+## 1-pix.mp4
+Título: Pix: dados de 471 mil chaves foram expostos
+Descrição: legenda-1-pix.txt
+
+## 2-ligacoes.mp4
+Título: Ligação muda: por que ninguém fala nada?
+Descrição: legenda-2-ligacoes.txt
