@@ -38,10 +38,14 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
 8. **Aprovação (sempre):** branch `edicao-AAAA-MM-DD` a partir da main + PR "Edição dd/mm/aaaa" + prévia ao Lipe no projeto (prints do site, vídeos, carrossel, legendas, resultado do checar_texto). Nada é publicado sem o ok dele.
 9. **Depois do ok:** merge do PR na main (publica percepcaoia.com em ~1 min), copiar vídeos e JPEGs do carrossel para `public/redes/AAAA-MM-DD/` (o Instagram precisa de URL pública) e postar:
    - **Teste de 3 dias (20, 21 e 22/12, decisão do Lipe em 19/12): Reels TAMBÉM no feed.** Usar o `publicar_instagram.py` da main sem `--so-reels` (share_to_feed=true). Do dia 23/12 em diante, voltar a `--so-reels` só se o Lipe decidir, olhando o alcance do teste. Não usar a cópia do script da branch rotina-tom-empatico (ela força só a aba Reels).
-   - **YouTube:** se o Lipe confirmar (conversa de estratégia de 20/12) que os Shorts enviados pela API ficam sem alcance até a auditoria do Google, NÃO subir pela API: entregar vídeo + título + descrição para ele postar pelo celular. Até essa confirmação, seguir subindo pela API.
    - Instagram: `python3 automacao/publicar_instagram.py carrossel …` e `reel …` com `--base https://percepcaoia.com/redes/AAAA-MM-DD --legenda … --publicar`.
-   - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público). O script manda **categoria 24 (Entretenimento)**, idioma e áudio pt-BR: os Shorts com categoria 25 (Notícias) ficaram com 0-8 views, e os enviados à mão com 24 tiveram 66 a 1.857 (comparação de 21/12).
-   - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
+   - **YouTube e TikTok = Metricool (pedido do Lipe, 22/12), sempre depois do ok dele.** Conector Metricool, `createScheduledPost`, `blogId` 6656876, fuso America/Sao_Paulo, um agendamento por vídeo e por rede (4 no total):
+     - Mídia: `https://percepcaoia.com/redes/AAAA-MM-DD/<n>-<tema>.mp4`, conferindo antes que responde 200 (até 20 MB; o Metricool copia o arquivo ao agendar).
+     - Horário: vídeo 1 daqui a 5 minutos, vídeo 2 dez minutos depois do primeiro (o Metricool pede no mínimo 5 minutos entre vídeos no TikTok).
+     - YouTube: `youtubeData` = título, `type` short, `privacy` public, `category` ENTERTAINMENT, `madeForKids` false, `isAiGeneratedContent` true. A descrição começa com "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" (aqui não entra sozinha) e não usa ">".
+     - TikTok: `tiktokData` = título, `privacyOption` PUBLIC_TO_EVERYONE, `isAigc` true. Texto = legenda do TikTok da prévia.
+     - Antes de agendar, ver com `getScheduledPosts` se o vídeo já não foi agendado, para não duplicar. Depois do horário, conferir se cada um ficou PUBLISHED e pegar o link.
+     - Se o Metricool recusar ou falhar (por exemplo, limite do plano), não repetir às cegas: dizer ao Lipe o motivo e entregar vídeo + título + legenda para ele postar pelo celular. Não subir pela API do YouTube (`publicar_youtube.py` fica só como reserva: sobe privado até a auditoria do Google).
    - Responder na thread com os links de tudo.
 
 ## Vídeos das 12h e das 17h (dias úteis): games, entretenimento e mistério
