@@ -57,6 +57,13 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
 5. **Prévia** ao Lipe no projeto (vídeo + legendas de IG/YT/TikTok + por que esse tema foi escolhido, com os números do radar). Só publicar depois do ok: arquivos em `public/redes/AAAA-MM-DD/<hora>-<tema>.mp4` (PR pequeno + merge para ter URL pública), Reel no Instagram (só na aba Reels), Short no YouTube, TikTok pelo Lipe.
 6. Legenda: no máximo 5 hashtags: #percepcaoia + #games/#entretenimento/#misterio + 3 do tema. Publicação segue as regras do passo 9 acima (teste de Reels no feed, YouTube pela API ou pelo celular).
 
+## Stories do Instagram (modelo aprovado pelo Lipe em 23/12)
+**Só começar depois que o teste do Buffer passar** (ver `stories-instagram.md` na memória do projeto). Cada Story entra na mesma prévia da edição ou do vídeo e só sai com o ok do Lipe.
+1. **Manhã, junto com a edição:** `python3 automacao/stories.py manha src/content/edicoes/AAAA-MM-DD.md <saida> titulos.json`. O `titulos.json` traz títulos de até ~55 letras, no formato `{"1": "...", ...}`; passar no `checar_texto.py`. Postar o `story-manha.mp4` depois que a edição estiver no ar.
+2. **Depois do Reel das 12h e do das 17h:** `python3 automacao/stories.py video <video.mp4> <saida.mp4> --chapeu GAMES --titulo "..." --corte <segundos>`. O corte fica entre 15 e 25 s, no fim de uma frase que deixa curiosidade (usar os tempos da voz). Postar só depois que o Reel estiver publicado.
+3. Conferir quadros do começo, do meio e do fim antes da prévia.
+4. **Buffer:** `create_post` no canal do Instagram, `type: story`, `schedulingType: automatic`, `shouldShareToFeed: false`. Não preencher `text`, `link` nem figurinhas: com qualquer um deles o Buffer só manda um lembrete para o celular.
+
 ## Fins de semana e feriados: edição de curiosidades (decisão do Lipe, 17/12)
 - Mesma estrutura (site + áudio + 2 vídeos + carrossel), mas com **5 curiosidades** em vez de notícias, guiadas pelo que está em alta (YouTube mostPopular BR, Trends, TikTok) e sempre com fonte confiável (NASA, FAPESP, universidades, fabricantes).
 - Front matter com `tipo: curiosidades` e **sem cotação** (`ticker` vazio; vídeos com `"cotacao": false`).
