@@ -1,0 +1,121 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "automacao/edicoes/2026-12-23/roteiro-2-ligacoes.txt",
+ "audio": "automacao/edicoes/2026-12-23/redes/videos/voz-2.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "chapeu": "Ligação muda",
+   "titulo": "Atendeu e ninguém falou?",
+   "destaque": [
+    "ninguém"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/5c-ligacao.jpg",
+     "credito": "Foto: Tânia Rêgo/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Por que acontece",
+   "titulo": "O sistema liga para vários ao mesmo tempo",
+   "destaque": [
+    "vários"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/5d-callcenter.jpg",
+     "credito": "Call center em São Paulo, 2012 · Foto: Carlos Ebert (CC BY 2.0)"
+    }
+   ],
+   "de": "Muitas vezes"
+  },
+  {
+   "tipo": "frase",
+   "de": "Se não há",
+   "texto": "Sem atendente livre, a chamada cai",
+   "destaque": [
+    "cai"
+   ],
+   "fundo": "automacao/edicoes/2026-12-23/ref/5d-callcenter.jpg",
+   "credito": "Call center em São Paulo, 2012 · Foto: Carlos Ebert (CC BY 2.0)"
+  },
+  {
+   "tipo": "numero",
+   "de": "Em 2 de",
+   "valor": "32.913",
+   "legenda": "tentativas de ligação em um só dia",
+   "fundo": "automacao/edicoes/2026-12-23/ref/5a-spam.jpg",
+   "credito": "Foto: Bruno Peres/Agência Brasil"
+  },
+  {
+   "tipo": "numero",
+   "de": "98% foram",
+   "valor": "98",
+   "sufixo": "%",
+   "legenda": "classificadas como curtas"
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Anatel",
+   "titulo": "Bloqueio mantido por 15 dias",
+   "destaque": [
+    "15"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/5b-anatel.jpg",
+     "credito": "Sede da Anatel · Foto: André Luís Pires de Carvalho/Divulgação"
+    }
+   ],
+   "de": "A Anatel manteve"
+  },
+  {
+   "tipo": "frase",
+   "de": "A empresa alega",
+   "texto": "Empresa alega falha técnica. Recurso será julgado",
+   "destaque": [
+    "Recurso"
+   ],
+   "fundo": "automacao/edicoes/2026-12-23/ref/5b-anatel.jpg",
+   "credito": "Sede da Anatel · Foto: André Luís Pires de Carvalho/Divulgação"
+  },
+  {
+   "tipo": "lista",
+   "de": "A regra vale",
+   "titulo": "Quando pode bloquear",
+   "itens": [
+    "Mais de 1.000 por linha no dia",
+    "Pelo menos 85% curtas"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Descubra quem ligou",
+   "titulo": "Site: Qual Empresa Me Ligou",
+   "destaque": [
+    "Qual Empresa Me Ligou"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/5a-spam.jpg",
+     "credito": "Foto: Bruno Peres/Agência Brasil"
+    }
+   ],
+   "de": "Quer saber"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "E você quantas",
+   "texto": "Quantas ligações mudas você recebeu?",
+   "destaque": [
+    "mudas"
+   ],
+   "cta": "Comenta aqui"
+  }
+ ]
+}

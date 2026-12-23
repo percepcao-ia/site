@@ -1,0 +1,125 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "automacao/edicoes/2026-12-23/roteiro-1-pix.txt",
+ "audio": "automacao/edicoes/2026-12-23/redes/videos/voz-1.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "chapeu": "Alerta do Pix",
+   "titulo": "Quase meio milhão de chaves expostas",
+   "destaque": [
+    "expostas"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/2b-pix.jpg",
+     "credito": "Foto: Bruno Peres/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Banco Central",
+   "titulo": "Aviso saiu na terça, dia 22",
+   "destaque": [
+    "Aviso"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/2c-bc.jpg",
+     "credito": "Banco Central, em Brasília · Foto: Marcello Casal Jr/Agência Brasil"
+    }
+   ],
+   "de": "O aviso é"
+  },
+  {
+   "tipo": "numero",
+   "de": "São 471",
+   "valor": "471",
+   "sufixo": " mil",
+   "legenda": "chaves Pix de clientes da Neon, entre agosto e novembro",
+   "fundo": "automacao/edicoes/2026-12-23/ref/2a-pix.jpg",
+   "credito": "Foto: Bruno Peres/Agência Brasil"
+  },
+  {
+   "tipo": "lista",
+   "de": "O que apareceu",
+   "titulo": "O que apareceu",
+   "itens": [
+    "Nome e CPF",
+    "Agência e conta",
+    "Chave Pix"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "de": "E o que não",
+   "titulo": "O que NÃO apareceu",
+   "itens": [
+    "Senha",
+    "Saldo",
+    "Extrato"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Investigação",
+   "titulo": "Neon descarta vazamento",
+   "destaque": [
+    "descarta"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/2c-bc.jpg",
+     "credito": "Banco Central, em Brasília · Foto: Marcello Casal Jr/Agência Brasil"
+    }
+   ],
+   "de": "O Banco Central vai"
+  },
+  {
+   "tipo": "frase",
+   "de": "Agora o cuidado",
+   "texto": "Aviso só pelo app ou internet banking",
+   "destaque": [
+    "só"
+   ],
+   "fundo": "automacao/edicoes/2026-12-23/ref/2a-pix.jpg",
+   "credito": "Foto: Bruno Peres/Agência Brasil"
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Atenção",
+   "titulo": "Ligação, SMS ou e-mail? Desconsidere",
+   "destaque": [
+    "Desconsidere"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-23/ref/2d-celular.jpg",
+     "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+    }
+   ],
+   "de": "Recebeu ligação"
+  },
+  {
+   "tipo": "numero",
+   "de": "Este já",
+   "valor": "7",
+   "sufixo": "º",
+   "legenda": "caso com o Pix em 2026",
+   "fundo": "automacao/edicoes/2026-12-23/ref/2b-pix.jpg",
+   "credito": "Foto: Bruno Peres/Agência Brasil"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Manda para",
+   "texto": "Você desconfia quando ligam em nome do banco?",
+   "destaque": [
+    "desconfia"
+   ],
+   "cta": "Manda pra quem tem conta lá"
+  }
+ ]
+}
