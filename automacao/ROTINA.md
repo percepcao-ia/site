@@ -38,11 +38,22 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
 8. **Aprovação (sempre):** branch `edicao-AAAA-MM-DD` a partir da main + PR "Edição dd/mm/aaaa" + prévia ao Lipe no projeto (prints do site, vídeos, carrossel, legendas, resultado do checar_texto). Nada é publicado sem o ok dele.
 9. **Depois do ok:** merge do PR na main (publica percepcaoia.com em ~1 min), copiar vídeos e JPEGs do carrossel para `public/redes/AAAA-MM-DD/` (o Instagram precisa de URL pública) e postar:
    - **Teste de 3 dias (20, 21 e 22/12, decisão do Lipe em 19/12): Reels TAMBÉM no feed.** Usar o `publicar_instagram.py` da main sem `--so-reels` (share_to_feed=true). Do dia 23/12 em diante, voltar a `--so-reels` só se o Lipe decidir, olhando o alcance do teste. Não usar a cópia do script da branch rotina-tom-empatico (ela força só a aba Reels).
-   - **YouTube:** se o Lipe confirmar (conversa de estratégia de 20/12) que os Shorts enviados pela API ficam sem alcance até a auditoria do Google, NÃO subir pela API: entregar vídeo + título + descrição para ele postar pelo celular. Até essa confirmação, seguir subindo pela API.
    - Instagram: `python3 automacao/publicar_instagram.py carrossel …` e `reel …` com `--base https://percepcaoia.com/redes/AAAA-MM-DD --legenda … --publicar`.
-   - YouTube: `python3 automacao/publicar_youtube.py video.mp4 --titulo … --descricao … --publicar` (sobe privado até a auditoria; Lipe muda para público). O script manda **categoria 24 (Entretenimento)**, idioma e áudio pt-BR: os Shorts com categoria 25 (Notícias) ficaram com 0-8 views, e os enviados à mão com 24 tiveram 66 a 1.857 (comparação de 21/12).
-   - TikTok: em análise (enviado 14/12). Até aprovar, Lipe posta pelo celular com os vídeos e legendas da prévia.
+   - **YouTube e TikTok = Buffer (combinado com o Lipe em 23/12, vale a partir de 24/12), sempre depois do ok dele.** Seguir a seção "Publicar pelo Buffer" abaixo: 2 vídeos x 2 redes = 4 posts. Site, carrossel e Reels das 9h seguem direto, como nas linhas acima.
    - Responder na thread com os links de tudo.
+
+## Publicar pelo Buffer (9h: YouTube e TikTok; 12h e 17h: Instagram, YouTube e TikTok)
+Testado em 23/12 com o vídeo das 17h: saiu nas 3 redes em ~1,5 min. IDs da organização e dos canais, e novidades, ficam em `buffer-publicacao.md` na memória do projeto (ler antes de publicar). Nada sai sem o ok do Lipe para aquele vídeo.
+1. **Não duplicar:** ver no Buffer se o vídeo já está agendado (`list_posts` filtrado por status `scheduled` e por data; sem filtro gasta muito).
+2. **Arquivo:** `upload_asset` com nome e tamanho do mp4 e `curl` PUT na URL devolvida. Não precisa de merge nem de URL pública.
+3. **Posts:** um `create_post` por canal, com o mesmo id do arquivo, `schedulingType: automatic`, `mode: customScheduled` e `dueAt` com `-03:00`. Primeiro vídeo daqui a 5 minutos; se houver um segundo, dez minutos depois do primeiro.
+   - **YouTube:** `type: short`, título, `categoryId` 24 (Entretenimento), `privacy: public`, `madeForKids: false`, `isAiGenerated: true`. O texto começa com "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1" (não entra sozinho) e não usa ">".
+   - **TikTok:** título e `isAiGenerated: true`; texto = legenda do TikTok da prévia.
+   - **Instagram (só 12h e 17h):** `type: reel`, `shouldShareToFeed: true`, `isAiGenerated: true`.
+4. **Conferir** ~10 minutos depois com `get_post`: status `sent` e `externalLink`. Responder com esses links.
+5. **Se uma rede falhar:** não repetir às cegas. Conferir se o post não saiu mesmo, dizer o motivo ao Lipe e usar o Metricool só nela (`metricool-publicacao.md` na memória). Se também falhar, entregar vídeo + título + legenda para ele postar pelo celular. Não subir pela API do YouTube (`publicar_youtube.py` é só reserva: sobe privado até a auditoria do Google).
+
+O Metricool fica para as métricas e para essa reserva.
 
 ## Vídeos das 12h e das 17h (dias úteis): games, entretenimento e mistério
 1. **Radar:** `python3 automacao/hype.py --json hype.json` (Google Trends BR + YouTube em alta BR + buscas de mistério das últimas 48 h, com nota de hype 0-100 por área).
@@ -54,8 +65,8 @@ Fins de semana e feriados: continua a edição de curiosidades (seção no fim),
 3. **Roteiro** ~700-850 caracteres, gancho no 1º segundo, pergunta/"manda pra quem…" no final, `checar_texto.py`. Voz: games/entretenimento animada ([excited], [playful]); mistério com [mysterious], [curious], em voz normal: **nunca sussurrada, sem a tag [whispers]** (Lipe, 21/12). Sem cotação (`"cotacao": false`).
    - **GAMES = estilo 2D pixel art (pedido do Lipe, 22/12):** usar `python3 automacao/games2d.py spec.json saida.mp4` no lugar do `motion_noticia.py` (cenas no cabeçalho do script; aceita o mesmo spec). Abrir com `abertura`, trocar de cena a cada 3-6 s, usar pelo menos 2 fotos reais com crédito (cena `foto`), 1 cena de ação (`chefao`, `trancado` ou `corrida`) e fechar com `versus` ou `pergunta`. Preencher `tempos` com os tempos reais das palavras, já divididos pelo atempo. Trilha 8-bit própria e efeitos sonoros entram sozinhos. Nunca desenhar personagem ou logo de jogo real. Notícia triste de games: continuar no `motion_noticia.py`.
 4. **Imagens:** kits de imprensa oficiais (publishers de games, estúdios, streamings), Wikimedia, NASA. Nunca baixar trailer do YouTube.
-5. **Prévia** ao Lipe no projeto (vídeo + legendas de IG/YT/TikTok + por que esse tema foi escolhido, com os números do radar). Só publicar depois do ok: arquivos em `public/redes/AAAA-MM-DD/<hora>-<tema>.mp4` (PR pequeno + merge para ter URL pública), Reel no Instagram (só na aba Reels), Short no YouTube, TikTok pelo Lipe.
-6. Legenda: no máximo 5 hashtags: #percepcaoia + #games/#entretenimento/#misterio + 3 do tema. Publicação segue as regras do passo 9 acima (teste de Reels no feed, YouTube pela API ou pelo celular).
+5. **Prévia** ao Lipe no projeto (vídeo + legendas de IG/YT/TikTok + por que esse tema foi escolhido, com os números do radar). Só publicar depois do ok, nas 3 redes, pela seção "Publicar pelo Buffer" (sem PR nem merge do vídeo).
+6. Legenda: no máximo 5 hashtags: #percepcaoia + #games/#entretenimento/#misterio + 3 do tema.
 
 ## Stories do Instagram (modelo aprovado pelo Lipe em 23/12)
 **Só começar depois que o teste do Buffer passar** (ver `stories-instagram.md` na memória do projeto). Cada Story entra na mesma prévia da edição ou do vídeo e só sai com o ok do Lipe.
