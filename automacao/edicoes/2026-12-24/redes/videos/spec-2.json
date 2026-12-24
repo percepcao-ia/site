@@ -1,0 +1,136 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "automacao/edicoes/2026-12-24/roteiro-2-whatsapp.txt",
+ "audio": "automacao/edicoes/2026-12-24/redes/videos/voz-2.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "chapeu": "WhatsApp",
+   "titulo": "Suas conversas ganham um cadeado extra",
+   "destaque": [
+    "cadeado",
+    "extra"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/5a-whatsapp.jpg",
+     "credito": "Foto: Marcello Casal Jr/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Proteção pós-quântica",
+   "titulo": "Contra os computadores do futuro",
+   "destaque": [
+    "futuro"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/5c-ibm.jpg",
+     "credito": "Computador quântico da IBM · Foto: OJB Quantum (CC BY 4.0)"
+    }
+   ],
+   "de": "A Meta anunciou"
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Dúvida",
+   "titulo": "Já conseguem ler suas mensagens?",
+   "destaque": [
+    "ler"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/5b-conversa.jpg",
+     "credito": "Foto: Helar Lukats (CC BY-SA 4.0)"
+    }
+   ],
+   "de": "Mas essas"
+  },
+  {
+   "tipo": "frase",
+   "de": "Não O risco",
+   "texto": "Não. O risco é outro",
+   "destaque": [
+    "Não."
+   ],
+   "fundo": "automacao/edicoes/2026-12-24/ref/5d-iqm.jpg",
+   "credito": "Computador quântico da IQM · Foto: Ragsxl (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "cofre",
+   "de": "Alguém pode",
+   "titulo": "Guardar hoje para abrir no futuro",
+   "destaque": [
+    "hoje",
+    "futuro"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Por quê?",
+   "titulo": "A mudança começa agora",
+   "destaque": [
+    "agora"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/5d-iqm.jpg",
+     "credito": "Computador quântico da IQM · Foto: Ragsxl (CC BY-SA 4.0)"
+    }
+   ],
+   "de": "Por isso"
+  },
+  {
+   "tipo": "cadeado",
+   "de": "O cadeado atual",
+   "titulo": "Agora são dois cadeados",
+   "destaque": [
+    "dois"
+   ],
+   "entra2": 1.6
+  },
+  {
+   "tipo": "lista",
+   "de": "Primeiro nas",
+   "titulo": "Quem recebe",
+   "itens": [
+    "Agora: conversas a dois",
+    "Celular e WhatsApp Web",
+    "2027: outras partes do aplicativo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "E o que você",
+   "texto": "O que fazer? Nada",
+   "destaque": [
+    "Nada"
+   ],
+   "fundo": "automacao/edicoes/2026-12-24/ref/5e-celular.jpg",
+   "credito": "Foto: Marcello Casal Jr/Agência Brasil"
+  },
+  {
+   "tipo": "frase",
+   "de": "Se alguém mandar",
+   "texto": "Link para ativar? Desconfie",
+   "destaque": [
+    "Desconfie"
+   ],
+   "fundo": "automacao/edicoes/2026-12-24/ref/5b-conversa.jpg",
+   "credito": "Foto: Helar Lukats (CC BY-SA 4.0)"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Você confia",
+   "texto": "Você confia no segredo das suas conversas?",
+   "destaque": [
+    "segredo"
+   ],
+   "cta": "Manda pra quem vive no WhatsApp"
+  }
+ ]
+}
