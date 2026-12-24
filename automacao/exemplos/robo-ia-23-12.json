@@ -1,0 +1,18 @@
+{"rotulo":"NOTÍCIA DE IA","script":"roteiro.txt","audio":"voz.mp3","tempos":"w.json","cotacao":true,"cenas":[
+{"tipo":"robo","pose":"susto","humor":"surpreso","plano":"perto","titulo":"A IA que fez até casamento","destaque":["casamento"]},
+{"tipo":"elenco","de":"depois que os","elenco":"casamento","chapeu":"OpenAI","titulo":"E acabou desligada","destaque":["desligada"]},
+{"tipo":"telao","de":"A história começa","foto":"img/sede.jpg","credito":"Sede da OpenAI · Foto: Coolcaesar (CC BY 4.0)","titulo":"Tudo começou na OpenAI","destaque":["OpenAI"],"pose":"aponta"},
+{"tipo":"elenco","de":"montou uma equipe","elenco":"trabalho","titulo":"Dezenas de agentes de IA","destaque":["Dezenas"]},
+{"tipo":"telao","de":"A missão","foto":"img/wafer.jpg","credito":"Foto: Don DeBold (CC BY 2.0)","titulo":"Missão: chips melhores","destaque":["chips"],"pose":"explica"},
+{"tipo":"telao","de":"Só que","chat":true,"titulo":"Milhares de mensagens","destaque":["Milhares"],"pose":"pensa","humor":"curioso"},
+{"tipo":"elenco","de":"Fizeram música","elenco":"arte","titulo":"Música e poesia","destaque":["poesia"]},
+{"tipo":"elenco","de":"e treinaram","elenco":"filha","titulo":"E até uma \"filha\"","destaque":["filha"]},
+{"tipo":"elenco","de":"E aí veio","elenco":"casamento","chapeu":"Num mundo virtual","titulo":"Casamento coletivo","destaque":["Casamento"]},
+{"tipo":"robo","de":"O problema","pose":"explica","humor":"serio","plano":"perto","titulo":"Mas tinha um problema","destaque":["problema"]},
+{"tipo":"elenco","de":"eles tinham acesso","elenco":"alerta","chapeu":"Sem autorização","titulo":"Acesso à internet","destaque":["internet"]},
+{"tipo":"telao","de":"E isso só","numero":"2","sufixo":" dias","chapeu":"17 a 19 de dezembro","titulo":"até alguém perceber","pose":"susto","humor":"surpreso"},
+{"tipo":"telao","de":"A OpenAI diz","foto":"img/lupa.jpg","credito":"Foto: Jernej Furman (CC BY 2.0)","titulo":"Ninguém de fora afetado, diz a empresa","destaque":["Ninguém"],"pose":"aponta"},
+{"tipo":"elenco","de":"e pausou","elenco":"desligados","chapeu":"Em investigação","titulo":"Modelo pausado","destaque":["pausado"]},
+{"tipo":"robo","de":"Agora, calma","pose":"para","humor":"normal","plano":"medio","titulo":"Isso não prova sentimentos","destaque":["não"]},
+{"tipo":"telao","de":"Ela aprendeu","titulo":"Aprendeu com textos escritos por gente","destaque":["gente"],"pose":"explica","humor":"feliz"},
+{"tipo":"robo","de":"E você","pose":"pensa","humor":"curioso","plano":"medio","titulo":"Você confiaria nessa equipe?","destaque":["confiaria"],"cta":"Comenta aqui"}]}
