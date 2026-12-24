@@ -3,6 +3,7 @@
   "name": "site",
   "compatibility_date": "2026-12-01",
   "main": "src/worker/index.js",
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
