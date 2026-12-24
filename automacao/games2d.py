@@ -19,7 +19,10 @@ PERSONAGENS VARIAM (pedido do Lipe, 23/12): herói, coadjuvante, vilão e item s
 /mnt/project-files/automacao/games2d-usados.json. O normal é NÃO preencher "personagem", "objeto", "chefe", "itens" nem o "icone" da
 "frase"; preencher só quando a notícia pedir (ex.: "objeto": "console"). Para fixar: "personagem": "lula", "coadjuvante": "gato" no spec.
      python3 automacao/games2d.py elenco folha.png    -> imagem com todos + lista do que já saiu
-Elenco: fone, black, trancas, ruiva, franja, bone, vovo, lula, capivara, gato, sapo, et, tucano (valem também como "icone").
+Elenco (vale também como "icone"): fone, black, trancas, ruiva, franja, bone, vovo, careca, lenco, cachos, moicano, boina, cadeira,
+lula, capivara, gato, sapo, et, tucano, onca, pinguim, tubarao, dino, axolote, coruja.
+POSIÇÕES também variam sozinhas: a cada cena os personagens trocam de lado, de lugar e de entrada, e o coadjuvante divide as cenas.
+Para fixar o lado do herói numa cena: "lado": "esquerda" ou "direita".
 Ícones: console, controle, servidor, disco, nuvem, trofeu, presente, espada, escudo; vilões: bug, slime, dragao, olho, lata;
 itens: moeda, cartucho, gema, estrela, pocao, chave, raio, coracao.
 Cenários ("cenario" na cena): cidade, servidores, caverna, arcade.
@@ -86,9 +89,23 @@ def word(s, size, color, shadow):
     glyphs(d, 1, 4, s, size, color)
     return im
 
+ESPELHO = {"fila": None}                           # lista = cena espelhada: os textos esperam para não sair ao contrário
+
+def espelhar(im, cena):
+    """Desenha a cena virada (herói do outro lado) e escreve os textos por cima, no sentido certo."""
+    ESPELHO["fila"] = []
+    try: res = cena(im); fila = ESPELHO["fila"]
+    finally: ESPELHO["fila"] = None
+    im.paste(im.transpose(Image.FLIP_LEFT_RIGHT))
+    for fn in fila: fn()
+    return res
+
 def text(im, lines, x, y, size=8, color=WH, hl=(), center=True, shadow=True, gap=4, n=None):
     """Linhas de texto; palavras de hl em amarelo; n = quantas letras já apareceram (máquina de escrever)."""
     if isinstance(lines, str): lines = [lines]
+    if ESPELHO["fila"] is not None:
+        x2 = W - x - (0 if center else max(map(len, lines), default=0) * size)
+        ESPELHO["fila"].append(lambda: text(im, lines, x2, y, size, color, hl, center, shadow, gap, n)); return
     hs = {norm(h) for h in hl}; left = 10 ** 6 if n is None else n
     for ln in lines:
         cx = int(x - len(ln) * size / 2) if center else int(x)
@@ -101,6 +118,7 @@ def text(im, lines, x, y, size=8, color=WH, hl=(), center=True, shadow=True, gap
 
 def title(im, s, lt, y, hl=(), maxw=172, maxlines=3):
     """Título que cai palavra por palavra (já inteiro em ~0,4 s)."""
+    if ESPELHO["fila"] is not None: ESPELHO["fila"].append(lambda: title(im, s, lt, y, hl, maxw, maxlines)); return
     z, ls = fit(s.upper(), maxw, maxlines); hs = {norm(h) for h in hl}; k = 0
     for ln in ls:
         cx = int(W / 2 - len(ln) * z / 2)
@@ -136,8 +154,20 @@ ELENCO = {
     "sapo":      ("bicho", (112, 192, 84), (66, 140, 66), None, RED, (158, 40, 53), None, "sapo", ()),
     "et":        ("bicho", (150, 214, 200), (96, 164, 160), None, Y, (247, 150, 23), None, "et", ()),
     "tucano":    ("bicho", (44, 42, 60), (30, 28, 42), None, VD, (38, 92, 66), None, "tucano", ()),
+    "careca":    ("pessoa", (100, 60, 42), (76, 44, 32), (28, 20, 24), (52, 96, 176), (36, 66, 130), (52, 52, 66), "careca", ()),
+    "lenco":     ("pessoa", (214, 160, 120), (176, 122, 88), (150, 60, 120), (222, 150, 60), (180, 112, 36), (70, 60, 84), "lenco", ()),
+    "cachos":    ("pessoa", (250, 214, 186), (220, 168, 138), (232, 178, 76), (0, 118, 190), (0, 84, 144), AZ, "cachos", ("fone",)),
+    "moicano":   ("pessoa", (206, 148, 108), (168, 112, 78), (60, 40, 48), (66, 66, 84), (44, 44, 60), (90, 40, 60), "moicano", ()),
+    "boina":     ("pessoa", (238, 196, 168), (204, 154, 126), (232, 232, 238), (132, 90, 60), (98, 64, 44), (58, 62, 74), "boina", ("oculos",)),
+    "cadeira":   ("pessoa", (170, 112, 78), (134, 84, 56), (40, 26, 32), (214, 70, 110), (164, 44, 82), AZ, "rabo", ("cadeira",)),
+    "onca":      ("bicho", (240, 184, 78), (200, 136, 44), None, (40, 120, 90), (28, 88, 66), None, "onca", ()),
+    "pinguim":   ("bicho", (44, 56, 92), (30, 38, 66), None, RED, (158, 40, 53), None, "pinguim", ()),
+    "tubarao":   ("bicho", (112, 146, 178), (78, 108, 142), None, (224, 118, 40), (176, 82, 24), None, "tubarao", ()),
+    "dino":      ("bicho", (164, 126, 214), (122, 88, 172), None, Y, (247, 150, 23), None, "dino", ()),
+    "axolote":   ("bicho", (250, 184, 202), (224, 140, 168), None, TQ, (0, 104, 110), None, "axolote", ()),
+    "coruja":    ("bicho", (150, 108, 78), (112, 78, 56), None, (70, 90, 180), (48, 62, 136), None, "coruja", ()),
 }
-ATUAL = {"heroi": "fone"}                          # personagem do vídeo (render() troca)
+ATUAL = {"heroi": "fone", "par": "lula"}           # personagens do vídeo (o sorteio troca)
 
 def hero(pose="parado", f=0, scale=1, flip=False, nome=None): return _hero(nome or ATUAL["heroi"], pose, f, scale, flip)
 
@@ -174,14 +204,17 @@ def _hero(nome, pose, f, scale, flip):
     if corte == "gato":                                            # rabos ficam atrás do corpo
         w = f % 2; R(2, 22 - w, 8, 24 - w, sk); R(0, 13 - w, 2, 24 - w, sk); R(0, 11 - w, 2, 14 - w, WH)
     elif corte == "tucano": P(sk, (8, 24), (1, 31), (4, 32), (10, 28))
-    if pose == "corre":
+    elif corte == "dino": P(sk, (8, 22), (-2, 30), (-4, 34), (3, 34), (10, 29))
+    if "cadeira" in extra:                                         # cadeira de rodas esportiva
+        g = f % 2 if pose == "corre" else 0; R(5, 17 + b, 7, 27, (90, 105, 136)); R(7, 26, 21, 28, jn); R(19, 27, 22, 31, jn); R(19, 31, 24, 33, pe); R(19, 33, 24, 33, sola); R(5, 28, 20, 29, (90, 105, 136)); E(18, 31, 21, 34, GRY)
+    elif pose == "corre":
         l = [((9, 27, 12, 31), (6, 30, 10, 32)), ((11, 27, 14, 32), (11, 32, 16, 34)), ((16, 27, 19, 31), (18, 30, 22, 32)), ((12, 27, 15, 32), (12, 32, 17, 34))]
         for q in ((f + 2) % 4, f % 4): R(*l[q][0], jn); R(*l[q][1], pe); R(l[q][1][0], l[q][1][3], l[q][1][2], l[q][1][3], sola)
     elif pose in ("pula", "festa"):
         R(9, 27, 12, 30, jn); R(6, 30, 11, 32, pe); R(6, 32, 11, 32, sola); R(16, 26, 20, 29, jn); R(19, 28, 24, 30, pe); R(19, 30, 24, 30, sola)
     else:
         for x in (9, 16): R(x, 27, x + 3, 32, jn); R(x, 32, x + 5, 34, pe); R(x, 34, x + 5, 34, sola)
-    R(8, 17 + b, 20, 27, co); R(8, 25, 20, 27, co2); R(8, 17 + b, 9, 27, co2); R(12, 23, 17, 25, co2)       # moletom e bolso
+    ch = "cadeira" in extra; R(8, 17 + b, 20, 27, co); R(8, 25, 20, 27, co2); R(8, 17 + b, 9, 27, co2); R(12, 23, 17, 25, co2)       # moletom e bolso
     P(WH, (14, 18 + b), (16, 20 + b), (14, 22 + b), (12, 20 + b))                                      # estrela da marca
     if pose == "ataca": R(18, 18, 26, 21, co); R(26, 18, 28, 21, sk)
     elif pose in ("festa", "susto"): R(21, 10, 24, 20, co); R(21, 7, 24, 10, sk); R(4, 10, 7, 20, co); R(4, 7, 7, 10, sk)
@@ -189,10 +222,15 @@ def _hero(nome, pose, f, scale, flip):
     else:
         s = (f % 4 in (0, 3)) if pose == "corre" else 0
         R(12 + 4 * s, 20 + b, 15 + 5 * s, 25 + b, co2); R(13 + 5 * s, 25 + b, 16 + 5 * s, 27 + b, sk)
+    if ch:
+        d.ellipse((3 + OX, 22 + OY, 15 + OX, 34 + OY), outline=GRY, width=2); R(8, 27, 10, 29, Y)
+        for q in (((9, 24), (9, 32)), ((5, 28), (13, 28))) if not g else (((6, 25), (12, 31)), ((12, 25), (6, 31))): d.line([(x + OX, y + OY) for x, y in q], fill=GRY)
     if tipo == "pessoa":
         if corte == "black": E(-1, -8 + b, 26, 16 + b, hr); [R(x, y + b, x + 1, y + b, (66, 46, 54)) for x, y in ((3, -1), (8, -5), (14, -6), (20, -3), (1, 5), (11, -2), (17, -1))]
         elif corte == "rabo": E(-3, 2 + b, 6, 12 + b, hr); R(-3, 8 + b, 1, 17 + b, hr); R(3, 5 + b, 5, 8 + b, Y)
         elif corte == "coque": E(-1, -3 + b, 9, 7 + b, hr); R(5, 0 + b, 6, 5 + b, RED)
+        elif corte == "cachos": [E(x, y + b, x + 9, y + 9 + b, hr) for x, y in ((0, 2), (1, 8), (2, -4), (9, -6), (16, -3))]
+        elif corte == "moicano": P((255, 90, 150), (4, 4 + b), (3, -5 + b), (8, -3 + b), (10, -9 + b), (14, -4 + b), (18, -8 + b), (19, 3 + b))
         R(6, 4 + b, 22, 16 + b, sk); R(6, 14 + b, 22, 16 + b, sk2)                                      # cabeça
         if corte in ("curto", "rabo", "coque"):
             R(5, 1 + b, 22, 5 + b, hr); R(4, 3 + b, 9, 12 + b if corte == "curto" else 9 + b, hr); R(19, 5 + b, 23, 6 + b, hr); R(8, 0 + b, 18, 1 + b, hr)
@@ -204,6 +242,12 @@ def _hero(nome, pose, f, scale, flip):
                 for k in range(5): R(x + k % 2, 7 + k * 3 + b, x + 2 + k % 2, 9 + k * 3 + b, hr if k % 2 else (84, 56, 62))
                 R(x, 22 + b, x + 2, 23 + b, Y)
         elif corte == "bone": R(5, 6 + b, 8, 11 + b, hr); R(5, -1 + b, 22, 5 + b, Y); R(8, -2 + b, 18, -1 + b, Y); R(5, 4 + b, 22, 5 + b, (247, 150, 23)); R(0, 4 + b, 6, 6 + b, (247, 150, 23)); R(13, 0 + b, 16, 2 + b, WH)
+        elif corte == "careca": R(7, 1 + b, 21, 4 + b, sk); R(9, 0 + b, 19, 0 + b, sk); R(16, 2 + b, 18, 2 + b, (156, 104, 78)); R(6, 9 + b, 8, 16 + b, hr); R(8, 14 + b, 21, 17 + b, hr)
+        elif corte == "lenco": R(6, -1 + b, 21, 5 + b, hr); R(4, 1 + b, 10, 18 + b, hr); R(8, 16 + b, 21, 19 + b, hr); R(22, 3 + b, 23, 16 + b, hr); R(7, 0 + b, 8, 17 + b, (188, 92, 156)); R(10, 17 + b, 18, 17 + b, (188, 92, 156))
+        elif corte == "cachos": [E(x, y + b, x + 6, y + 6 + b, hr) for x, y in ((4, 0), (9, -1), (14, 0), (18, 0), (3, 5))]; [R(x, y + b, x + 1, y + b, (250, 212, 128)) for x, y in ((6, -2), (13, -4), (19, -1), (3, 5))]
+        elif corte == "moicano": R(6, 2 + b, 21, 4 + b, hr); R(6, 5 + b, 8, 9 + b, hr); R(8, 13 + b, 8, 14 + b, GRY)
+        elif corte == "boina": R(5, 5 + b, 8, 11 + b, hr); R(4, -1 + b, 20, 4 + b, (98, 106, 122)); R(6, -2 + b, 17, -1 + b, (98, 106, 122)); R(14, 4 + b, 25, 5 + b, (70, 76, 92))
+        if corte == "boina": R(15, 12 + b, 22, 12 + b, hr)
         if corte == "bone": R(14, 15 + b, 21, 16 + b, hr)                                               # barba curta
         if "fone" in extra:
             t = -8 if corte == "black" else 0; R(9, t + b, 11, 7 + b, (240, 240, 240)); R(7, 7 + b, 12, 13 + b, DK); R(8, 8 + b, 11, 12 + b, Y if co != Y or nome == "fone" else WH)
@@ -229,6 +273,29 @@ def _hero(nome, pose, f, scale, flip):
         R(8, -5 + b, 8, 1 + b, sk2); R(20, -5 + b, 20, 1 + b, sk2); R(7, -7 + b, 9, -5 + b, Y); R(19, -7 + b, 21, -5 + b, Y)
         E(3, 0 + b, 25, 17 + b, sk); R(8, 1 + b, 12, 2 + b, (200, 240, 230)); E(9, 5 + b, 14, 12 + b, DK); E(18, 5 + b, 23, 12 + b, DK); R(11, 6 + b, 12, 7 + b, WH); R(20, 6 + b, 21, 7 + b, WH)
         R(15, 14 + b, 18, 14 + b if not (alegre or assusta) else 16 + b, DK)
+    elif corte == "onca":
+        E(3, -4 + b, 11, 4 + b, sk); E(17, -4 + b, 25, 4 + b, sk); E(5, -2 + b, 9, 2 + b, DK); E(19, -2 + b, 23, 2 + b, DK); R(4, 1 + b, 24, 16 + b, sk); R(4, 14 + b, 24, 16 + b, sk2)
+        [(R(x, y + b, x + 2, y + 1 + b, (96, 58, 36)), R(x + 1, y + b, x + 1, y + b, sk2)) for x, y in ((6, 4), (10, 2), (15, 3), (20, 2), (5, 9), (8, 12), (10, 7))]
+        R(13, 11 + b, 23, 15 + b, WH); olhos(14, 20, 6); R(17, 10 + b, 19, 11 + b, (96, 58, 36))
+    elif corte == "pinguim":
+        E(4, -2 + b, 24, 18 + b, sk); R(9, -1 + b, 13, 0 + b, (84, 100, 144)); E(10, 3 + b, 23, 16 + b, WH); olhos(13, 19, 6, True); P((247, 150, 23), (16, 10 + b), (27, 11 + b), (16, 14 + b))
+        if alegre or assusta: P((158, 40, 53), (16, 13 + b), (24, 13 + b), (16, 16 + b))
+    elif corte == "tubarao":
+        P(sk2, (7, 2 + b), (10, -9 + b), (17, 1 + b)); E(3, -2 + b, 27, 17 + b, sk); R(5, 6 + b, 5, 11 + b, sk2); R(7, 6 + b, 7, 11 + b, sk2); E(10, 9 + b, 26, 17 + b, WH); olhos(14, 21, 4, True)
+        a = 2 if alegre or assusta else 0; R(13, 11 + b, 24, 13 + b + a, DK); [R(x, 11 + b, x + 1, 11 + b, WH) for x in (14, 17, 20, 23)]; [R(x, 13 + a + b, x, 13 + a + b, WH) for x in (15, 18, 21)]
+    elif corte == "dino":
+        for x, y in ((9, -1), (4, 3), (3, 9)): P((255, 120, 90), (x - 3, y + 2 + b), (x, y - 5 + b if y < 0 else y - 2 + b), (x + 4, y + 2 + b))
+        R(5, 1 + b, 21, 16 + b, sk); R(18, 6 + b, 28, 16 + b, sk); R(5, 14 + b, 28, 16 + b, sk2); R(26, 7 + b, 26, 8 + b, DK); R(7, 3 + b, 9, 4 + b, sk2); R(9, 6 + b, 10, 7 + b, sk2); olhos(14, 19, 4, True)
+        a = 1 if alegre or assusta else 0; R(18, 12 + b, 27, 12 + a * 2 + b, DK); [R(x, 12 + b, x, 12 + b, WH) for x in (19, 22, 25)]
+    elif corte == "axolote":
+        for k, y in enumerate((2, 7, 12)): w = (k + f) % 2; R(-2 + w, y - 2 + b, 5, y - 1 + b, (226, 70, 130)); R(23, y - 2 + b, 30 - w, y - 1 + b, (226, 70, 130)); R(-2 + w, y - 3 + b, 0 + w, y + b, (226, 70, 130)); R(28 - w, y - 3 + b, 30 - w, y + b, (226, 70, 130))
+        E(3, -1 + b, 25, 17 + b, sk); R(7, 11 + b, 9, 12 + b, (246, 130, 160)); R(21, 11 + b, 23, 12 + b, (246, 130, 160)); R(9, 6 + b, 10, 9 + b, DK); R(20, 6 + b, 21, 9 + b, DK); R(9, 6 + b, 9, 6 + b, WH); R(20, 6 + b, 20, 6 + b, WH)
+        R(12, 11 + b, 18, 11 + b, DK)
+        if alegre or assusta: R(13, 11 + b, 17, 14 + b, DK); R(14, 13 + b, 16, 14 + b, RED)
+    elif corte == "coruja":
+        P(sk2, (4, 5 + b), (3, -5 + b), (12, 0 + b)); P(sk2, (16, 0 + b), (25, -5 + b), (24, 5 + b)); E(3, -1 + b, 25, 18 + b, sk); [R(x, 15 + b, x + 1, 15 + b, (190, 150, 112)) for x in (8, 12, 16, 20)]
+        for x in (6, 15): E(x, 2 + b, x + 9, 11 + b, Y); E(x + 1, 3 + b, x + 8, 10 + b, WH); E(x + 3, 4 + b, x + 7, 8 + b, DK); R(x + 4, 5 + b, x + 4, 5 + b, WH)
+        P((247, 150, 23), (13, 9 + b), (18, 9 + b), (15, 14 + b if not (alegre or assusta) else 16 + b))
     elif corte == "tucano":
         R(5, 1 + b, 19, 16 + b, sk); R(8, -1 + b, 16, 1 + b, sk); R(12, 4 + b, 20, 16 + b, WH); E(13, 4 + b, 19, 10 + b, (0, 153, 219)); R(16, 6 + b, 17, 8 + b, DK); R(16, 6 + b, 16, 6 + b, WH)
         g = 2 if alegre or assusta else 0; P((247, 150, 23), (19, 5 + b), (29, 6 + b), (33, 11 + b), (32, 13 + b), (19, 11 + b)); P(DK, (30, 7 + b), (33, 11 + b), (32, 14 + b), (30, 12 + b)); R(19, 12 + b + g, 28, 13 + b + g, (228, 118, 20))
@@ -487,7 +554,10 @@ def s_foto(im, sc, lt, d, t):
     dr.line((78, y0, 60, y0 - 12), fill=GRY, width=2); dr.line((100, y0, 118, y0 - 12), fill=GRY, width=2)
     dr.rectangle((x0 - 2, y0 - 2, x1 + 2, y1 + 2), fill=DK); dr.rectangle((x0, y0, x1, y1), fill=(116, 63, 57)); dr.rectangle((x0, y0, x1, y0 + 2), fill=(184, 111, 80)); dr.rectangle((x0 + 4, y0 + 5, x1 - 4, y1 - 9), fill=DK)
     dr.rectangle((x1 - 22, y1 - 6, x1 - 19, y1 - 3), fill=GRN); dr.rectangle((x1 - 14, y1 - 6, x1 - 6, y1 - 3), fill=DK)
-    tl = sc.get("titulo", ""); put(im, hero("festa" if .3 < lt < .7 else "parado", int(t * 3) % 2, 1), 22, GY + 1 - (8 * math.sin((lt - .3) / .4 * 3.14) if .3 < lt < .7 else 0))
+    tl = sc.get("titulo", ""); quem = sc["_quem"]; ent = sc["_entrada"]; q = cl(lt / .3)
+    if ent == 1 and q < 1: put(im, hero("corre", f10(t * 1.5) % 4, nome=quem), -16 + 38 * q, GY + 1)                     # chega correndo
+    elif ent == 2 and q < 1: put(im, hero("pula", 0, nome=quem), 22, GY + 1 - 70 * (1 - q * q))                          # cai do alto
+    else: put(im, hero("festa" if .3 < lt < .7 else "parado", int(t * 3) % 2, nome=quem), 22, GY + 1 - (8 * math.sin((lt - .3) / .4 * 3.14) if .3 < lt < .7 else 0))
     if tl and lt > .3:
         ls = wrap(tl, 8, 124)[:4]; h = len(ls) * 11 + 10; by = 217 - h
         dr.rectangle((40, by - 1, 176, by + h + 1), fill=DK); dr.rectangle((41, by, 175, by + h), fill=WH); dr.polygon([(41, by + h - 10), (34, by + h - 5), (41, by + h - 4)], fill=WH)
@@ -525,7 +595,8 @@ def s_numero(im, sc, lt, d, t):
     for i in range(12):
         t0 = rd.uniform(.1, 1.6); x = rd.randrange(12, 168)
         if lt > t0: y = 172 + (lt - t0) * 70; (y < GY - 2) and dr.ellipse((x - 3, y - 4, x + 3, y + 4), fill=Y, outline=(247, 150, 23))
-    jp = abs(math.sin(lt * 5)) * 10 if lt > up else 0; put(im, hero("festa" if jp > 2 else "parado", 0), 90, GY + 1 - jp)
+    jp = abs(math.sin(lt * 5)) * 10 if lt > up else 0; xa, xb = sc["_lugares"]
+    jb = abs(math.sin(lt * 5 + 1.2)) * 10 if lt > up else 0; put(im, hero("festa" if jb > 2 else "parado", 0, 1, xb > 90, ATUAL["par"]), xb, GY + 1 - jb); put(im, hero("festa" if jp > 2 else "parado", 0, 1, xa > 90), xa, GY + 1 - jp)
     if lt > up: burst(dr, 40, 100, lt - up, 5, 20, .6); burst(dr, 140, 100, lt - up, 6, 20, .6)
     return None, 2 if 0 < lt - up < .15 else 0
 
@@ -567,7 +638,7 @@ def s_versus(im, sc, lt, d, t):
 def s_pergunta(im, sc, lt, d, t):
     scenario(im, sc.get("cenario", "arcade"), t, 8); dr = ImageDraw.Draw(im); text(im, "CONTINUA?", W / 2, 48, 16, WH)
     c = max(0, 9 - int(lt * 9 / max(d, 1))); text(im, str(c), W / 2, 70, 40, Y); title(im, sc.get("texto", ""), lt - .1, 122, sc.get("destaque", ()))
-    put(im, hero("festa" if int(t * 3) % 2 else "parado", 0), 90, GY + 1 - (int(t * 3) % 2) * 6)
+    for x, q, k in ((sc["_lugares"][1], ATUAL["par"], 1), (sc["_lugares"][0], None, 0)): k = (int(t * 3) + k) % 2; put(im, hero("festa" if k else "parado", 0, 1, x > 90, q), x, GY + 1 - k * 6)
     if lt > .8 and int(lt * 4) % 4 < 3: text(im, sc.get("cta", "COMENTA AÍ").upper(), W / 2, GY + 10, 8, Y)
     return None, 0
 
@@ -575,6 +646,7 @@ SCENES = {"abertura": s_abertura, "chefao": s_chefao, "trancado": s_trancado, "c
           "numero": s_numero, "lista": s_lista, "comparacao": s_comparacao, "versus": s_versus, "pergunta": s_pergunta}
 
 # ---------------- sorteio: não repetir personagem, vilão nem item (pedido do Lipe, 23/12) ----------------
+VIRA = ("abertura", "chefao", "trancado", "corrida", "foto", "frase")       # cenas que podem ser espelhadas
 VILOES = ["bug", "slime", "dragao", "olho", "lata"]
 ITENS = ["moeda", "cartucho", "gema", "estrela", "pocao", "chave", "raio", "coracao"]
 _pf = pathlib.Path("/mnt/project-files/automacao")
@@ -608,19 +680,25 @@ def sortear(spec, script):
     if novo != meu:
         hist = [novo if h["roteiro"] == key else h for h in hist] + ([] if meu else [novo])
         USADOS.write_text(json.dumps(hist, ensure_ascii=False, indent=1))
-    ATUAL["heroi"] = heroi
+    ATUAL.update(heroi=heroi, par=par)
+    lado, ft = rd.randrange(2), rd.randrange(2); ent = rd.randrange(3); lug = [(36, 144), (90, 38), (142, 90), (144, 36), (38, 90), (90, 142)]; rd.shuffle(lug); k = {True: lado, False: rd.randrange(2)}
+    for sc in spec["cenas"]:                                      # posições: fotos e cenas de ação trocam de lado cada uma na sua vez
+        if sc["tipo"] in VIRA:
+            sc["_vira"] = {"esquerda": False, "direita": True}.get(sc.get("lado"), bool(k[sc["tipo"] == "foto"] % 2)); k[sc["tipo"] == "foto"] += 1
+        if sc["tipo"] == "foto": sc["_quem"] = (heroi, par)[ft % 2]; sc["_entrada"] = ent % 3; ft += 1; ent += 1
+        if sc["tipo"] in ("numero", "pergunta"): sc["_lugares"] = lug[0]; lug.append(lug.pop(0))
     print(f"elenco: {heroi} + {par} | vilão: {vilao} | item: {item}  (para fixar: \"personagem\" e \"coadjuvante\" no spec)")
 
 def folha(out):
     """Imagem com todo o elenco, vilões e itens, para escolher."""
-    im = Image.new("RGB", (W, 268), (38, 20, 72)); n = 0
+    im = Image.new("RGB", (W, 364), (38, 20, 72)); n = 0
     def grade(titulo, nomes, y, col, fn, dy, escala=1):
         text(im, titulo, W / 2, y, 8, Y); y += 14
         for i, q in enumerate(nomes): s = fn(q); put(im, s, W / col * (i % col + .5), y + dy * (i // col + 1) - 4)
         return y + dy * -(-len(nomes) // col) + 4
     y = grade("ELENCO", ELENCO, 6, 5, lambda q: hero("parado", 0, 1, nome=q), 48)
     y = grade("VILÕES", VILOES, y, 5, lambda q: icon(q, 0, .75), 40); grade("ITENS", ITENS, y, 8, lambda q: icon(q, 0, .45), 26)
-    im.resize((W * K, 268 * K), Image.NEAREST).save(out)
+    im.resize((W * K, 364 * K), Image.NEAREST).save(out)
 
 # ---------------- som 8-bit (sintetizado aqui, sem direito autoral de terceiros) ----------------
 def tone(fr, dur, duty=.5, vol=.5, end=None, dec=6):
@@ -760,7 +838,7 @@ def render(spec_path, out):
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{D:.2f}", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     rd = random.Random(1); TW, TH = 9, 16; order = [[(x + y) / (TW + TH) * .7 + rd.random() * .3 for x in range(TW)] for y in range(TH)]; TR = .26
     def scene_img(j, t):
-        s0, s1, sc = scenes[j]; im = Image.new("RGB", (W, H)); ph, shake = SCENES[sc["tipo"]](im, sc, t - s0, s1 - s0, t)
+        s0, s1, sc = scenes[j]; im = Image.new("RGB", (W, H)); cena = lambda im: SCENES[sc["tipo"]](im, sc, t - s0, s1 - s0, t); ph, shake = espelhar(im, cena) if sc.get("_vira") else cena(im)
         if shake: im = ImageChops.offset(im, int(shake * math.sin(t * 95)), int(shake * math.cos(t * 80)))
         hi = im.resize((W * K, H * K), Image.NEAREST)
         if ph: photo(hi, ph)
