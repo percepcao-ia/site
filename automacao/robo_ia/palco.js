@@ -16,13 +16,14 @@ await Promise.all([900, 700, 600].map(w => document.fonts.load(`${w} 40px Inter`
 const FOTOS = {};
 const carrega = async src => { const im = new Image(); im.src = src; await im.decode(); return im; };
 const LOGO = await carrega("logo.png");
+const quadroVideo = c => (n => carrega(`${c.quadros}/${String(n).padStart(5, "0")}.jpg`));
 for (const c of CENAS) if (c.foto) FOTOS[c.foto] = await carrega(c.foto);
 
 // ---------- 3D: base ----------
-const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+const R = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
 R.setSize(W, H, false); R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
 R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFShadowMap;
-const S = new THREE.Scene(); S.background = new THREE.Color(0x17171a); S.fog = new THREE.Fog(0x17171a, 13, 26);
+R.setClearColor(0, 0); const FUNDO = new THREE.Color(0x17171a), S = new THREE.Scene(); S.background = FUNDO; S.fog = new THREE.Fog(0x17171a, 13, 26);
 const pm = new THREE.PMREMGenerator(R); S.environment = pm.fromScene(new RoomEnvironment(), .04).texture; S.environmentIntensity = .42;
 const cam = new THREE.PerspectiveCamera(32, W / H, .1, 60);
 const key = new THREE.DirectionalLight(0xfff4e0, 2.3); key.position.set(3, 8, 7); key.castShadow = true; key.shadow.mapSize.set(1024, 1024);
@@ -40,7 +41,7 @@ const brilho = (cor, s, o, x, y, z, pai) => { const p = new THREE.Sprite(new THR
 const tela = (w, h) => { const c = document.createElement("canvas"); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = false; t.minFilter = THREE.LinearFilter; return { c, x: c.getContext("2d"), t }; };
 
 // ---------- estúdio ----------
-mesh(new THREE.CircleGeometry(16, 64), std(0x1c1c20, .38, .3), 0, 0, 0, S).rotation.x = -Math.PI / 2;
+const chao = mesh(new THREE.CircleGeometry(16, 64), std(0x1c1c20, .38, .3), 0, 0, 0, S); chao.rotation.x = -Math.PI / 2;
 const plat = new THREE.Group(); S.add(plat);
 mesh(new THREE.CylinderGeometry(1.75, 1.85, .16, 72), ESC, 0, .08, 0, plat);
 { const a = mesh(new THREE.TorusGeometry(1.76, .025, 10, 96), LUZ, 0, .15, 0, plat, false); a.rotation.x = Math.PI / 2; }
@@ -132,6 +133,16 @@ function anima(q, t, { pose = "parado", antes = null, k = 1, humor = "normal", f
   rosto(q, humor, t, fala, seed);
 }
 const AP = robo(); S.add(AP.r);
+// robô pequeno no canto: cena e câmera próprias, desenhado por cima de tudo
+const S2 = new THREE.Scene(); S2.environment = S.environment; S2.environmentIntensity = .5; { const l = key.clone(); l.castShadow = false; S2.add(l); for (const x of [-3, 3]) { const q = new THREE.PointLight(0xffd67a, 26, 14); q.position.set(x, 3, -1.4); S2.add(q); } }
+const MINI = robo(); S2.add(MINI.r); const cam2 = new THREE.PerspectiveCamera(26, 440 / 500, .1, 40); cam2.position.set(.5, 2.1, 8.2); cam2.lookAt(0, 1.72, 0);
+const POSE_MINI = { aponta: "aponta" };
+function mini(c, lt, t, i) {                                   // canto inferior esquerdo, acima da legenda
+  const w = 440, h = 500; anima(MINI, t, { pose: POSE_MINI[c.pose] || c.pose || "explica", antes: i ? "explica" : null, k: lt / .4, humor: c.humor || "normal", fala: boca(t), olha: .16 });
+  MINI.r.rotation.y = .16; R.toneMappingExposure = 1.1; R.setViewport(0, 0, w, h); R.setScissor(0, 0, w, h); R.setScissorTest(true); R.clear(); R.render(S2, cam2); R.setScissorTest(false); R.setViewport(0, 0, W, H);
+  const e = i ? 1 : eo((t + .25) / .3), q = g.createRadialGradient(185, 1400, 10, 185, 1400, 250); q.addColorStop(0, "rgba(0,0,0,.6)"); q.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = q; g.fillRect(0, 1150, 460, 400);
+  g.drawImage(R.domElement, 0, H - h, w, h, -34, 1468 - 430 * e, w * .86, h * .86);
+}
 
 // ---------- elenco de robozinhos (agentes de IA) ----------
 const CORES = [[0x8fd3ff, "#8FD3FF"], [0xffa9c6, "#FFA9C6"], [0xa8f0b4, "#A8F0B4"], [0xffc72c, "#FFC72C"], [0xcdb4ff, "#CDB4FF"], [0xffb27a, "#FFB27A"], [0x9df0ea, "#9DF0EA"]];
@@ -207,23 +218,45 @@ function desenhaTelao(c, lt, d, t) {
   tl.t.needsUpdate = true;
 }
 
+// ---------- fundo real (vídeo/foto) e gráficos por cima ----------
+const FH2 = 1440;
+async function fundoReal(c, lt, d) {
+  g.fillStyle = "#121214"; g.fillRect(0, 0, W, H); const p = cl(lt / d), z = 1.02 + .07 * p;
+  const im = c.quadros ? await quadroVideo(c)(1 + Math.min(c.nq - 1, Math.floor(lt * FPS))) : FOTOS[c.foto], s = Math.max(W / im.width, FH2 / im.height) * z, w = im.width * s, h = im.height * s;
+  g.save(); g.beginPath(); g.rect(0, 0, W, FH2); g.clip(); g.drawImage(im, c.quadros ? (W - w) / 2 : (W - w) * lerp(.35, .65, p), (FH2 - h) / 2, w, h); g.fillStyle = `rgba(12,12,16,${c.escurece ?? .06})`; g.fillRect(0, 0, W, FH2); g.restore();
+  const q = g.createLinearGradient(0, 1000, 0, FH2); q.addColorStop(0, "rgba(18,18,20,0)"); q.addColorStop(1, "rgba(18,18,20,1)"); g.fillStyle = q; g.fillRect(0, 1000, W, FH2 - 1000);
+}
+const carinha = (x, cx, cy, r, cor, t, i) => { x.save(); x.translate(cx, cy); x.shadowColor = "rgba(0,0,0,.5)"; x.shadowBlur = 16; x.fillStyle = "#f4f4f2"; x.beginPath(); x.roundRect(-r, -r * .8, r * 2, r * 1.6, r * .6); x.fill(); x.shadowBlur = 0; x.fillStyle = "#08080a"; x.beginPath(); x.roundRect(-r * .8, -r * .58, r * 1.6, r * 1.16, r * .36); x.fill(); x.fillStyle = cor; const f = (t * 1.3 + i) % 3 < .12 ? .12 : 1; for (const s of [-1, 1]) { x.beginPath(); x.ellipse(s * r * .34, -r * .08, r * .13, r * .22 * f, 0, 0, 7); x.fill(); } x.fillRect(-r * .16, r * .27, r * .32, r * .08); x.restore(); };
+const NOS = Array.from({ length: 30 }, (_, i) => { const l = Math.floor(i / 6), k = i % 6; return [120 + k * 168 + (l % 2 ? 70 : 0) + (rnd(i) - .5) * 60, 600 + l * 128 + (rnd(i + 40) - .5) * 50]; }).filter(q => q[0] < W - 60 && !(q[0] < 420 && q[1] > 1020));
+const GR = {
+  rede(lt, t) { const n = NOS.length, pos = NOS.map(([x, y], i) => [x + 9 * Math.sin(t * 1.6 + i), y + 9 * Math.cos(t * 1.3 + i * 2)]), v = i => lt - .12 - i * .045;
+    g.lineWidth = 4; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const dd = Math.hypot(pos[i][0] - pos[j][0], pos[i][1] - pos[j][1]); if (dd < 205 && v(j) > .1) { g.strokeStyle = `rgba(255,199,44,${.75 * cl((v(j) - .1) / .2)})`; g.beginPath(); g.moveTo(...pos[i]); g.lineTo(...pos[j]); g.stroke(); const k = (t * .9 + i * .37) % 1; g.fillStyle = "#fff"; g.beginPath(); g.arc(lerp(pos[i][0], pos[j][0], k), lerp(pos[i][1], pos[j][1], k), 6, 0, 7); g.fill(); } }
+    pos.forEach((q, i) => { const e = pop(v(i), 0, .3); if (e > .02) carinha(g, q[0], q[1], 46 * e, CORES[i % 7][1], t, i); }); },
+  chat(lt, t) { const v = lt * 3.4 + 2.5; g.save(); g.beginPath(); g.rect(0, 520, W, 900); g.clip(); for (let i = 0; i < 24; i++) { const y = 1340 - (v - i) * 142; if (y < 470 || i > v) continue; const e = pop(v - i, 0, .5), lado = i % 2, bw = 430 + rnd(i) * 230, cor = CORES[i % 7][1]; g.save(); g.globalAlpha = cl((y - 520) / 120); g.translate(lado ? W - 50 : (y > 960 ? 380 : 60), y); g.scale(e, e); const bx = lado ? -bw : 0; if (!lado || y < 960 || true) { g.shadowColor = "rgba(0,0,0,.5)"; g.shadowBlur = 20; g.fillStyle = lado ? "#FFC72C" : "#f4f4f2"; g.beginPath(); g.roundRect(bx, -58, bw, 112, 34); g.fill(); g.shadowBlur = 0; carinha(g, bx + 66, -2, 40, cor, t, i); g.fillStyle = "rgba(20,20,20,.38)"; g.beginPath(); g.roundRect(bx + 128, -26, bw - 190, 16, 8); g.roundRect(bx + 128, 8, (bw - 190) * (.4 + .5 * rnd(i + 4)), 16, 8); g.fill(); if (i % 3 === 2) { g.fillStyle = "#FF5C88"; coracao(g, bx + bw - 26, -52, 26); } } g.restore(); } g.restore(); },
+  notas: (lt, t) => solta(TX.nota, lt, t, 11, 150), papeis: (lt, t) => solta(TX.papel, lt, t, 9, 210), coracoes: (lt, t) => solta(TX.cor, lt, t, 12, 120),
+  pausa(lt, t) { const e = pop(lt, .1, .4) * (1 + .03 * Math.sin(t * 6)); g.save(); g.translate(W / 2, 800); g.scale(e, e); g.shadowColor = "rgba(255,199,44,.7)"; g.shadowBlur = 60; g.fillStyle = "rgba(15,15,18,.88)"; g.beginPath(); g.arc(0, 0, 190, 0, 7); g.fill(); g.shadowBlur = 0; g.strokeStyle = g.fillStyle = AM; g.lineWidth = 18; g.beginPath(); g.arc(0, 0, 190, 0, 7); g.stroke(); g.lineWidth = 26; g.lineCap = "round"; g.beginPath(); g.arc(0, 8, 84, -Math.PI * .28, Math.PI * 1.28); g.stroke(); g.beginPath(); g.moveTo(0, -104); g.lineTo(0, -8); g.stroke(); g.restore(); },
+  alerta(lt, t) { const p = .5 + .5 * Math.sin(t * 9); g.strokeStyle = `rgba(228,59,47,${.35 + .5 * p})`; g.lineWidth = 26; g.strokeRect(13, 13, W - 26, FH2 - 26); const e = pop(lt, .15, .4); g.save(); g.translate(W / 2, 820); g.scale(e, e); g.lineJoin = "round"; g.shadowColor = "rgba(0,0,0,.6)"; g.shadowBlur = 40; g.fillStyle = g.strokeStyle = "#E43B2F"; g.lineWidth = 46; g.beginPath(); g.moveTo(0, -165); g.lineTo(190, 160); g.lineTo(-190, 160); g.closePath(); g.stroke(); g.fill(); g.shadowBlur = 0; g.fillStyle = "#fff"; g.beginPath(); g.roundRect(-20, -80, 40, 140, 18); g.fill(); g.beginPath(); g.arc(0, 108, 24, 0, 7); g.fill(); g.restore(); },
+  numero(lt, t, d, c) { const num = parseFloat(c.numero.replace(/\./g, "").replace(",", ".")), dec = (c.numero.split(",")[1] || "").length, s = (c.prefixo || "") + (num * eo(lt / .7)).toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + (c.sufixo || ""); let z = 340; do { g.font = `900 ${z}px Inter`; z -= 10; } while (g.measureText(s).width > W - 140); const e = pop(lt, 0, .4); g.save(); g.translate(W / 2, 800); g.scale(e, e); g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round"; g.strokeStyle = "rgba(15,15,18,.9)"; g.lineWidth = 34; g.strokeText(s, 0, 0); g.fillStyle = AM; g.fillText(s, 0, 0); g.restore(); },
+};
+function solta(tex, lt, t, n, tam) { for (let i = 0; i < n; i++) { const k = (rnd(i + 3) + lt * .3 * (.7 + .6 * rnd(i))) % 1, x = 90 + rnd(i * 7 + 1) * (W - 180) + 40 * Math.sin(t * 2 + i), y = 1330 - k * 780, s = tam * (.7 + .6 * rnd(i + 11)); g.save(); g.globalAlpha = Math.sin(k * Math.PI) ** .6; g.translate(x, y); g.rotate(.3 * Math.sin(t * 2.2 + i)); g.shadowColor = "rgba(0,0,0,.5)"; g.shadowBlur = 18; g.drawImage(tex.image, -s / 2, -s / 2, s, s); g.restore(); } }
+
 // ---------- câmera e direção ----------
 const TOM = { normal: [AMN, 1], serio: [0xff8a3c, .6], alerta: [0xff4a3a, .8] };
 const v3 = new THREE.Vector3();
 function direcao(i, t) {
   const c = CENAS[i], lt = t - c.t0, d = c.t1 - c.t0, p = cl(lt / d), soco = 1 - eo(lt / .3), ant = CENAS[i - 1], fala = boca(t);
   const el = c.tipo === "elenco", tela_ = c.tipo === "telao"; for (const k in EL) EL[k].g.visible = el && c.elenco === k;
-  AP.r.visible = !el; telao.visible = tela_; plat.visible = !el; const lado = i % 2 ? 1 : -1;
+  AP.r.visible = c.tipo === "robo"; telao.visible = tela_; plat.visible = c.tipo === "robo"; const real = !!(c.quadros || (c.foto && !tela_)); S.background = real ? null : FUNDO; chao.visible = !real; barras.forEach(b => b.visible = !real); const lado = i % 2 ? 1 : -1;
   let dist, ay, ax = 0, cx, cy;
-  if (tela_) { telao.position.set(0, 3.42 + .03 * Math.sin(t), -1); telao.scale.setScalar(.94 + .06 * eo(lt / .3)); AP.r.scale.setScalar(.74); AP.r.position.set(lado * -.72, .16, .7); AP.r.rotation.y = lado * .3; plat.position.x = lado * -.72; plat.scale.setScalar(.7); dist = 11.3 - .35 * p; ay = 2.12; cx = lado * .5 * (p - .5); cy = 2.4; }
-  else if (el) { dist = 11.1 - .7 * p; ay = 2.2; cx = lado * (.9 - 1.8 * p); cy = 2.9; }
+  if (tela_) { telao.position.set(0, 2.95 + .03 * Math.sin(t), -1); telao.scale.setScalar(.94 + .06 * eo(lt / .3)); dist = 11.3 - .35 * p; ay = 2.12; cx = lado * .5 * (p - .5); cy = 2.4; }
+  else if (el) { dist = 11.9 - .7 * p; ay = 1.78; ax = -.12; cx = lado * (.9 - 1.8 * p); cy = 2.9; }
   else { AP.r.scale.setScalar(1); AP.r.position.set(0, .16, 0); AP.r.rotation.y = lado * .12 * Math.sin(t * .8); plat.position.x = 0; plat.scale.setScalar(1); const perto = c.plano !== "medio"; dist = (perto ? 8.0 : 10.6) - .5 * p; ay = perto ? 2.35 : 2.35; cx = lado * (.7 - 1.0 * p); cy = 2.5; }
   cam.position.set(cx, cy, dist * (1 - .12 * soco)); cam.lookAt(v3.set(ax, ay, 0));
   const [cor, ex] = TOM[c.elenco === "alerta" ? "alerta" : c.humor === "serio" ? "serio" : "normal"]; rimE.color.set(cor); R.toneMappingExposure = c.elenco === "desligados" ? lerp(1.05, .62, eo((lt - .5) / 1)) : 1.05;
   barras.forEach((b, k) => { const a = .5 + 2.4 * fala * (.35 + .65 * Math.abs(Math.sin(t * 7 + k * 1.9))) + .35 * Math.sin(t * 2 + k); b.scale.y = Math.max(.25, a) * 1.6; b.position.y = 1.2 + b.scale.y / 2; b.material.color.set(cor).multiplyScalar(.42 * ex); });
   poeira.forEach((s, k) => s.position.set((rnd(k) - .5) * 7 + .3 * Math.sin(t * .5 + k), (rnd(k + 60) * 7 + t * .16 * (1 + rnd(k + 9))) % 7, -3 + rnd(k + 20) * 4.5));
   if (el) EL[c.elenco].f(t, lt);
-  else { const mesmo = ant && ant.tipo !== "elenco"; anima(AP, t, { pose: c.pose === "aponta" && lado > 0 ? "aponta" : c.pose === "aponta" ? "apontaE" : c.pose || "explica", antes: mesmo ? "parado" : null, k: lt / .4, humor: c.humor || "normal", fala, olha: 0, pulo: c.pose === "festa" ? .1 * Math.abs(Math.sin(t * 6)) : 0 }); }
+  else if (c.tipo === "robo") { const mesmo = ant && ant.tipo !== "elenco"; anima(AP, t, { pose: c.pose === "aponta" && lado > 0 ? "aponta" : c.pose === "aponta" ? "apontaE" : c.pose || "explica", antes: mesmo ? "parado" : null, k: lt / .4, humor: c.humor || "normal", fala, olha: 0, pulo: c.pose === "festa" ? .1 * Math.abs(Math.sin(t * 6)) : 0 }); }
   if (tela_) desenhaTelao(c, lt, d, t);
   return { c, lt, d, i };
 }
@@ -232,17 +265,20 @@ function legenda(t) {
   g.save(); g.translate(W / 2, y + 50 * ls.length); g.scale(e, e); g.translate(-W / 2, -(y + 50 * ls.length)); g.textAlign = "center"; g.textBaseline = "middle"; ls.forEach((l, i) => { const w = g.measureText(l).width; g.fillStyle = AM; g.beginPath(); g.roundRect(W / 2 - w / 2 - 24, y + i * 104, w + 48, 94, 18); g.fill(); g.fillStyle = "#141414"; g.fillText(l, W / 2, y + i * 104 + 49); }); g.restore();
 }
 function cabecalho() {
-  const q = g.createLinearGradient(0, 0, 0, 240); q.addColorStop(0, "rgba(0,0,0,.65)"); q.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = q; g.fillRect(0, 0, W, 240);
+  const q = g.createLinearGradient(0, 0, 0, 240); q.addColorStop(0, "rgba(0,0,0,.45)"); q.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = q; g.fillRect(0, 0, W, 240);
   g.save(); g.beginPath(); g.arc(104, 104, 48, 0, 7); g.clip(); g.drawImage(LOGO, 56, 56, 96, 96); g.restore(); g.textAlign = "left"; g.textBaseline = "alphabetic"; g.fillStyle = BR; g.font = "700 38px Inter"; g.fillText("Percepção I.A", 172, 102); g.fillStyle = AM; g.font = "700 24px Inter"; g.letterSpacing = "7px"; g.fillText(J.rotulo.toUpperCase(), 173, 138); g.letterSpacing = "0px";
   if (J.cotacao) { g.font = "600 26px Inter"; const w = g.measureText(J.cotacao).width; g.fillStyle = "rgba(0,0,0,.5)"; g.beginPath(); g.roundRect(W - w - 88, 80, w + 36, 48, 12); g.fill(); g.fillStyle = "#ddd"; g.fillText(J.cotacao, W - w - 70, 113); }
 }
 window.TOTAL = Math.floor(D * FPS);
-window.quadro = n => {
+window.quadro = async n => {
   const t = n / FPS; let i = 0; while (i + 1 < CENAS.length && CENAS[i + 1].t0 <= t) i++;
-  const { c, lt, d } = direcao(i, t); R.render(S, cam); g.drawImage(R.domElement, 0, 0);
+  const { c, lt, d } = direcao(i, t), real = !!(c.quadros || (c.foto && c.tipo !== "telao")); g.globalAlpha = 1; if (real) await fundoReal(c, lt, d); if (c.tipo !== "video") { if (c.tipo === "elenco" && c.mini !== false) cam.setViewOffset(W, H, -W * .09 - 62, -H * .09 + 66, W * 1.18, H * 1.18); else cam.clearViewOffset(); R.render(S, cam); g.drawImage(R.domElement, 0, 0); }
   const v = g.createLinearGradient(0, 1330, 0, H); v.addColorStop(0, "rgba(18,18,20,0)"); v.addColorStop(.45, "rgba(18,18,20,.72)"); v.addColorStop(1, "rgba(18,18,20,.96)"); g.fillStyle = v; g.fillRect(0, 1330, W, H - 1330);
-  if (c.tipo !== "telao") { const q = g.createLinearGradient(0, 200, 0, 640); q.addColorStop(0, "rgba(18,18,20,.55)"); q.addColorStop(1, "rgba(18,18,20,0)"); g.fillStyle = q; g.fillRect(0, 200, W, 440); chapeu(g, c.chapeu, W / 2, 252, pop(lt, 0, .3), 38, c.elenco === "alerta" ? "#E43B2F" : AM); if (c.titulo) titulo(g, c.titulo, W / 2, c.chapeu ? 312 : 262, 96, W - 120, i === 0 ? lt + .6 : lt, c.destaque, 2); }
+  if (c.tipo !== "telao") { const q = g.createLinearGradient(0, 0, 0, 640); q.addColorStop(0, "rgba(18,18,20,.5)"); q.addColorStop(.6, "rgba(18,18,20,.45)"); q.addColorStop(1, "rgba(18,18,20,0)"); g.fillStyle = q; g.fillRect(0, 0, W, 640); chapeu(g, c.chapeu, W / 2, 252, pop(lt, 0, .3), 38, c.elenco === "alerta" || c.grafico === "alerta" ? "#E43B2F" : AM); if (c.titulo) titulo(g, c.titulo, W / 2, c.chapeu ? 312 : 262, 96, W - 120, i === 0 ? lt + .6 : lt, c.destaque, 2); }
+  if (c.grafico) GR[c.grafico](lt, t, d, c);
+  if (c.mini !== false && c.tipo !== "robo") mini(c, lt, t, i);
   if (c.cta) { const e = pop(lt, .9); if (e > .02) { g.save(); g.translate(W / 2, 590); g.scale(e * (1 + .03 * Math.sin(t * 8)), e * (1 + .03 * Math.sin(t * 8))); chapeu(g, c.cta, 0, 0, 1, 50); g.restore(); } }
+  if (real && c.credito) { g.font = "600 24px Inter"; g.textAlign = "right"; g.textBaseline = "middle"; const w = g.measureText(c.credito).width; g.fillStyle = "rgba(0,0,0,.55)"; g.beginPath(); g.roundRect(W - w - 62, 1392, w + 32, 42, 8); g.fill(); g.fillStyle = "#eee"; g.fillText(c.credito, W - 46, 1414); }
   if (c.tipo === "elenco") { g.font = "600 24px Inter"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "rgba(255,255,255,.7)"; g.fillText("Ilustração: Percepção I.A", W / 2, 1822); }
   cabecalho(); legenda(t); g.textAlign = "center"; g.textBaseline = "middle"; g.font = "600 28px Inter"; g.fillStyle = "#aaa"; g.fillText("percepcaoia.com", W / 2, 1866);
   g.fillStyle = AM; g.fillRect(0, H - 10, W * t / D, 10);

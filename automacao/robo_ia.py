@@ -8,8 +8,14 @@ Uso: python3 automacao/robo_ia.py spec.json saida.mp4
 spec = {"rotulo": "NOTÍCIA DE IA", "script": "roteiro.txt", "audio": "voz.mp3", "cotacao": true,
         "tempos": "w.json",      # opcional: [[palavra, início, fim], ...]; se faltar, é medido com faster-whisper e salvo aqui
         "cenas": [ ... ]}        # cada cena começa quando a voz diz "de" (a 1ª começa em 0); trocar a cada 2,5-5 s
-Cenas (todas aceitam titulo, destaque [palavras em amarelo], chapeu):
-  {"tipo": "robo", "pose": "explica", "humor": "curioso", "plano": "perto|medio", "cta": "COMENTA AQUI"}   # robô em destaque
+O robô fica PEQUENO, no canto inferior esquerdo, em todas as cenas (pedido do Lipe, 23/12): "pose" e "humor" valem para ele; "mini": false esconde.
+O vídeo mistura VÍDEOS REAIS com elementos animados:
+  {"tipo": "video", "video": "clip.mp4", "ini": 2.5, "vel": 1, "foco": 0.5, "credito": "Vídeo: Bosch", "titulo": "...", "grafico": "rede"}
+       ini = segundo de início; foco = parte da largura que aparece (0 esquerda, 1 direita); brilho = gama (1.3 clareia); escurece = 0 a 1; no lugar de "video" aceita "foto"
+       grafico (opcional, por cima): rede, chat, notas, papeis, coracoes, pausa, alerta, numero (com "numero", "sufixo")
+  {"tipo": "elenco", "elenco": "casamento", "video": "clip.mp4", ...}     # robozinhos em cima de um vídeo real
+Outras cenas (todas aceitam titulo, destaque [palavras em amarelo], chapeu):
+  {"tipo": "robo", "pose": "explica", "humor": "curioso", "plano": "perto|medio", "cta": "COMENTA AQUI"}   # robô grande: usar pouco
   {"tipo": "telao", "foto": "a.jpg", "credito": "Foto: Nome (CC BY 4.0)", "titulo": "...", "pose": "aponta"}  # foto real no telão
   {"tipo": "telao", "numero": "2", "sufixo": " dias", "titulo": "legenda do número"}
   {"tipo": "telao", "lista": ["um", "dois", "três"], "titulo": "..."}
@@ -82,6 +88,11 @@ def main(spec_path, out):
         else: c["t0"] = 0.0
         if c.get("foto"): im = ImageOps.exif_transpose(Image.open(P(c["foto"]))).convert("RGB"); im.thumbnail((1600, 1600)); c["foto"] = f"foto{i}.jpg"; im.save(p / c["foto"], quality=92)
     for c, n in zip(spec["cenas"], spec["cenas"][1:] + [{"t0": D}]): c["t1"] = n["t0"]
+    for i, c in enumerate(spec["cenas"]):                      # vídeo real: vira quadros 1080x1440, sem som
+        if not c.get("video"): continue
+        nq = int((c["t1"] - c["t0"]) * FPS) + 2; c["quadros"], c["nq"] = f"v{i}", nq; (p / f"v{i}").mkdir(); f = c.get("foco", .5)
+        run(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", str(c.get("ini", 0)), "-i", P(c["video"]), "-an", "-vf",
+             f"setpts=PTS/{c.get('vel', 1)},fps={FPS},scale=1080:1440:force_original_aspect_ratio=increase,crop=1080:1440:(iw-1080)*{f}:(ih-1440)/2" + (f",eq=gamma={c['brilho']}" if c.get("brilho") else ""), "-frames:v", str(nq), "-q:v", "3", str(p / f"v{i}/%05d.jpg")])
     cot = ""
     if spec.get("cotacao"): import cotacao; cot = cotacao.texto()[0]
     json.dump(dict(fps=FPS, dur=D, cenas=spec["cenas"], legendas=leg, env=env, rotulo=spec.get("rotulo", "NOTÍCIA DE IA"), cotacao=cot), open(p / "job.json", "w"), ensure_ascii=False)

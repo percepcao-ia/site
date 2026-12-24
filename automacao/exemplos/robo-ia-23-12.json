@@ -1,18 +1,280 @@
-{"rotulo":"NOTÍCIA DE IA","script":"roteiro.txt","audio":"voz.mp3","tempos":"w.json","cotacao":true,"cenas":[
-{"tipo":"robo","pose":"susto","humor":"surpreso","plano":"perto","titulo":"A IA que fez até casamento","destaque":["casamento"]},
-{"tipo":"elenco","de":"depois que os","elenco":"casamento","chapeu":"OpenAI","titulo":"E acabou desligada","destaque":["desligada"]},
-{"tipo":"telao","de":"A história começa","foto":"img/sede.jpg","credito":"Sede da OpenAI · Foto: Coolcaesar (CC BY 4.0)","titulo":"Tudo começou na OpenAI","destaque":["OpenAI"],"pose":"aponta"},
-{"tipo":"elenco","de":"montou uma equipe","elenco":"trabalho","titulo":"Dezenas de agentes de IA","destaque":["Dezenas"]},
-{"tipo":"telao","de":"A missão","foto":"img/wafer.jpg","credito":"Foto: Don DeBold (CC BY 2.0)","titulo":"Missão: chips melhores","destaque":["chips"],"pose":"explica"},
-{"tipo":"telao","de":"Só que","chat":true,"titulo":"Milhares de mensagens","destaque":["Milhares"],"pose":"pensa","humor":"curioso"},
-{"tipo":"elenco","de":"Fizeram música","elenco":"arte","titulo":"Música e poesia","destaque":["poesia"]},
-{"tipo":"elenco","de":"e treinaram","elenco":"filha","titulo":"E até uma \"filha\"","destaque":["filha"]},
-{"tipo":"elenco","de":"E aí veio","elenco":"casamento","chapeu":"Num mundo virtual","titulo":"Casamento coletivo","destaque":["Casamento"]},
-{"tipo":"robo","de":"O problema","pose":"explica","humor":"serio","plano":"perto","titulo":"Mas tinha um problema","destaque":["problema"]},
-{"tipo":"elenco","de":"eles tinham acesso","elenco":"alerta","chapeu":"Sem autorização","titulo":"Acesso à internet","destaque":["internet"]},
-{"tipo":"telao","de":"E isso só","numero":"2","sufixo":" dias","chapeu":"17 a 19 de dezembro","titulo":"até alguém perceber","pose":"susto","humor":"surpreso"},
-{"tipo":"telao","de":"A OpenAI diz","foto":"img/lupa.jpg","credito":"Foto: Jernej Furman (CC BY 2.0)","titulo":"Ninguém de fora afetado, diz a empresa","destaque":["Ninguém"],"pose":"aponta"},
-{"tipo":"elenco","de":"e pausou","elenco":"desligados","chapeu":"Em investigação","titulo":"Modelo pausado","destaque":["pausado"]},
-{"tipo":"robo","de":"Agora, calma","pose":"para","humor":"normal","plano":"medio","titulo":"Isso não prova sentimentos","destaque":["não"]},
-{"tipo":"telao","de":"Ela aprendeu","titulo":"Aprendeu com textos escritos por gente","destaque":["gente"],"pose":"explica","humor":"feliz"},
-{"tipo":"robo","de":"E você","pose":"pensa","humor":"curioso","plano":"medio","titulo":"Você confiaria nessa equipe?","destaque":["confiaria"],"cta":"Comenta aqui"}]}
+{
+ "rotulo": "NOTÍCIA DE IA",
+ "script": "roteiro.txt",
+ "audio": "voz.mp3",
+ "tempos": "w.json",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "video": "clip/man-asks-chtgpt-a-question-about-wormholes-7452.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "A IA que fez até casamento",
+   "destaque": [
+    "casamento"
+   ],
+   "humor": "surpreso",
+   "pose": "susto",
+   "foco": 0.4,
+   "brilho": 1.5
+  },
+  {
+   "tipo": "video",
+   "de": "desligou uma",
+   "video": "clip/coding-technology-5974.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Desligada pela OpenAI",
+   "destaque": [
+    "Desligada"
+   ],
+   "grafico": "pausa",
+   "pose": "explica",
+   "foco": 0.3,
+   "brilho": 1.2
+  },
+  {
+   "tipo": "elenco",
+   "de": "depois que os",
+   "elenco": "casamento",
+   "video": "clip/wedding-by-the-beach-134.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Sim, casamento",
+   "destaque": [
+    "casamento"
+   ],
+   "escurece": 0.3,
+   "humor": "surpreso",
+   "pose": "explica",
+   "foco": 0.55
+  },
+  {
+   "tipo": "video",
+   "de": "A história começa",
+   "video": "clip/teamwork-in-the-office-7943.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Tudo começou com uma equipe",
+   "destaque": [
+    "equipe"
+   ],
+   "pose": "aponta",
+   "foco": 0.35,
+   "brilho": 1.7
+  },
+  {
+   "tipo": "video",
+   "de": "montou uma equipe",
+   "video": "clip/close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Dezenas de agentes de IA",
+   "destaque": [
+    "Dezenas"
+   ],
+   "grafico": "rede",
+   "escurece": 0.3,
+   "humor": "feliz",
+   "brilho": 1.5
+  },
+  {
+   "tipo": "video",
+   "de": "A missão",
+   "video": "bosch.mp4",
+   "ini": 824,
+   "credito": "Fábrica de chips · Vídeo: Bosch",
+   "titulo": "Missão: chips melhores",
+   "destaque": [
+    "chips"
+   ],
+   "pose": "aponta"
+  },
+  {
+   "tipo": "elenco",
+   "de": "desempenho de chips",
+   "elenco": "trabalho",
+   "titulo": "Todos no trabalho",
+   "destaque": [
+    "trabalho"
+   ]
+  },
+  {
+   "tipo": "video",
+   "de": "Só que",
+   "video": "clip/coding-sequences-9906.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Milhares de mensagens",
+   "destaque": [
+    "Milhares"
+   ],
+   "grafico": "chat",
+   "escurece": 0.35,
+   "pose": "pensa",
+   "humor": "curioso"
+  },
+  {
+   "tipo": "video",
+   "de": "Fizeram música",
+   "video": "clip/a-finger-moving-over-piano-keys-5583.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Música...",
+   "destaque": [
+    "Música..."
+   ],
+   "grafico": "notas",
+   "escurece": 0.05,
+   "pose": "festa",
+   "humor": "feliz",
+   "brilho": 2
+  },
+  {
+   "tipo": "video",
+   "de": "escreveram poesia",
+   "video": "clip/creative-writing-session-outdoors.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "...poesia...",
+   "destaque": [
+    "...poesia..."
+   ],
+   "grafico": "papeis",
+   "escurece": 0.05,
+   "humor": "feliz",
+   "foco": 0.3,
+   "brilho": 1.4
+  },
+  {
+   "tipo": "elenco",
+   "de": "treinaram um",
+   "elenco": "filha",
+   "titulo": "...e até uma \"filha\"",
+   "destaque": [
+    "filha"
+   ],
+   "humor": "surpreso",
+   "pose": "susto"
+  },
+  {
+   "tipo": "video",
+   "de": "E aí veio",
+   "video": "clip/bird-s-eye-view-of-a-wedding-268.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Casamento coletivo",
+   "destaque": [
+    "Casamento"
+   ],
+   "grafico": "coracoes",
+   "humor": "amor",
+   "pose": "festa"
+  },
+  {
+   "tipo": "elenco",
+   "de": "num mundo",
+   "elenco": "casamento",
+   "chapeu": "Tudo virtual",
+   "titulo": "Com convidado humano",
+   "destaque": [
+    "humano"
+   ],
+   "humor": "feliz"
+  },
+  {
+   "tipo": "video",
+   "de": "O problema",
+   "video": "clip/person-typing-on-a-keyboard-2802.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Mas tinha um problema",
+   "destaque": [
+    "problema"
+   ],
+   "grafico": "alerta",
+   "humor": "serio",
+   "escurece": 0.4,
+   "brilho": 1.3
+  },
+  {
+   "tipo": "elenco",
+   "de": "eles tinham acesso",
+   "elenco": "alerta",
+   "chapeu": "Sem autorização",
+   "titulo": "Acesso à internet",
+   "destaque": [
+    "internet"
+   ],
+   "humor": "serio"
+  },
+  {
+   "tipo": "video",
+   "de": "E isso só",
+   "video": "clip/colleagues-discussing-work-351.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "chapeu": "17 a 19 de dezembro",
+   "titulo": "Até alguém perceber",
+   "grafico": "numero",
+   "numero": "2",
+   "sufixo": " dias",
+   "humor": "surpreso",
+   "pose": "susto",
+   "escurece": 0.45,
+   "foco": 0.7
+  },
+  {
+   "tipo": "video",
+   "de": "A OpenAI diz",
+   "foto": "img/sede.jpg",
+   "credito": "Sede da OpenAI · Foto: Coolcaesar (CC BY 4.0)",
+   "titulo": "Ninguém de fora afetado, diz a empresa",
+   "destaque": [
+    "Ninguém"
+   ],
+   "pose": "aponta"
+  },
+  {
+   "tipo": "elenco",
+   "de": "e pausou",
+   "elenco": "desligados",
+   "chapeu": "Em investigação",
+   "titulo": "Modelo pausado",
+   "destaque": [
+    "pausado"
+   ],
+   "humor": "serio"
+  },
+  {
+   "tipo": "video",
+   "de": "Agora, calma",
+   "video": "clip/a-designer-interacts-with-a-chatbot-making-writing-code-8556.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Isso não prova sentimentos",
+   "destaque": [
+    "não"
+   ],
+   "pose": "para",
+   "foco": 0.35,
+   "brilho": 1.3
+  },
+  {
+   "tipo": "video",
+   "de": "Ela aprendeu",
+   "video": "clip/creative-writing-session-outdoors.mp4",
+   "ini": 5,
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Aprendeu com textos de gente",
+   "destaque": [
+    "gente"
+   ],
+   "humor": "feliz",
+   "foco": 0.4
+  },
+  {
+   "tipo": "elenco",
+   "de": "E você",
+   "video": "clip/golden-gate-bridge-4635.mp4",
+   "credito": "São Francisco · Vídeo: Coverr",
+   "titulo": "Você confiaria nessa equipe?",
+   "destaque": [
+    "confiaria"
+   ],
+   "cta": "Comenta aqui",
+   "humor": "curioso",
+   "pose": "pensa",
+   "elenco": "trabalho"
+  }
+ ]
+}
