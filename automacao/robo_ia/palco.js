@@ -105,7 +105,7 @@ const posar = (q, p) => q.br.forEach((b, i) => { const [a, f, ca, cf] = p.slice(
 
 const coracao = (x, cx, cy, r) => { x.beginPath(); x.moveTo(cx, cy + r * .95); x.bezierCurveTo(cx - r * 1.6, cy - r * .1, cx - r * .85, cy - r * 1.2, cx, cy - r * .42); x.bezierCurveTo(cx + r * .85, cy - r * 1.2, cx + r * 1.6, cy - r * .1, cx, cy + r * .95); x.fill(); };
 function rosto(q, h, t, fala, seed = 0) {
-  const pisca = ((t + seed * 1.37) % 3.1) < .13 && !["feliz", "amor", "apagado"].includes(h), a = Math.round(cl(fala) * 9) / 9;
+  const pisca = ((t + 1 + seed * 1.37) % 3.1) < .13 && !["feliz", "amor", "apagado"].includes(h), a = Math.round(cl(fala) * 9) / 9;
   const chave = [h, pisca, a, h === "amor" ? Math.round(t * 12) % 12 : 0].join(); if (chave === q.ultimo) return; q.ultimo = chave;
   const x = q.f.x; x.clearRect(0, 0, FW, FH); q.f.t.needsUpdate = true;
   x.fillStyle = x.strokeStyle = h === "amor" ? "#FF7A9C" : q.luzFace; x.lineCap = "round"; x.shadowColor = x.fillStyle; x.shadowBlur = 26;
