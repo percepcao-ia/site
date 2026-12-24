@@ -1,0 +1,146 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "automacao/edicoes/2026-12-24/roteiro-1-abono.txt",
+ "audio": "automacao/edicoes/2026-12-24/redes/videos/voz-1.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "chapeu": "Abono salarial",
+   "titulo": "Esse dinheiro pode ser seu",
+   "destaque": [
+    "seu"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/2d-dinheiro.jpg",
+     "credito": "Foto: Marcello Casal Jr/Agência Brasil"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "Quase 240",
+   "valor": "240",
+   "prefixo": "Quase ",
+   "sufixo": " mil",
+   "legenda": "pagamentos de 2026 sem saque",
+   "fundo": "automacao/edicoes/2026-12-24/ref/2e-ruas.jpg",
+   "credito": "Foto: Tânia Rêgo/Agência Brasil"
+  },
+  {
+   "tipo": "numero",
+   "de": "Somando tudo",
+   "valor": "263",
+   "prefixo": "R$ ",
+   "sufixo": " mi",
+   "legenda": "parados, à espera dos donos",
+   "fundo": "automacao/edicoes/2026-12-24/ref/2f-nota.jpg",
+   "credito": "Foto: Marcello Casal Jr/Agência Brasil"
+  },
+  {
+   "tipo": "frase",
+   "de": "E o prazo",
+   "texto": "Prazo: quarta, 30 de dezembro",
+   "destaque": [
+    "30",
+    "dezembro"
+   ],
+   "fundo": "automacao/edicoes/2026-12-24/ref/2b-caixa.jpg",
+   "credito": "Foto: Divulgação/Caixa"
+  },
+  {
+   "tipo": "lista",
+   "de": "Quem tem direito",
+   "titulo": "Quem tem direito",
+   "itens": [
+    "30 dias ou mais em 2024",
+    "Média de até R$ 2.766 por mês",
+    "PIS/Pasep há 5 anos ou mais"
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "de": "O valor vai",
+   "titulo": "Valor do abono",
+   "itens": [
+    {
+     "rotulo": "Mínimo",
+     "valor": 136,
+     "texto": "R$ 136"
+    },
+    {
+     "rotulo": "Máximo",
+     "valor": 1621,
+     "texto": "R$ 1.621"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Como conferir",
+   "titulo": "No app Carteira de Trabalho Digital",
+   "destaque": [
+    "Carteira",
+    "Trabalho",
+    "Digital"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/2a-carteira.jpg",
+     "credito": "Foto: Bruno Peres/Agência Brasil"
+    }
+   ],
+   "de": "Para conferir"
+  },
+  {
+   "tipo": "lista",
+   "de": "toque em",
+   "titulo": "No aplicativo",
+   "itens": [
+    "Toque em Benefícios",
+    "Escolha Abono Salarial"
+   ],
+   "fundo": "automacao/edicoes/2026-12-24/ref/2a-carteira.jpg",
+   "credito": "Foto: Bruno Peres/Agência Brasil"
+  },
+  {
+   "tipo": "foto",
+   "chapeu": "Onde sacar",
+   "titulo": "PIS na Caixa, Pasep no Banco do Brasil",
+   "destaque": [
+    "Caixa,",
+    "Banco",
+    "Brasil"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-24/ref/2b-caixa.jpg",
+     "credito": "Foto: Divulgação/Caixa"
+    }
+   ],
+   "de": "O PIS sai"
+  },
+  {
+   "tipo": "frase",
+   "de": "Perdeu a data",
+   "texto": "Dá para pedir em até 5 anos",
+   "destaque": [
+    "5",
+    "anos"
+   ],
+   "fundo": "automacao/edicoes/2026-12-24/ref/2c-dinheiro.jpg",
+   "credito": "Foto: José Cruz/Agência Brasil"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Manda para",
+   "texto": "Já conferiu o seu?",
+   "destaque": [
+    "seu?"
+   ],
+   "cta": "Manda pra quem trabalhou em 2024"
+  }
+ ]
+}
