@@ -1,0 +1,152 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2026-12-25/roteiro-1-webb.txt",
+ "audio": "automacao/edicoes/2026-12-25/redes/videos/voz-1.mp3",
+ "trilha": "automacao/edicoes/2026-12-19/trilha/misterio-a.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "de": "",
+   "chapeu": "25 de dezembro",
+   "titulo": "Um presente de US$ 10 bilhões",
+   "destaque": [
+    "US$",
+    "10",
+    "bilhões"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/1b-subida.jpg",
+     "credito": "Lançamento do James Webb · Foto: NASA/Chris Gunn"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "Há exatos",
+   "chapeu": "Há 5 anos",
+   "titulo": "Manhã de Natal na Guiana Francesa",
+   "destaque": [
+    "Natal"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/1a-foguete.jpg",
+     "credito": "Guiana Francesa, 25/12/2021 · Foto: NASA/Bill Ingalls"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "Ele levava",
+   "chapeu": "James Webb",
+   "titulo": "O maior telescópio já lançado ao espaço",
+   "destaque": [
+    "maior"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/1c-lago.jpg",
+     "credito": "Foto: NASA/Chris Gunn"
+    }
+   ]
+  },
+  {
+   "tipo": "video",
+   "de": "Só que",
+   "arquivo": "automacao/edicoes/2026-12-25/ref/1g-desdobra.mp4",
+   "credito": "Animação: NASA",
+   "chapeu": "Origami espacial",
+   "titulo": "Viajou dobrado e abriu no caminho"
+  },
+  {
+   "tipo": "espelho",
+   "de": "O espelho",
+   "titulo": "18 peças cobertas de ouro",
+   "destaque": [
+    "ouro"
+   ]
+  },
+  {
+   "tipo": "quadra",
+   "de": "E o guarda-sol",
+   "titulo": "Do tamanho de uma quadra de tênis",
+   "destaque": [
+    "quadra",
+    "tênis"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "Hoje o Webb",
+   "valor": "1,5",
+   "sufixo": " milhão",
+   "legenda": "de quilômetros da Terra",
+   "fundo": "automacao/edicoes/2026-12-25/ref/1d-carina.jpg",
+   "credito": "Imagem: NASA, ESA, CSA, STScI"
+  },
+  {
+   "tipo": "foto",
+   "de": "E olhar",
+   "chapeu": "Máquina do tempo",
+   "titulo": "Olhar longe é olhar para o passado",
+   "destaque": [
+    "passado"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/1d-carina.jpg",
+     "credito": "Nebulosa Carina vista pelo Webb · Imagem: NASA, ESA, CSA, STScI"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "Em janeiro",
+   "chapeu": "MoM-z14",
+   "titulo": "A galáxia mais distante que ele já encontrou",
+   "destaque": [
+    "mais",
+    "distante"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/1e-mom.jpg",
+     "credito": "Galáxia MoM-z14 · Imagem: NASA, ESA, CSA, STScI"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "A luz",
+   "valor": "280",
+   "sufixo": " milhões",
+   "legenda": "de anos: a idade do universo quando a luz saiu",
+   "fundo": "automacao/edicoes/2026-12-25/ref/1f-campo.jpg",
+   "credito": "Imagem: NASA, ESA, CSA, STScI"
+  },
+  {
+   "tipo": "frase",
+   "de": "É como",
+   "texto": "Uma foto do universo bebê",
+   "destaque": [
+    "universo",
+    "bebê"
+   ],
+   "fundo": "automacao/edicoes/2026-12-25/ref/1f-campo.jpg",
+   "credito": "Imagem: NASA, ESA, CSA, STScI"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "E você",
+   "texto": "Para onde você apontaria?",
+   "destaque": [
+    "Para",
+    "onde"
+   ],
+   "cta": "Manda pra quem ama olhar o céu",
+   "fundo": "automacao/edicoes/2026-12-25/ref/1d-carina.jpg"
+  }
+ ]
+}
