@@ -1,0 +1,256 @@
+{
+ "rotulo": "NOTÍCIA DE IA",
+ "script": "roteiro.txt",
+ "audio": "voz.mp3",
+ "tempos": "w.json",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "foto": "img/altman.jpg",
+   "credito": "Em 2019 · Foto: TechCrunch (CC BY 2.0)",
+   "titulo": "Ele quer um limite para a IA",
+   "destaque": [
+    "limite"
+   ],
+   "humor": "curioso",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "elenco",
+   "elenco": "teto",
+   "de": "quer um limite",
+   "titulo": "Limite para as máquinas",
+   "destaque": [
+    "Limite"
+   ],
+   "humor": "surpreso",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "de": "Sam Altman",
+   "foto": "img/sede.jpg",
+   "credito": "Sede da OpenAI · Foto: Coolcaesar (CC BY 4.0)",
+   "titulo": "Sam Altman, da OpenAI",
+   "destaque": [
+    "Altman"
+   ],
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/timelapse-using-social-media-1556.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "escreveu ontem",
+   "chapeu": "23 de dezembro",
+   "titulo": "Ele escreveu na rede X",
+   "destaque": [
+    "X"
+   ],
+   "pose": "explica",
+   "brilho": 1.6
+  },
+  {
+   "tipo": "video",
+   "video": "clip/coding-sequences-9906.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "já é mais",
+   "titulo": "Mais esperta em alguns pontos",
+   "destaque": [
+    "alguns"
+   ],
+   "grafico": "rede",
+   "escurece": 0.3,
+   "humor": "surpreso",
+   "pose": "susto",
+   "brilho": 1.3
+  },
+  {
+   "tipo": "video",
+   "video": "clip/american-flag-in-a-town-1959.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "que isso exige",
+   "titulo": "Recado ao governo dos EUA",
+   "destaque": [
+    "governo"
+   ],
+   "pose": "aponta",
+   "foco": 0.65,
+   "humor": "serio"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/conference-meeting-9389.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "A ideia dele",
+   "titulo": "Uma agência para a IA",
+   "destaque": [
+    "agência"
+   ],
+   "pose": "explica",
+   "foco": 0.5
+  },
+  {
+   "tipo": "video",
+   "video": "clip/coding-technology-5974.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "as poucas empresas",
+   "titulo": "Só para os sistemas mais avançados",
+   "destaque": [
+    "avançados"
+   ],
+   "pose": "para",
+   "foco": 0.25,
+   "brilho": 1.3
+  },
+  {
+   "tipo": "elenco",
+   "elenco": "inspecao",
+   "de": "Ela poderia",
+   "titulo": "Vistoria nos laboratórios",
+   "destaque": [
+    "Vistoria"
+   ],
+   "humor": "curioso",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-guy-crosses-a-road-in-a-city-1246.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "definir limites",
+   "titulo": "Com limites",
+   "destaque": [
+    "limites"
+   ],
+   "humor": "feliz",
+   "pose": "explica",
+   "foco": 0.45
+  },
+  {
+   "tipo": "video",
+   "video": "clip/handwriting-a-note-8044.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "Para passar",
+   "titulo": "Para avançar, só com provas",
+   "destaque": [
+    "provas"
+   ],
+   "grafico": "papeis",
+   "escurece": 0.15,
+   "pose": "para",
+   "foco": 0.6
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-designer-interacts-with-a-chatbot-making-writing-code-8556.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "provar que",
+   "titulo": "Provar que é seguro",
+   "destaque": [
+    "seguro"
+   ],
+   "humor": "serio",
+   "pose": "explica",
+   "foco": 0.35,
+   "brilho": 1.4
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-man-watches-an-animated-video-1415.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "E tem mais",
+   "titulo": "E tem mais...",
+   "destaque": [
+    "mais..."
+   ],
+   "humor": "curioso",
+   "pose": "pensa",
+   "foco": 0.45,
+   "brilho": 1.4
+  },
+  {
+   "tipo": "video",
+   "video": "clip/crowded-subway-in-new-york-8207.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "haveria um teto",
+   "chapeu": "No futuro",
+   "titulo": "Um teto para a IA",
+   "destaque": [
+    "teto"
+   ],
+   "grafico": "barra",
+   "escurece": 0.45,
+   "humor": "surpreso",
+   "pose": "susto",
+   "brilho": 1.3
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-motorcyclist-bringing-his-vehicle-to-a-halt-846.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "Altman diz",
+   "titulo": "Já desacelerou, diz a OpenAI",
+   "destaque": [
+    "desacelerou"
+   ],
+   "pose": "explica",
+   "brilho": 1.6,
+   "vel": 0.7,
+   "foco": 0.4
+  },
+  {
+   "tipo": "video",
+   "video": "clip/conference-seats-2895.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "de": "Mas calma",
+   "titulo": "Nada foi aprovado",
+   "destaque": [
+    "Nada"
+   ],
+   "grafico": "selo",
+   "selo": "PROPOSTA",
+   "escurece": 0.3,
+   "pose": "para",
+   "brilho": 1.3
+  },
+  {
+   "tipo": "video",
+   "de": "Quem pode",
+   "foto": "img/capitol.jpg",
+   "credito": "Foto: Architect of the Capitol (domínio público)",
+   "titulo": "Quem decide é o Congresso",
+   "destaque": [
+    "Congresso"
+   ],
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "de": "a Casa Branca",
+   "foto": "img/casabranca.jpg",
+   "credito": "Casa Branca · Foto: Cezary p (CC BY-SA 3.0)",
+   "titulo": "Casa Branca prefere leis atuais",
+   "destaque": [
+    "leis"
+   ],
+   "pose": "explica",
+   "humor": "serio"
+  },
+  {
+   "tipo": "elenco",
+   "elenco": "teto",
+   "de": "E você",
+   "video": "clip/golden-gate-bridge-4635.mp4",
+   "credito": "São Francisco · Vídeo: Coverr",
+   "titulo": "Você colocaria um limite?",
+   "destaque": [
+    "limite"
+   ],
+   "humor": "curioso",
+   "pose": "pensa",
+   "escurece": 0.2
+  }
+ ]
+}
