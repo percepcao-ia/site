@@ -1,0 +1,152 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2026-12-25/roteiro-2-rena.txt",
+ "audio": "automacao/edicoes/2026-12-25/redes/videos/voz-2.mp3",
+ "trilha": "automacao/edicoes/2026-12-19/trilha/misterio-b.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "olho",
+   "titulo": "Que bicho muda a cor dos olhos?",
+   "destaque": [
+    "cor",
+    "olhos?"
+   ],
+   "ate_cor": 1,
+   "muda": 1.0,
+   "dur": 1.4
+  },
+  {
+   "tipo": "foto",
+   "de": "A rena",
+   "chapeu": "É a rena",
+   "titulo": "Aquela mesma, do trenó",
+   "destaque": [
+    "trenó"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/2a-inverno.jpg",
+     "credito": "Rena na Finlândia · Foto: Manfred Werner (CC BY-SA 3.0)"
+    }
+   ]
+  },
+  {
+   "tipo": "olho",
+   "de": "No verão",
+   "titulo": "O fundo do olho brilha dourado",
+   "destaque": [
+    "dourado"
+   ],
+   "selo": "Verão"
+  },
+  {
+   "tipo": "olho",
+   "de": "No inverno",
+   "titulo": "Fica azul bem escuro",
+   "destaque": [
+    "azul"
+   ],
+   "selo": "Inverno",
+   "ate_cor": 1,
+   "muda": 0.2
+  },
+  {
+   "tipo": "artico",
+   "de": "E tem um motivo",
+   "titulo": "Um inverno quase todo escuro",
+   "destaque": [
+    "escuro"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "Pesquisadores",
+   "chapeu": "A descoberta",
+   "titulo": "Um espelho no fundo do olho",
+   "destaque": [
+    "espelho"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/2b-lapland.jpg",
+     "credito": "Rena na Suécia · Foto: Johannes Jansson/norden.org (CC BY 2.5 DK)"
+    }
+   ]
+  },
+  {
+   "tipo": "olho",
+   "de": "No escuro",
+   "titulo": "A pressão sobe e o espelho muda de cor",
+   "destaque": [
+    "pressão",
+    "cor"
+   ],
+   "ate_cor": 1,
+   "muda": 4.0,
+   "dur": 2.2
+  },
+  {
+   "tipo": "olho",
+   "de": "O azul espalha",
+   "titulo": "Mais luz espalhada, visão melhor no escuro",
+   "destaque": [
+    "luz"
+   ],
+   "de_cor": 1,
+   "ate_cor": 1,
+   "raios": true
+  },
+  {
+   "tipo": "foto",
+   "de": "O preço",
+   "chapeu": "O preço",
+   "titulo": "Menos nitidez, mais chance de notar o perigo",
+   "destaque": [
+    "nitidez,",
+    "perigo"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/2c-olho.jpg",
+     "credito": "Foto: Keven Law (CC BY-SA 2.0)"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "E tem mais",
+   "chapeu": "Chifres",
+   "titulo": "No Natal, muitos machos já perderam os seus",
+   "destaque": [
+    "machos"
+   ],
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-25/ref/2e-alasca.jpg",
+     "credito": "Rena no Alasca · Foto: Jon Nickles/USFWS (domínio público)"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "Quem costuma",
+   "texto": "As fêmeas costumam manter",
+   "destaque": [
+    "fêmeas"
+   ],
+   "fundo": "automacao/edicoes/2026-12-25/ref/2a-inverno.jpg",
+   "credito": "Foto: Manfred Werner (CC BY-SA 3.0)"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Então quem",
+   "texto": "Quem puxa o trenó?",
+   "destaque": [
+    "trenó?"
+   ],
+   "cta": "Manda pra quem ama bichos",
+   "fundo": "automacao/edicoes/2026-12-25/ref/2d-verao.jpg"
+  }
+ ]
+}

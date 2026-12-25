@@ -1,0 +1,9 @@
+# YouTube Shorts (sobem privados depois do ok, e o Lipe libera no Studio; a descrição começa com "🔔 Inscreva-se: https://youtube.com/@PercepcaoI.A?sub_confirmation=1")
+
+## 1-webb.mp4
+Título: O presente de Natal de 10 bilhões de dólares
+Descrição: legenda-1-webb.txt
+
+## 2-rena.mp4
+Título: Por que o olho da rena fica azul?
+Descrição: legenda-2-rena.txt
