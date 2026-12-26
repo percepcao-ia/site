@@ -1,0 +1,23 @@
+{"rotulo": "ENTRETENIMENTO", "script": "roteiro.txt", "audio": "voz.mp3",
+ "trilha": "/home/user/percepcao/automacao/trilha/trilha.mp3", "cotacao": false,
+ "cenas": [
+  {"tipo": "fotoabre", "fotos": [{"arquivo": "img/banda2024.png", "credito": "Roupa Nova em Matinhos (PR), 2024 · Foto: Gabriel Rosa/AEN (CC0)"},
+                                 {"arquivo": "img/banda2026.png", "credito": "Roupa Nova em Matinhos (PR), 2026 · Foto: Geraldo Bubniak/AEN (CC0)"}],
+   "chapeu": "Fim de uma era", "titulo": "O Roupa Nova vai parar", "destaque": ["parar"]},
+  {"tipo": "frase", "de": "o tempo impõe", "texto": "\u201cO tempo impõe seu ritmo, e chegou a hora de descansar\u201d", "destaque": ["descansar\u201d"],
+   "fundo": "img/banda2026.png", "credito": "Roupa Nova em Matinhos (PR), 2026 · Foto: Geraldo Bubniak/AEN (CC0)"},
+  {"tipo": "numero", "de": "o grupo começou", "valor": "50", "prefixo": "QUASE ", "legenda": "anos de estrada, desde 1980, no Rio de Janeiro",
+   "fundo": "img/banda2024.png", "credito": "Roupa Nova em Matinhos (PR), 2024 · Foto: Gabriel Rosa/AEN (CC0)"},
+  {"tipo": "lista", "de": "e se você", "titulo": "Trilha de novela", "itens": ["Whisky a Go-Go", "Coração Pirata", "Felicidade", "A Viagem"],
+   "fundo": "img/banda2024.png", "credito": "Roupa Nova em Matinhos (PR), 2024 · Foto: Gabriel Rosa/AEN (CC0)"},
+  {"tipo": "foto", "de": "hoje a banda", "fotos": [{"arquivo": "img/nestares.png", "credito": "Fábio Nestares · Foto: Geraldo Bubniak/AEN (CC0)"}],
+   "chapeu": "Hoje", "titulo": "Seis integrantes, com Fábio Nestares no vocal", "destaque": ["Fábio", "Nestares"]},
+  {"tipo": "frase", "de": "segundo a assessoria", "texto": "SEM SHOW DE DESPEDIDA", "destaque": ["SEM"],
+   "fundo": "img/nestares.png", "credito": "Fábio Nestares · Foto: Geraldo Bubniak/AEN (CC0)"},
+  {"tipo": "foto", "de": "na carta eles", "fotos": [{"arquivo": "img/banda2026.png", "credito": "Roupa Nova em Matinhos (PR), 2026 · Foto: Geraldo Bubniak/AEN (CC0)"}],
+   "chapeu": "Na carta", "titulo": "Decidiram juntos, depois de muitas conversas", "destaque": ["juntos"]},
+  {"tipo": "frase", "de": "e terminam assim", "texto": "\u201cAs músicas continuam. O legado fica\u201d", "destaque": ["legado"],
+   "fundo": "img/banda2024.png", "credito": "Roupa Nova em Matinhos (PR), 2024 · Foto: Gabriel Rosa/AEN (CC0)"},
+  {"tipo": "pergunta", "de": "qual música", "texto": "Qual música do Roupa Nova marcou a sua vida?", "destaque": ["MARCOU"],
+   "cta": "MANDA PRA QUEM CANTA JUNTO ATÉ HOJE", "fundo": "img/banda2026.png", "credito": "Roupa Nova em Matinhos (PR), 2026 · Foto: Geraldo Bubniak/AEN (CC0)"}
+ ]}
