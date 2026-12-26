@@ -1,0 +1,120 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2026-12-26/roteiro-1-calor.txt",
+ "audio": "automacao/edicoes/2026-12-26/redes/videos/voz-1.mp3",
+ "trilha": "/mnt/project-files/edicoes/2026-12-19/musica/misterio-a.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "termo",
+   "abre": 1,
+   "sobe": 2.4,
+   "chapeu": "Sensação térmica",
+   "titulo": "Marca 32. Por que parece 40?",
+   "destaque": [
+    "32.",
+    "40?"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "você não está",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/rio.jpg",
+     "credito": "Rio de Janeiro, 24/12 · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "Tem nome",
+   "titulo": "Sensação térmica",
+   "destaque": [
+    "térmica"
+   ]
+  },
+  {
+   "tipo": "suor",
+   "de": "e a resposta",
+   "chapeu": "A resposta",
+   "titulo": "O que refresca é o suor evaporar",
+   "destaque": [
+    "evaporar"
+   ]
+  },
+  {
+   "tipo": "suor",
+   "umido": 1,
+   "de": "só que quando",
+   "chapeu": "Ar úmido",
+   "titulo": "O suor quase não evapora",
+   "destaque": [
+    "não",
+    "evapora"
+   ]
+  },
+  {
+   "tipo": "duplo",
+   "de": "olha a diferença",
+   "t1": 3.9,
+   "t2": 5.1,
+   "t3": 8.3,
+   "chapeu": "Mesma temperatura",
+   "titulo": "A umidade muda tudo",
+   "destaque": [
+    "umidade"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "e essa conta",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/sp.jpg",
+     "credito": "São Paulo · Foto: Paulo Pinto/Agência Brasil"
+    }
+   ],
+   "chapeu": "Detalhe",
+   "titulo": "A conta é feita na sombra",
+   "destaque": [
+    "sombra"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "sob sol forte",
+   "valor": "8",
+   "prefixo": "até +",
+   "sufixo": "°",
+   "legenda": "sob sol forte",
+   "fundo": "automacao/edicoes/2026-12-26/ref/sp.jpg",
+   "credito": "Dado: Serviço de Meteorologia dos EUA · São Paulo · Foto: Paulo Pinto/Agência Brasil"
+  },
+  {
+   "tipo": "numero",
+   "de": "detalhe não existe",
+   "valor": "100",
+   "prefixo": "+ de ",
+   "legenda": "fórmulas já contadas. Cada app pode mostrar um número"
+  },
+  {
+   "tipo": "lista",
+   "de": "então beba água",
+   "titulo": "No calor",
+   "itens": [
+    "Beba água",
+    "Procure a sombra",
+    "Olhe também a umidade"
+   ],
+   "fundo": "automacao/edicoes/2026-12-26/ref/rio.jpg",
+   "credito": "Rio de Janeiro, 24/12 · Foto: Fernando Frazão/Agência Brasil"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "quanto está marcando",
+   "texto": "QUANTO ESTÁ MARCANDO AÍ?",
+   "destaque": [
+    "MARCANDO"
+   ],
+   "cta": "MANDA PRA QUEM VIVE RECLAMANDO DO CALOR"
+  }
+ ]
+}
