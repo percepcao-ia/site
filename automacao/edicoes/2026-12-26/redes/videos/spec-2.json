@@ -1,0 +1,167 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2026-12-26/roteiro-2-panda.txt",
+ "audio": "automacao/edicoes/2026-12-26/redes/videos/voz-2.mp3",
+ "trilha": "/mnt/project-files/edicoes/2026-12-19/musica/misterio-b.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "video",
+   "abre": 1,
+   "arquivo": "automacao/edicoes/2026-12-26/ref/panda-2026.mp4",
+   "vel": 0.8,
+   "ini": 1.0,
+   "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+   "chapeu": "Imagem real",
+   "titulo": "Cadê as manchas pretas deste panda?",
+   "destaque": [
+    "manchas",
+    "pretas"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "ele é um",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2022.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)"
+    },
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2021.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)"
+    }
+   ],
+   "chapeu": "China",
+   "titulo": "Um panda-gigante todo branco",
+   "destaque": [
+    "branco"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "uma câmera na",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2019.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2019"
+    }
+   ],
+   "chapeu": "Primeiro flagra",
+   "titulo": "Será que ele ia crescer?",
+   "destaque": [
+    "crescer?"
+   ]
+  },
+  {
+   "tipo": "mata",
+   "de": "é que as",
+   "t2": 3.2,
+   "chapeu": "Na floresta",
+   "titulo": "As manchas ajudam a se esconder",
+   "destaque": [
+    "esconder"
+   ],
+   "titulo2": "Sem elas, fica mais visível",
+   "destaque2": [
+    "visível"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "então os cientistas",
+   "valor": "135",
+   "legenda": "câmeras espalhadas pela mata",
+   "fundo": "automacao/edicoes/2026-12-26/ref/p2023.jpg",
+   "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)"
+  },
+  {
+   "tipo": "foto",
+   "de": "7 anos depois",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2019.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2019"
+    },
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2020.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2020"
+    },
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2022.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2022"
+    },
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2024.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2024"
+    },
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2026.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2026"
+    }
+   ],
+   "chapeu": "7 anos depois",
+   "titulo": "Ele cresceu!",
+   "destaque": [
+    "cresceu!"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "de": "os olhos são",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-26/ref/p2025.jpg",
+     "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+     "ano": "2025"
+    }
+   ],
+   "chapeu": "Pista de albinismo",
+   "titulo": "Olhos rosados. Falta o teste genético",
+   "destaque": [
+    "rosados."
+   ]
+  },
+  {
+   "tipo": "video",
+   "de": "e tem mais",
+   "arquivo": "automacao/edicoes/2026-12-26/ref/panda-mae.mp4",
+   "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+   "chapeu": "2024",
+   "titulo": "A mãe tem as manchas normais",
+   "destaque": [
+    "mãe"
+   ]
+  },
+  {
+   "tipo": "video",
+   "de": "apareceu um filhote",
+   "arquivo": "automacao/edicoes/2026-12-26/ref/panda-filhote.mp4",
+   "vel": 0.57,
+   "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)",
+   "chapeu": "O filhote",
+   "titulo": "Também branquinho, visto uma única vez",
+   "destaque": [
+    "branquinho,",
+    "única"
+   ]
+  },
+  {
+   "tipo": "pergunta",
+   "de": "será que os",
+   "texto": "SERÁ QUE SÃO PARENTES?",
+   "destaque": [
+    "PARENTES?"
+   ],
+   "cta": "MANDA PRA QUEM AMA PANDAS",
+   "fundo": "automacao/edicoes/2026-12-26/ref/p2025.jpg",
+   "credito": "Imagem: Dou et al., Ecology and Evolution, 2026 (CC BY 4.0)"
+  }
+ ]
+}
