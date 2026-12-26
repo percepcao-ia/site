@@ -3,7 +3,7 @@
 Manhã, os 5 assuntos do dia (vídeo de 10 s com a trilha A + JPG parado):
   python3 automacao/stories.py manha src/content/edicoes/AAAA-MM-DD.md saida_dir titulos.json
   titulos.json: {"1": "título curto da matéria 1", ...} (até ~55 letras; sem ele, usa o título do site)
-Vídeo das 12h e 17h, começo do vídeo + "Veja completo no perfil":
+Vídeos das 17h e 20h, começo do vídeo + "Veja completo no perfil":
   python3 automacao/stories.py video video.mp4 saida.mp4 --chapeu GAMES --titulo "..." --corte 21.4
   --corte: segundo em que uma frase termina, de preferência deixando a curiosidade no ar (15 a 25 s)
 

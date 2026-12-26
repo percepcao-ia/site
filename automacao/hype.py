@@ -1,10 +1,10 @@
-"""Radar de hype para os vídeos da tarde (12h) e da noite (17h): games, entretenimento e mistério.
+"""Radar de hype para os vídeos das 17h e das 20h: games, entretenimento e mistério.
 
 Junta sinais que a nuvem consegue ler sozinha e dá uma nota para cada candidato:
   1. Google Trends BR (RSS): termos que começaram a subir nas últimas horas, com volume aproximado de buscas.
   2. YouTube BR (API, token do canal): vídeos mais populares hoje em Games (20), Entretenimento (24),
      Filmes (1) e Música (10) + busca por mistério publicada nas últimas 48 h, medindo visualizações por hora.
-A rotina usa esta lista como ponto de partida e depois confere o potencial nas IAs (ver ROTINA.md, "Escolha do tema").
+A rotina usa esta lista como ponto de partida e depois confere o potencial nas IAs (ver ROTINA.md, "Tema").
 
 Uso: python3 automacao/hype.py [--horas 48] [--json saida.json]
 """
@@ -31,7 +31,8 @@ def tema(txt):
     t = txt.lower()
     return [k for k, rx in TEMAS.items() if re.search(rx, t)]
 
-def trends(horas):
+def trends(horas, todos=False):
+    """todos=True devolve também os termos fora de games/entretenimento/mistério (usado por temas.py)."""
     ns = {"ht": "https://trends.google.com/trending/rss"}
     root = ET.fromstring(get("https://trends.google.com/trending/rss?geo=BR"))
     agora = dt.datetime.now(dt.timezone.utc); out = []
@@ -42,7 +43,7 @@ def trends(horas):
         trafego = int(re.sub(r"\D", "", it.findtext("ht:approx_traffic", "0", ns)) or 0)
         manchetes = [n.findtext("ht:news_item_title", "", ns) for n in it.findall("ht:news_item", ns)]
         temas = tema(titulo + " " + " ".join(manchetes))
-        if temas:
+        if temas or todos:
             out.append({"fonte": "Google Trends", "termo": titulo, "temas": temas, "buscas": trafego,
                         "horas": round(idade, 1), "nota": trafego / max(idade, 0.5), "contexto": manchetes[:2]})
     return out
