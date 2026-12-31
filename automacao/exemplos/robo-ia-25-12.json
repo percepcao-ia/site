@@ -1,0 +1,287 @@
+{
+ "rotulo": "NOTÍCIA DE IA",
+ "script": "roteiro.txt",
+ "audio": "voz.mp3",
+ "tempos": "w.json",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "video",
+   "video": "clip/teenager-fed-up-with-studying-2543.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Primeiro emprego mais difícil?",
+   "destaque": [
+    "difícil?"
+   ],
+   "grafico": "porta",
+   "placa": "1º EMPREGO",
+   "escurece": 0.3,
+   "humor": "curioso",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/colleagues-discussing-work-at-the-office-914.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "FGV analisou dados do IBGE",
+   "destaque": [
+    "FGV"
+   ],
+   "de": "Um estudo",
+   "pose": "explica",
+   "brilho": 1.4,
+   "foco": 0.7
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-young-man-riding-the-bus-6814.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Jovens de 18 a 29 anos",
+   "destaque": [
+    "18",
+    "29"
+   ],
+   "de": "no Brasil jovens",
+   "chapeu": "No Brasil",
+   "pose": "aponta",
+   "foco": 0.8
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-designer-interacts-with-a-chatbot-making-writing-code-8556.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Mais expostos à IA",
+   "destaque": [
+    "IA"
+   ],
+   "de": "mais expostos",
+   "grafico": "rede",
+   "escurece": 0.3,
+   "brilho": 1.4,
+   "foco": 0.35,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-young-man-opens-his-laptop-in-a-cafe-1544.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Menos chance de emprego",
+   "destaque": [
+    "Menos"
+   ],
+   "de": "têm quase",
+   "chapeu": "Quase",
+   "grafico": "numero",
+   "numero": "5",
+   "sufixo": "%",
+   "escurece": 0.4,
+   "humor": "serio",
+   "pose": "para"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/people-walking-in-the-city-1104.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "E renda menor",
+   "destaque": [
+    "menor"
+   ],
+   "de": "E a renda",
+   "chapeu": "Quase",
+   "grafico": "numero",
+   "numero": "7",
+   "sufixo": "%",
+   "escurece": 0.4,
+   "humor": "serio",
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/colleagues-discussing-work-at-the-office-914.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Por que os jovens?",
+   "destaque": [
+    "jovens?"
+   ],
+   "de": "Por que justo",
+   "humor": "curioso",
+   "pose": "pensa",
+   "foco": 0.15,
+   "ini": 4,
+   "brilho": 1.4
+  },
+  {
+   "tipo": "elenco",
+   "elenco": "trabalho",
+   "de": "Porque a IA",
+   "titulo": "A IA faz as tarefas de início",
+   "destaque": [
+    "IA"
+   ],
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/student-doing-an-assignment-on-a-laptop-2309.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Organizar e pesquisar",
+   "destaque": [
+    "Organizar"
+   ],
+   "de": "organizar informações",
+   "grafico": "papeis",
+   "escurece": 0.15,
+   "pose": "explica",
+   "foco": 0.3
+  },
+  {
+   "tipo": "video",
+   "video": "clip/coding-sequences-9906.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Programar o básico",
+   "destaque": [
+    "básico"
+   ],
+   "de": "programar o",
+   "brilho": 1.4,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-young-man-presenting-results-in-a-meeting-9762.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Quem já tem experiência",
+   "destaque": [
+    "experiência"
+   ],
+   "de": "Já para quem",
+   "brilho": 1.3,
+   "foco": 0.85,
+   "humor": "feliz",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Impacto muito pequeno",
+   "destaque": [
+    "pequeno"
+   ],
+   "de": "o impacto foi",
+   "brilho": 1.3,
+   "foco": 0.8,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/golden-gate-bridge-4635.mp4",
+   "credito": "Califórnia · Vídeo: Coverr",
+   "de": "Nos Estados Unidos",
+   "titulo": "Stanford viu algo parecido",
+   "destaque": [
+    "Stanford"
+   ],
+   "chapeu": "Nos EUA",
+   "humor": "surpreso",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/man-asks-chtgpt-a-question-about-wormholes-7452.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Profissões mais expostas",
+   "destaque": [
+    "expostas"
+   ],
+   "de": "nas profissões",
+   "brilho": 1.3,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/timelapse-of-a-crowded-crosswalk-1120.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Emprego de quem tem 22 a 25 anos",
+   "destaque": [
+    "22",
+    "25"
+   ],
+   "de": "o emprego de",
+   "grafico": "falta",
+   "numero": "19",
+   "fonte": "EUA, junho de 2026 · Fonte: Stanford",
+   "escurece": 0.45,
+   "humor": "serio",
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/barber-cutting-hair-8748.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Comparado com outras áreas",
+   "destaque": [
+    "outras"
+   ],
+   "de": "na comparação",
+   "pose": "explica",
+   "brilho": 1.2,
+   "foco": 0.3
+  },
+  {
+   "tipo": "video",
+   "video": "clip/walking-around-the-office-4440.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Não é demissão em massa",
+   "destaque": [
+    "Não"
+   ],
+   "de": "Mas calma",
+   "pose": "para",
+   "brilho": 1.2
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-cheerful-young-woman-enters-the-office-5506.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Contratam menos iniciantes",
+   "destaque": [
+    "menos"
+   ],
+   "de": "As empresas é",
+   "brilho": 1.3,
+   "foco": 0.75,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/a-young-woman-asking-questions-and-making-notes-in-a-meeting-1297.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "A culpa é da IA?",
+   "destaque": [
+    "IA?"
+   ],
+   "de": "E os pesquisadores",
+   "grafico": "selo",
+   "selo": "FALTA PROVA",
+   "escurece": 0.3,
+   "brilho": 1.4,
+   "foco": 0.8,
+   "humor": "curioso",
+   "pose": "para"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/teenager-fed-up-with-studying-2543.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "E na sua área?",
+   "destaque": [
+    "sua"
+   ],
+   "de": "E você",
+   "ini": 6,
+   "humor": "curioso",
+   "pose": "pensa"
+  }
+ ]
+}

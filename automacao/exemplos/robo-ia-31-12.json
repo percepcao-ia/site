@@ -1,0 +1,279 @@
+{
+ "rotulo": "NOTÍCIA DE IA",
+ "script": "roteiro.txt",
+ "audio": "voz.mp3",
+ "tempos": "w.json",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "foto": "img/eris.jpg",
+   "credito": "Ilustração de Éris: NASA/JPL-Caltech",
+   "titulo": "Ainda tem mundo escondido?",
+   "destaque": [
+    "escondido"
+   ],
+   "humor": "curioso",
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "foto": "img/c_University_College,_University_of_Toronto.jpg",
+   "credito": "Foto: Nat (CC BY-SA 3.0)",
+   "titulo": "Universidade de Toronto",
+   "destaque": [
+    "Toronto"
+   ],
+   "de": "Um pesquisador",
+   "chapeu": "Canadá",
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/guy-looking-through-binoculars-7940.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Um forte candidato",
+   "destaque": [
+    "candidato"
+   ],
+   "de": "achou um forte",
+   "pose": "aponta",
+   "humor": "feliz"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/coding-sequences-9906.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Com a ajuda da IA",
+   "destaque": [
+    "IA"
+   ],
+   "de": "com a ajuda",
+   "grafico": "rede",
+   "brilho": 1.3,
+   "escurece": 0.2,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/muL.mp4",
+   "credito": "Animação: NASA",
+   "titulo": "Em busca do Planeta Nove",
+   "destaque": [
+    "Nove"
+   ],
+   "de": "Ele procurava",
+   "ini": 26,
+   "foco": 0.45,
+   "brilho": 1.3,
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/man-sitting-on-a-mountain-8730.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Ninguém nunca viu",
+   "destaque": [
+    "nunca"
+   ],
+   "de": "que ninguém",
+   "pose": "pensa",
+   "humor": "curioso",
+   "foco": 0.75
+  },
+  {
+   "tipo": "video",
+   "video": "clip/close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Pedido para a IA Claude",
+   "destaque": [
+    "Claude"
+   ],
+   "de": "E pediu",
+   "pose": "explica"
+  },
+  {
+   "tipo": "elenco",
+   "elenco": "trabalho",
+   "de": "vasculhar fotos",
+   "titulo": "Vasculhar fotos públicas",
+   "destaque": [
+    "públicas"
+   ],
+   "pose": "aponta"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/coding-developer-7198.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "de busca",
+   "destaque": [
+    "busca"
+   ],
+   "de": "Em menos",
+   "chapeu": "Menos de",
+   "grafico": "numero",
+   "numero": "5",
+   "sufixo": " horas",
+   "escurece": 0.4,
+   "brilho": 1.3,
+   "pose": "aponta",
+   "humor": "surpreso"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/tessL.mp4",
+   "credito": "Imagem ilustrativa do TESS · NASA",
+   "titulo": "Apareceu um pontinho",
+   "destaque": [
+    "pontinho"
+   ],
+   "de": "apareceu um",
+   "ini": 11.6,
+   "foco": 0,
+   "grafico": "mira",
+   "humor": "surpreso",
+   "pose": "susto"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/tessL.mp4",
+   "credito": "Animação: NASA/Goddard",
+   "titulo": "Telescópio TESS, da Nasa",
+   "destaque": [
+    "TESS"
+   ],
+   "de": "imagens da",
+   "chapeu": "Imagens de 2019",
+   "ini": 1.6,
+   "foco": 0.45,
+   "brilho": 1.2,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/tessL.mp4",
+   "credito": "Imagem ilustrativa do TESS · NASA",
+   "titulo": "Apagar o brilho das estrelas",
+   "destaque": [
+    "Apagar"
+   ],
+   "de": "O truque",
+   "chapeu": "O truque",
+   "ini": 11.6,
+   "foco": 0.1,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/tessL.mp4",
+   "credito": "Ilustração: Percepção I.A · Fundo: NASA",
+   "titulo": "Empilhar várias fotos",
+   "destaque": [
+    "Empilhar"
+   ],
+   "de": "empilhar várias",
+   "ini": 12.4,
+   "vel": 0.4,
+   "foco": 0,
+   "grafico": "empilha",
+   "escurece": 0.6,
+   "pose": "aponta"
+  },
+  {
+   "tipo": "elenco",
+   "elenco": "inspecao",
+   "de": "Mas a",
+   "titulo": "Não fez tudo sozinha",
+   "destaque": [
+    "Não"
+   ],
+   "pose": "para",
+   "humor": "serio"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/teamwork-in-the-office-7943.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Especialistas conferiram",
+   "destaque": [
+    "conferiram"
+   ],
+   "de": "Especialistas conferiram",
+   "pose": "explica",
+   "foco": 0.75,
+   "brilho": 1.2
+  },
+  {
+   "tipo": "video",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "MIT achou o mesmo objeto",
+   "destaque": [
+    "MIT"
+   ],
+   "de": "e uma equipe",
+   "chapeu": "EUA",
+   "pose": "aponta",
+   "video": "clip/colleagues-discussing-work-351.mp4",
+   "foco": 0.8,
+   "brilho": 1.2
+  },
+  {
+   "tipo": "video",
+   "foto": "img/eris2.jpg",
+   "credito": "Tamanho estimado · Fundo: NASA/ESA/STScI",
+   "titulo": "Cerca de um terço de Plutão",
+   "destaque": [
+    "terço"
+   ],
+   "de": "Ele teria",
+   "grafico": "tamanho",
+   "maior": "PLUTÃO",
+   "menor": "CANDIDATO",
+   "razao": 0.33,
+   "escurece": 0.45,
+   "pose": "explica"
+  },
+  {
+   "tipo": "video",
+   "foto": "img/eris2.jpg",
+   "credito": "Ilustração de Éris: NASA/ESA/STScI",
+   "titulo": "Planeta anão? Ainda não",
+   "destaque": [
+    "Ainda"
+   ],
+   "de": "Por enquanto",
+   "grafico": "selo",
+   "selo": "CANDIDATO",
+   "humor": "serio",
+   "pose": "para"
+  },
+  {
+   "tipo": "video",
+   "video": "clip/student-typing-on-a-laptop-1054.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr",
+   "titulo": "Falta a revisão do estudo",
+   "destaque": [
+    "revisão"
+   ],
+   "de": "e o estudo",
+   "pose": "explica",
+   "foco": 0.6,
+   "grafico": "papeis",
+   "escurece": 0.15
+  },
+  {
+   "tipo": "video",
+   "foto": "img/plutao.jpg",
+   "credito": "Plutão: NASA/JHUAPL/SwRI/LPI",
+   "titulo": "Que nome você daria?",
+   "destaque": [
+    "nome"
+   ],
+   "de": "Se fosse",
+   "cta": "COMENTA AQUI",
+   "humor": "curioso",
+   "pose": "pensa"
+  }
+ ]
+}
