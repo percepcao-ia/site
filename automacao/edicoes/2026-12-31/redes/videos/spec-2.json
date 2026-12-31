@@ -1,0 +1,165 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2026-12-31/roteiro-2-branco.txt",
+ "audio": "automacao/edicoes/2026-12-31/redes/videos/voz-2.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-u17.jpg",
+     "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "Réveillon",
+   "titulo": "Por que a gente usa branco?",
+   "destaque": [
+    "branco?"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-u09.jpg",
+     "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "A origem",
+   "titulo": "Um costume que nasceu da fé",
+   "destaque": [
+    "fé"
+   ],
+   "de": "Ele nasceu"
+  },
+  {
+   "tipo": "frase",
+   "de": "o branco é a",
+   "texto": "Branco: a cor de Oxalá",
+   "destaque": [
+    "Oxalá"
+   ],
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-u15.jpg",
+   "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+  },
+  {
+   "tipo": "frase",
+   "de": "A partir dos",
+   "texto": "Anos 1950, praia de Copacabana",
+   "destaque": [
+    "1950",
+    "Copacabana"
+   ],
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-u19.jpg",
+   "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-u18.jpg",
+     "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "Homenagem",
+   "titulo": "Iemanjá, a Rainha do Mar",
+   "destaque": [
+    "Rainha",
+    "Mar"
+   ],
+   "de": "homenagear"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-u02.jpg",
+     "credito": "Urca, Rio, 30/12/2025 · Foto: Tânia Rêgo/Agência Brasil"
+    }
+   ],
+   "chapeu": "Tata Tancredo",
+   "titulo": "Ele ajudou a levar a cerimônia para a areia",
+   "destaque": [
+    "areia"
+   ],
+   "de": "Quem ajudou"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-fogos-copa.jpg",
+     "credito": "Copacabana · Foto: Agência SRCOM/Divulgação"
+    }
+   ],
+   "chapeu": "Pegou",
+   "titulo": "O branco virou costume de todo mundo",
+   "destaque": [
+    "todo",
+    "mundo"
+   ],
+   "de": "Quem passava"
+  },
+  {
+   "tipo": "ondas",
+   "de": "E pular sete",
+   "titulo": "Um pedido em cada onda",
+   "destaque": [
+    "pedido"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-u11.jpg",
+     "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "As flores",
+   "titulo": "Um presente para Iemanjá",
+   "destaque": [
+    "presente"
+   ],
+   "de": "As flores"
+  },
+  {
+   "tipo": "frase",
+   "de": "Já a palavra",
+   "texto": "Réveillon vem do francês: acordar",
+   "destaque": [
+    "Réveillon",
+    "acordar"
+   ],
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-fogos-copa.jpg",
+   "credito": "Copacabana · Foto: Agência SRCOM/Divulgação"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-u13.jpg",
+     "credito": "Dia de Iemanjá no Arpoador, 2024 · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "Na praia hoje",
+   "titulo": "Respeite e não mexa nas oferendas",
+   "destaque": [
+    "Respeite"
+   ],
+   "de": "Se encontrar"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "E você",
+   "texto": "Vai pular as sete ondas?",
+   "destaque": [
+    "sete",
+    "ondas?"
+   ],
+   "cta": "Manda pra quem vai virar o ano com você"
+  }
+ ]
+}

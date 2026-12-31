@@ -1,0 +1,140 @@
+{
+ "rotulo": "NOTÍCIAS",
+ "script": "automacao/edicoes/2026-12-31/roteiro-1-mei.txt",
+ "audio": "automacao/edicoes/2026-12-31/redes/videos/voz-1.mp3",
+ "trilha": "automacao/trilha/trilha.mp3",
+ "cotacao": true,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2026-12-31/ref/v-telhado.jpg",
+     "credito": "Rio de Janeiro · Foto: Fernando Frazão/Agência Brasil"
+    }
+   ],
+   "chapeu": "MEI",
+   "titulo": "Trabalha por conta própria?",
+   "destaque": [
+    "própria?"
+   ]
+  },
+  {
+   "tipo": "boleto",
+   "de": "Então avisa",
+   "titulo": "O boleto do MEI sobe em 2027",
+   "destaque": [
+    "sobe",
+    "2027"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "de": "O salário mínimo",
+   "valor": "1.743",
+   "prefixo": "R$ ",
+   "legenda": "salário mínimo em 2027",
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-dinheiro1.jpg",
+   "credito": "Foto: José Cruz/Agência Brasil"
+  },
+  {
+   "tipo": "numero",
+   "de": "e a contribuição",
+   "valor": "5",
+   "sufixo": "%",
+   "legenda": "do salário mínimo vai para o INSS",
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-cedulas.jpg",
+   "credito": "Foto: Marcello Casal Jr/Agência Brasil"
+  },
+  {
+   "tipo": "comparacao",
+   "de": "Por isso",
+   "titulo": "Parte do INSS, por mês",
+   "itens": [
+    {
+     "rotulo": "2026",
+     "valor": 81.05,
+     "texto": "R$ 81,05"
+    },
+    {
+     "rotulo": "2027",
+     "valor": 87.15,
+     "texto": "R$ 87,15"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "E o boleto",
+   "texto": "E o boleto completo?",
+   "destaque": [
+    "completo?"
+   ],
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-nota.jpg",
+   "credito": "Foto: Marcello Casal Jr/Agência Brasil"
+  },
+  {
+   "tipo": "valores",
+   "de": "Comércio e indústria",
+   "titulo": "Boleto em 2027",
+   "itens": [
+    [
+     "Comércio e indústria",
+     "R$ 89,15",
+     "Comércio e indústria"
+    ],
+    [
+     "Serviços",
+     "R$ 93,15",
+     "Serviços"
+    ],
+    [
+     "Comércio + serviços",
+     "R$ 94,15",
+     "Quem faz os"
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "de": "Para o MEI",
+   "texto": "MEI caminhoneiro: de R$ 211 a R$ 216",
+   "destaque": [
+    "211",
+    "216"
+   ],
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-ruas.jpg",
+   "credito": "Imagem ilustrativa · Foto: Tânia Rêgo/Agência Brasil"
+  },
+  {
+   "tipo": "vencimentos",
+   "de": "Mas calma",
+   "segundo": "O novo só",
+   "titulo": "Quando muda",
+   "destaque": [
+    "muda"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "de": "E vale manter",
+   "titulo": "Em dia, abre caminho para",
+   "itens": [
+    "Aposentadoria por idade",
+    "Auxílio-doença",
+    "Salário-maternidade"
+   ],
+   "fundo": "automacao/edicoes/2026-12-31/ref/v-ruas.jpg",
+   "credito": "Imagem ilustrativa · Foto: Tânia Rêgo/Agência Brasil"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "O que você achou",
+   "texto": "O que achou do novo valor?",
+   "destaque": [
+    "valor?"
+   ],
+   "cta": "Manda pra quem é MEI"
+  }
+ ]
+}
