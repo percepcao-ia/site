@@ -1,0 +1,184 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2027-01-01/roteiro-2-gamba.txt",
+ "audio": "automacao/edicoes/2027-01-01/redes/videos/voz-2.mp3",
+ "trilha": "/mnt/project-files/edicoes/2026-12-19/musica/misterio-b.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/gamba2.jpg",
+     "credito": "Foto: Reinaldo de Oliveira Elias/iNaturalist (CC BY)"
+    }
+   ],
+   "chapeu": "No quintal",
+   "titulo": "Você teria medo deste bichinho?",
+   "destaque": [
+    "medo"
+   ],
+   "abre": 1
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/jara1.jpg",
+     "credito": "Jararaca · Foto: Pedro Alvaro Neves/iNaturalist (CC BY)"
+    }
+   ],
+   "chapeu": "Ele encara",
+   "titulo": "Até jararaca!",
+   "destaque": [
+    "jararaca!"
+   ],
+   "de": "Pois ele"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/gamba1.jpg",
+     "credito": "Foto: B. Phalan/iNaturalist (CC BY)"
+    }
+   ],
+   "chapeu": "Gambá",
+   "titulo": "Come cobra, escorpião e caramujo",
+   "destaque": [
+    "cobra,",
+    "escorpião"
+   ],
+   "de": "Este é"
+  },
+  {
+   "tipo": "numero",
+   "de": "As jararacas",
+   "valor": "7",
+   "sufixo": " em 10",
+   "legenda": "picadas de cobra no Brasil são do grupo das jararacas",
+   "fundo": "automacao/edicoes/2027-01-01/ref/jara2.jpg",
+   "credito": "Dado de 2022, Ministério da Saúde · Jararaca · Foto: Henrique Nogueira/iNaturalist (CC BY)"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/gamba4.jpg",
+     "credito": "Foto: Henrique Nogueira/iNaturalist (CC BY)"
+    }
+   ],
+   "chapeu": "No gambá",
+   "titulo": "O veneno perde boa parte da força",
+   "destaque": [
+    "perde"
+   ],
+   "de": "Só que"
+  },
+  {
+   "tipo": "escudo",
+   "de": "O organismo",
+   "trava": 1.9,
+   "chapeu": "O segredo",
+   "titulo": "Proteínas que travam as toxinas",
+   "destaque": [
+    "travam"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/gamba3.jpg",
+     "credito": "Foto: iNaturalist (CC0)"
+    }
+   ],
+   "chapeu": "De nascença",
+   "titulo": "Uma defesa de fábrica",
+   "destaque": [
+    "fábrica"
+   ],
+   "de": "É como uma"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/jara3.jpg",
+     "credito": "Jararaca · Foto: iNaturalist (CC0)"
+    }
+   ],
+   "chapeu": "O teste",
+   "titulo": "Estudo com participação do Butantan",
+   "destaque": [
+    "Butantan"
+   ],
+   "de": "E tem mais"
+  },
+  {
+   "tipo": "escudo",
+   "de": "que bagunçam",
+   "trava": 1.7,
+   "quem": "DEFESA DO GAMBÁ",
+   "chapeu": "Resultado",
+   "titulo": "No gambá, elas quase não funcionaram",
+   "destaque": [
+    "quase",
+    "não"
+   ]
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/familia.jpg",
+     "credito": "Família de gambás · Foto: Laura Gaudette/iNaturalist (CC BY)"
+    }
+   ],
+   "chapeu": "Como o canguru",
+   "titulo": "A mãe carrega os filhotes na bolsa",
+   "destaque": [
+    "bolsa"
+   ],
+   "de": "E a mãe"
+  },
+  {
+   "tipo": "lista",
+   "de": "Apareceu um",
+   "titulo": "Apareceu um aí?",
+   "itens": [
+    "Mantenha distância",
+    "Prenda o cachorro",
+    "Espere ele ir embora"
+   ],
+   "fundo": "automacao/edicoes/2027-01-01/ref/gamba5.jpg",
+   "credito": "Foto: Diogo Luiz/iNaturalist (CC BY)"
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/gamba5.jpg",
+     "credito": "Foto: Diogo Luiz/iNaturalist (CC BY)"
+    }
+   ],
+   "chapeu": "Aliado",
+   "titulo": "Ele ajuda a controlar escorpiões",
+   "destaque": [
+    "ajuda"
+   ],
+   "de": "Ele ajuda"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Manda pra",
+   "texto": "JÁ VIU UM DE PERTO?",
+   "destaque": [
+    "PERTO?"
+   ],
+   "cta": "MANDA PRA QUEM TEM MEDO DE GAMBÁ",
+   "fundo": "automacao/edicoes/2027-01-01/ref/gamba1.jpg",
+   "credito": "Foto: B. Phalan/iNaturalist (CC BY)"
+  }
+ ]
+}
