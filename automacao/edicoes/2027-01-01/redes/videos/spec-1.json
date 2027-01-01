@@ -1,0 +1,199 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2027-01-01/roteiro-1-fogos.txt",
+ "audio": "automacao/edicoes/2027-01-01/redes/videos/voz-1.mp3",
+ "trilha": "/mnt/project-files/edicoes/2026-12-19/musica/misterio-a.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "automacao/edicoes/2027-01-01/ref/v4064.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Mixkit",
+   "chapeu": "Ano-novo",
+   "titulo": "Você viu azul nos fogos da virada?",
+   "destaque": [
+    "azul"
+   ],
+   "abre": 1,
+   "ini": 2
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/copa1.jpg",
+     "credito": "Copacabana, virada de 2026 · Foto: Marco Terranova/Prefeitura do Rio"
+    }
+   ],
+   "chapeu": "Repara",
+   "titulo": "Um azul forte é raro",
+   "destaque": [
+    "raro"
+   ],
+   "de": "Então repara"
+  },
+  {
+   "tipo": "video",
+   "arquivo": "automacao/edicoes/2027-01-01/ref/v28375.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Mixkit",
+   "chapeu": "O motivo",
+   "titulo": "É pura química",
+   "destaque": [
+    "química"
+   ],
+   "de": "E o motivo",
+   "ini": 6
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/copa3.jpg",
+     "credito": "Copacabana, virada de 2025 · Foto: Alexandre Macieira/Riotur"
+    }
+   ],
+   "chapeu": "As cores",
+   "titulo": "Cada cor nasce de um metal",
+   "destaque": [
+    "metal"
+   ],
+   "de": "Cada cor"
+  },
+  {
+   "tipo": "elem",
+   "simbolo": "Sr",
+   "nome": "ESTRÔNCIO",
+   "cor": [
+    1,
+    0.22,
+    0.18
+   ],
+   "chapeu": "Química no céu",
+   "titulo": "Vermelho: estrôncio",
+   "destaque": [
+    "Vermelho:"
+   ],
+   "de": "O vermelho"
+  },
+  {
+   "tipo": "elem",
+   "simbolo": "Ba",
+   "nome": "BÁRIO",
+   "cor": [
+    0.25,
+    0.95,
+    0.38
+   ],
+   "chapeu": "Química no céu",
+   "titulo": "Verde: bário",
+   "destaque": [
+    "Verde:"
+   ],
+   "de": "O verde"
+  },
+  {
+   "tipo": "elem",
+   "simbolo": "Na",
+   "nome": "SÓDIO",
+   "cor": [
+    1,
+    0.8,
+    0.22
+   ],
+   "chapeu": "Química no céu",
+   "titulo": "Amarelo: sódio, o mesmo do sal",
+   "destaque": [
+    "Amarelo:"
+   ],
+   "de": "O amarelo"
+  },
+  {
+   "tipo": "elem",
+   "simbolo": "Cu",
+   "nome": "COBRE",
+   "cor": [
+    0.25,
+    0.5,
+    1
+   ],
+   "chapeu": "Química no céu",
+   "titulo": "Azul: cobre. E dá trabalho!",
+   "destaque": [
+    "Azul:"
+   ],
+   "de": "Já o azul"
+  },
+  {
+   "tipo": "faixa",
+   "de": "Ele só aparece",
+   "chapeu": "O segredo",
+   "titulo": "Só na temperatura certa",
+   "destaque": [
+    "certa"
+   ],
+   "t2": 2.4800000000000004,
+   "t3": 4.600000000000001
+  },
+  {
+   "tipo": "video",
+   "arquivo": "automacao/edicoes/2027-01-01/ref/v4157.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Mixkit",
+   "chapeu": "E tem mais",
+   "titulo": "Como elas se abrem lá no alto?",
+   "destaque": [
+    "abrem"
+   ],
+   "de": "E como as",
+   "ini": 1
+  },
+  {
+   "tipo": "foguete",
+   "de": "Dentro do foguete",
+   "chapeu": "Por dentro",
+   "titulo": "O pavio queima durante a subida",
+   "destaque": [
+    "pavio"
+   ],
+   "t1": 2.400000000000002,
+   "tb": 4.66
+  },
+  {
+   "tipo": "video",
+   "arquivo": "automacao/edicoes/2027-01-01/ref/v4151.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Mixkit",
+   "chapeu": "O nome delas",
+   "titulo": "As bolinhas se chamam estrelas",
+   "destaque": [
+    "estrelas"
+   ],
+   "de": "É assim que",
+   "ini": 1
+  },
+  {
+   "tipo": "foto",
+   "fotos": [
+    {
+     "arquivo": "automacao/edicoes/2027-01-01/ref/copa2.jpg",
+     "credito": "Rio de Janeiro · Foto: Fernando Maia/Riotur"
+    }
+   ],
+   "chapeu": "Ideia antiga",
+   "titulo": "China, há mais de mil anos",
+   "destaque": [
+    "China,"
+   ],
+   "de": "E a ideia"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Na próxima",
+   "texto": "ACHOU O AZUL NO CÉU?",
+   "destaque": [
+    "AZUL"
+   ],
+   "cta": "MANDA PRA QUEM VIU OS FOGOS COM VOCÊ",
+   "fundo": "automacao/edicoes/2027-01-01/ref/copa3.jpg",
+   "credito": "Copacabana, virada de 2025 · Foto: Alexandre Macieira/Riotur"
+  }
+ ]
+}
