@@ -1,0 +1,138 @@
+{
+ "rotulo": "CURIOSIDADES",
+ "script": "automacao/edicoes/2027-01-02/roteiro-1-perielio.txt",
+ "audio": "automacao/edicoes/2027-01-02/redes/videos/voz-1.mp3",
+ "trilha": "/mnt/project-files/edicoes/2026-12-19/musica/misterio-a.mp3",
+ "cotacao": false,
+ "cenas": [
+  {
+   "tipo": "video",
+   "chapeu": "Hoje à noite",
+   "titulo": "Está com calor? Olha isso",
+   "destaque": [
+    "calor?"
+   ],
+   "arquivo": "automacao/edicoes/2027-01-02/ref/s2.mp4",
+   "credito": "Imagem: NASA/SDO",
+   "abre": 1
+  },
+  {
+   "tipo": "orbita",
+   "chapeu": "É hoje",
+   "titulo": "A Terra no ponto mais perto do Sol",
+   "destaque": [
+    "perto"
+   ],
+   "de": "a Terra chega",
+   "modo": "perto"
+  },
+  {
+   "tipo": "relogio",
+   "chapeu": "Anote a hora",
+   "titulo": "23h33, horário de Brasília",
+   "destaque": [
+    "23h33,"
+   ],
+   "de": "Vai ser às"
+  },
+  {
+   "tipo": "orbita",
+   "chapeu": "Periélio",
+   "titulo": "O caminho não é um círculo perfeito",
+   "destaque": [
+    "não"
+   ],
+   "de": "O nome disso",
+   "modo": "volta",
+   "tp": 4.699999999999999,
+   "tl": 5.859999999999999
+  },
+  {
+   "tipo": "orbita",
+   "chapeu": "A distância",
+   "titulo": "5 milhões de km de diferença",
+   "destaque": [
+    "5",
+    "milhões"
+   ],
+   "de": "Hoje, são cerca",
+   "modo": "duas",
+   "t2": 4.1000000000000005
+  },
+  {
+   "tipo": "video",
+   "chapeu": "Então é por isso?",
+   "titulo": "Não é isso que faz o calor!",
+   "destaque": [
+    "Não"
+   ],
+   "de": "Então é por",
+   "arquivo": "automacao/edicoes/2027-01-02/ref/b1.mp4",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr"
+  },
+  {
+   "tipo": "video",
+   "chapeu": "Pensa bem",
+   "titulo": "Estaria quente no mundo inteiro",
+   "destaque": [
+    "inteiro"
+   ],
+   "de": "Se fosse,",
+   "arquivo": "automacao/edicoes/2027-01-02/ref/s1.mp4",
+   "credito": "Imagem: NASA/SDO"
+  },
+  {
+   "tipo": "inclina",
+   "chapeu": "O segredo",
+   "titulo": "A Terra é inclinada",
+   "destaque": [
+    "inclinada"
+   ],
+   "de": "E agora é"
+  },
+  {
+   "tipo": "orbita",
+   "chapeu": "E tem mais",
+   "titulo": "Perto do Sol, ela corre mais",
+   "destaque": [
+    "corre",
+    "mais"
+   ],
+   "de": "E tem mais:",
+   "modo": "rapido"
+  },
+  {
+   "tipo": "lista",
+   "de": "Por isso, o",
+   "titulo": "Quanto dura no Brasil",
+   "itens": [
+    "Verão: cerca de 89 dias",
+    "Inverno: quase 94 dias"
+   ],
+   "fundo": "automacao/edicoes/2027-01-02/ref/praia.jpg",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr"
+  },
+  {
+   "tipo": "video",
+   "chapeu": "Cuidado",
+   "titulo": "Nunca olhe direto para o Sol",
+   "destaque": [
+    "Nunca"
+   ],
+   "de": "Só não vale",
+   "arquivo": "automacao/edicoes/2027-01-02/ref/s4.mp4",
+   "credito": "Imagem: NASA/SDO"
+  },
+  {
+   "tipo": "pergunta",
+   "de": "Manda pra quem",
+   "texto": "VERÃO OU INVERNO?",
+   "destaque": [
+    "VERÃO"
+   ],
+   "cta": "MANDA PRA QUEM ESTÁ RECLAMANDO DO CALOR",
+   "fundo": "automacao/edicoes/2027-01-02/ref/praia.jpg",
+   "credito": "Imagem ilustrativa · Vídeo: Coverr"
+  }
+ ]
+}
